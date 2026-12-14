@@ -70,8 +70,8 @@
 
   /* cards */
   .card{background:var(--card);border:1px solid var(--line);border-radius:var(--radius);box-shadow:var(--shadow);padding:18px;margin:16px 0}
-  .card-h{display:flex;align-items:baseline;justify-content:space-between;gap:10px;margin-bottom:14px}
-  .card-h h2{margin:0;font-size:16px;font-weight:800;letter-spacing:-.02em}
+  .card-h{display:flex;align-items:baseline;justify-content:space-between;gap:6px 10px;margin-bottom:14px;flex-wrap:wrap}
+  .card-h h2{margin:0;font-size:16px;font-weight:800;letter-spacing:-.02em;white-space:nowrap}
   .card-h .sub{font-size:12.5px;color:var(--muted)}
 
   /* fields */
@@ -95,7 +95,7 @@
   .seg{display:grid;gap:4px;background:#f5f5f7;padding:4px;border-radius:14px}
   .seg.seg3{grid-template-columns:repeat(3,1fr)}
   .seg.seg7{grid-template-columns:repeat(7,1fr)}
-  @media (max-width:520px){.seg.seg3{grid-template-columns:1fr}}
+  @media (max-width:520px){.seg.seg3 label{font-size:12.5px;padding:9px 3px}.seg.seg3 label small{font-size:10px}}
   .seg input{position:absolute;opacity:0;width:1px;height:1px;pointer-events:none}
   .seg label{
     display:block;text-align:center;cursor:pointer;user-select:none;
@@ -104,6 +104,7 @@
     line-height:1.25;
   }
   .seg.seg7 label{font-size:13px;padding:9px 2px}
+  @media (max-width:400px){.seg.seg7 label{font-size:12px;padding:9px 0}}
   .seg label small{display:block;font-weight:500;font-size:10.5px;color:var(--muted);margin-top:2px}
   .seg input:checked + label{background:#ffffff;color:var(--ink);font-weight:700;box-shadow:0 2px 8px rgba(0,0,0,.08)}
   .seg input:checked + label small{color:var(--brand);opacity:1}
@@ -311,7 +312,7 @@
         <label for="mode-employee">4대보험<small>일반 근로자</small></label>
 
         <input type="radio" name="mode" id="mode-freelance" value="freelance">
-        <label for="mode-freelance">3.3%<small>단기·프리랜서 참고</small></label>
+        <label for="mode-freelance">3.3%<small>단기·프리랜서</small></label>
 
         <input type="radio" name="mode" id="mode-both" value="both">
         <label for="mode-both">비교 보기<small>두 계약 나란히</small></label>
