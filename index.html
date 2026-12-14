@@ -139,16 +139,16 @@
   .rows li:last-child{border-bottom:0}
   .rows .k{color:var(--ink2)}
   .rows .k em{font-style:normal;color:var(--muted);font-size:11.5px;margin-left:4px}
-  .rows .v{font-weight:700;font-variant-numeric:tabular-nums;white-space:nowrap}
+  .rows .v{font-weight:700;font-variant-numeric:tabular-nums;white-space:nowrap;color:var(--ink)}
   .rows .v.m{color:#b91c1c}
   .rows li.total{border-top:2px solid var(--ink);border-bottom:0;margin-top:4px;padding-top:10px;font-size:15px}
   .rows li.total .v{font-size:17px;color:var(--brand)}
-  .profit-box{background:var(--brand-soft);border:1px solid var(--brand-line);border-radius:14px;padding:16px}
+  .profit-box{background:var(--brand-soft);border:1px solid var(--brand-line);border-radius:14px;padding:16px;color:var(--ink)}
   .profit-box .k{font-size:13px;font-weight:700;color:#0f766e}
-  .profit-box .big{font-size:clamp(26px,6vw,32px);font-weight:800;letter-spacing:-.03em;font-variant-numeric:tabular-nums;line-height:1.15;margin-top:2px}
+  .profit-box .big{font-size:clamp(26px,6vw,32px);font-weight:800;letter-spacing:-.03em;font-variant-numeric:tabular-nums;line-height:1.15;margin-top:2px;color:var(--brand)}
   .profit-box .big.neg{color:#b91c1c}
   .profit-box .rate{display:flex;align-items:baseline;gap:8px;margin-top:12px;padding-top:12px;border-top:1px dashed var(--brand-line)}
-  .profit-box .rate b{font-size:24px;font-weight:800;letter-spacing:-.02em;font-variant-numeric:tabular-nums}
+  .profit-box .rate b{font-size:24px;font-weight:800;letter-spacing:-.02em;font-variant-numeric:tabular-nums;color:var(--ink)}
   .profit-box .rate span{font-size:12.5px;color:var(--muted)}
   .profit-box .cost{margin:12px 0 0;font-size:12.5px;color:var(--ink2)}
 
@@ -159,6 +159,8 @@
   .bar .legend{display:flex;flex-wrap:wrap;gap:6px 14px;margin-top:9px;font-size:12px;color:var(--ink2)}
   .bar .legend span{display:inline-flex;align-items:center;gap:6px;font-variant-numeric:tabular-nums}
   .bar .legend i{width:9px;height:9px;border-radius:3px;display:inline-block}
+  .result .bar .track{background:rgba(255,255,255,.16)}
+  .result .bar .legend{color:rgba(255,255,255,.92)}
 
   /* table */
   .tbl-wrap{overflow-x:auto;-webkit-overflow-scrolling:touch}
