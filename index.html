@@ -12,9 +12,14 @@
 <meta property="og:description" content="수수료·배달비·부가세·원가까지 빼고 남는 돈을 10초에 확인하세요. 2026년 공개 요금제 기준 참고용 시뮬레이터.">
 <meta property="og:locale" content="ko_KR">
 <!--
-  ⚠️ 게시 전 교체할 항목
-  1) 아래 CTA 배너의 크몽 상품 링크: href="https://kmong.com"  → 실제 상품 주소
-  2) 애드센스 승인 후: 본문의 AdSense Slot 주석을 풀고 data-ad-client / data-ad-slot 입력
+  ✅ CTA 링크 상태 (2026-12-16 정리)
+  1) CTA는 크몽 프로필 `KOD비즈니스랩`으로 연결됩니다(상품 승인 전 임시 착지점).
+     ⚠️ 크몽 1호(#919910) 승인 후: 아래 CTA 버튼 href의 `/@KOD비즈니스랩` 부분을 상품 URL
+     (예: https://kmong.com/item/외식업-원가-손익-시뮬레이터-919910)로 교체하고
+     utm_campaign 값은 그대로 두세요. 이 index.html과 work/gh-pages-repo/index.html 두 곳 모두 교체합니다.
+  2) 무료 요약표 섹션(#feesheet)의 PDF는 `delivery-fees-2026.pdf` — 요금제가 바뀌면 PDF도 다시 만드세요
+     (스크립트: work/delivery-margin-calc/build_fees_pdf.py, 페이지: fees.html).
+  3) 애드센스 승인 후: 본문의 AdSense Slot 주석을 풀고 data-ad-client / data-ad-slot 입력
 -->
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%230f766e'/%3E%3Crect x='14' y='34' width='8' height='16' rx='2' fill='%23fff'/%3E%3Crect x='28' y='24' width='8' height='26' rx='2' fill='%23fff'/%3E%3Crect x='42' y='14' width='8' height='36' rx='2' fill='%23a7f3d0'/%3E%3C/svg%3E">
 <style>
@@ -220,6 +225,17 @@
   }
   .cta .btn:hover{text-decoration:none;background:#0077ed}
   .cta .fine{font-size:11.5px;color:var(--muted);margin:10px 0 0}
+
+  /* 무료 요약표 · 버튼 */
+  .btn-row{display:flex;flex-wrap:wrap;gap:10px;margin-top:14px}
+  .btn-main,.btn-sub{display:inline-flex;align-items:center;gap:8px;font-weight:600;font-size:14.5px;padding:11px 20px;border-radius:999px}
+  .btn-main{background:#0071e3;color:#fff}
+  .btn-main:hover{text-decoration:none;background:#0077ed}
+  .btn-sub{background:#f5f5f7;color:var(--ink);border:1px solid var(--line)}
+  .btn-sub:hover{text-decoration:none;background:#eceef1}
+  table.cmp.fees td{white-space:normal}
+  table.cmp.fees td small{display:block;font-size:11px;color:var(--muted);font-weight:600;margin-top:2px;line-height:1.45}
+  .free-tag{display:inline-block;font-size:10.5px;font-weight:800;color:#0b6b52;background:#e6f7f0;border:1px solid #b9e6d5;border-radius:999px;padding:2px 8px;margin-left:6px;vertical-align:2px}
 
   /* ad slot */
   .ad-slot{margin:20px 0;min-height:100px;border:1px dashed #d7dde4;border-radius:12px;background:#fbfcfd;display:grid;place-items:center;color:#b6bfc9;font-size:12px}
@@ -438,6 +454,66 @@
     광고비(우리가게클릭·추천광고), 포장재, 인건비, 임대료는 계산에 포함되지 않았습니다.
   </p>
 
+  <!-- 무료 요약표 (리드 마그넷 · 개인정보 수집 없음) -->
+  <section class="card" id="feesheet">
+    <div class="card-h">
+      <h2>무료 — 배달 3사 수수료·정산일 한 장 정리<span class="free-tag">가입 없이 열람</span></h2>
+      <span class="sub">2026년 12월 공개 요금표 기준</span>
+    </div>
+    <div class="tbl-wrap">
+      <table class="cmp fees" id="feesTable">
+        <thead>
+          <tr>
+            <th scope="col">구분</th>
+            <th scope="col">배민배달</th>
+            <th scope="col">쿠팡이츠</th>
+            <th scope="col">요기요(요기배달)</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td class="name" data-label="구분">중개수수료</td>
+            <td data-label="배민배달">매출 구간 7.8 / 6.8 / 2.0%</td>
+            <td data-label="쿠팡이츠">매출 구간 7.8 / 6.8 / 2.0%</td>
+            <td data-label="요기요">9.7%에서 최저 4.7%<small>포장 7.7%</small></td>
+          </tr>
+          <tr>
+            <td class="name" data-label="구분">결제수수료</td>
+            <td data-label="배민배달">카드·간편결제 3.0%<small>연매출 3억 이하 1.4%</small></td>
+            <td data-label="쿠팡이츠">카드·간편결제 3.0%<small>연매출 3억 이하 1.4%</small></td>
+            <td data-label="요기요">카드·간편결제 3.0%<small>연매출 3억 이하 1.4%</small></td>
+          </tr>
+          <tr>
+            <td class="name" data-label="구분">배달비</td>
+            <td data-label="배민배달">사장님 부담<small>지역·구간별 2,400~3,400원</small></td>
+            <td data-label="쿠팡이츠">업주 부담<small>계약에 따라 다름</small></td>
+            <td data-label="요기요">요기배달 이용료<small>건당 2,900원 + 부담분</small></td>
+          </tr>
+          <tr>
+            <td class="name" data-label="구분">부가세</td>
+            <td data-label="배민배달">수수료·배달비의 10%</td>
+            <td data-label="쿠팡이츠">수수료·배달비의 10%</td>
+            <td data-label="요기요">수수료·배달비의 10%</td>
+          </tr>
+          <tr>
+            <td class="name" data-label="구분">정산 주기</td>
+            <td data-label="배민배달">매일 정산 → <b>영업일 3일</b> 후 입금<small>주말·공휴일 입금 없음</small></td>
+            <td data-label="쿠팡이츠">매일 정산 → <b>4영업일</b> 후 지갑 정산<small>출금 신청해야 통장 입금</small></td>
+            <td data-label="요기요">매일 정산 → <b>5영업일</b> 후 입금<small>주문일 기준, 계약에 따라 다를 수 있음</small></td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+    <p class="hint" style="margin-top:10px;font-size:12px;color:var(--muted)">
+      정산 주기는 각 사가 공개한 안내(배민외식업광장 「정산의 이해」, 쿠팡이츠 정산 정책, 요기요 사장님사이트 「정산 및 결제」)를 2026년 12월에 확인한 값입니다.
+      입점 계약·프로모션에 따라 달라질 수 있으니 내 매장 정산내역을 함께 보세요.
+    </p>
+    <div class="btn-row">
+      <a class="btn-main" href="./fees.html?utm_source=ddosil-fnb&amp;utm_medium=summary&amp;utm_campaign=delivery_calc">한 장으로 크게 보기 / 인쇄하기 →</a>
+      <a class="btn-sub" href="./delivery-fees-2026.pdf?utm_source=ddosil-fnb&amp;utm_medium=summary&amp;utm_campaign=delivery_calc">PDF로 저장하기</a>
+    </div>
+  </section>
+
   <!-- 3사 비교 -->
   <section class="card">
     <div class="card-h">
@@ -468,13 +544,13 @@
   <!-- CTA -->
   <section class="cta">
     <div class="kicker">여기서 한 걸음 더</div>
-    <h3>이 마진율로 임대료·인건비까지 버틸 수 있을까요?</h3>
-    <p>배달 한 건의 마진은 계산됐습니다. 문제는 한 달입니다. 원가·로스율·손익분기점까지 한 장으로 정리해 드립니다.</p>
-    <!-- ⚠️ 크몽 상품 링크로 교체하세요: 아래 href="https://kmong.com" -->
-    <a class="btn" href="https://kmong.com" target="_blank" rel="noopener noreferrer">
-      20년 F&amp;B 디렉터의 [원가·로스율·손익분기점 올인원 실무 패키지] 확인하기 →
+    <h3>이 숫자, 매달 그대로 나갑니다.</h3>
+    <p>계산은 했고, 정리는 아직이죠. 20년 외식업 현장에서 쓰던 원가표·로스율·손익분기점 양식을 한 묶음으로 정리해 두었습니다.</p>
+    <!-- ⚠️ 크몽 1호(#919910) 승인 후: 아래 href의 `@KOD비즈니스랩`을 상품 URL로 교체 (utm_campaign은 유지) -->
+    <a class="btn" href="https://kmong.com/@KOD비즈니스랩?utm_source=ddosil-fnb&amp;utm_medium=cta&amp;utm_campaign=delivery_calc" target="_blank" rel="noopener noreferrer">
+      원가·로스율·손익분기점 실무 패키지 보기 →
     </a>
-    <p class="fine">크몽에서 판매 중인 실무 패키지입니다. 결제는 크몽에서 안전하게 진행됩니다.</p>
+    <p class="fine">크몽 <b>KOD비즈니스랩</b> 스토어의 실무 패키지입니다. 결제는 크몽에서 안전하게 진행됩니다.</p>
   </section>
 
   <!-- AdSense Slot -->
@@ -537,6 +613,7 @@
     <nav class="foot-links" aria-label="사이트 안내">
       <a href="./index.html">배달앱 마진 계산기</a>
       <a href="./labor.html">인건비·주휴수당 계산기</a>
+      <a href="./fees.html">배달 3사 수수료·정산일 한 장</a>
       <a href="./privacy.html">개인정보처리방침</a>
       <a href="./terms.html">이용약관·면책고지</a>
       <a href="./contact.html">문의</a>

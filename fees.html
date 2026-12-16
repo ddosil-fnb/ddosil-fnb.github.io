@@ -1,0 +1,333 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>배달 3사 수수료·정산일 한 장 정리 | 배민·쿠팡이츠·요기요 (2026년 12월)</title>
+<meta name="description" content="배민배달·쿠팡이츠·요기요의 중개수수료 구간, 결제수수료, 배달비 부담, 부가세, 정산 주기와 입금일을 A4 한 장으로 정리했습니다. 인쇄해서 책상에 붙여 두는 무료 요약표. 가입·개인정보 입력 없이 바로 열람.">
+<meta name="robots" content="index, follow">
+<meta name="theme-color" content="#0071e3">
+<link rel="canonical" href="https://ddosil-fnb.github.io/fees.html">
+<meta property="og:type" content="article">
+<meta property="og:title" content="배달 3사 수수료·정산일 한 장 정리 (2026년 12월)">
+<meta property="og:description" content="중개수수료·결제수수료·배달비·부가세·정산 주기까지 배민·쿠팡이츠·요기요를 한 표에서. 무료, 가입 없음.">
+<meta property="og:locale" content="ko_KR">
+<meta property="og:url" content="https://ddosil-fnb.github.io/fees.html">
+<!--
+  ✅ 이 페이지는 무료 요약표(리드 마그넷)입니다. 개인정보 수집·이메일 입력 없음.
+  ⚠️ 요금제가 바뀌면 표 + delivery-fees-2026.pdf를 함께 갱신하세요
+     (PDF 생성: work/delivery-margin-calc/build_fees_pdf.py).
+  ⚠️ 크몽 승인 후: 아래 CTA의 `/@KOD비즈니스랩`을 상품 URL로 교체(utm_campaign=fees_sheet 유지).
+-->
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%230071e3'/%3E%3Crect x='14' y='14' width='36' height='4' rx='2' fill='%23fff'/%3E%3Crect x='14' y='26' width='36' height='4' rx='2' fill='%23fff'/%3E%3Crect x='14' y='38' width='24' height='4' rx='2' fill='%23fff'/%3E%3Crect x='14' y='50' width='30' height='4' rx='2' fill='%23a7c7f0'/%3E%3C/svg%3E">
+<style>
+  :root{
+    --bg:#f5f5f7; --card:#ffffff; --ink:#1d1d1f; --ink2:#424245; --muted:#6e6e73;
+    --line:rgba(0,0,0,.08); --brand:#0071e3; --brand-soft:rgba(0,113,227,.10);
+    --radius:20px; --shadow:0 4px 24px rgba(0,0,0,.04);
+  }
+  *{box-sizing:border-box}
+  html{-webkit-text-size-adjust:100%}
+  body{margin:0;background:var(--bg);color:var(--ink);
+    font-family:-apple-system,BlinkMacSystemFont,"Apple SD Gothic Neo","Malgun Gothic","맑은 고딕","Noto Sans KR",system-ui,sans-serif;
+    font-size:16px;line-height:1.6;-webkit-font-smoothing:antialiased}
+  .wrap{max-width:1020px;margin:0 auto;padding:0 16px}
+  a{color:var(--brand);text-decoration:none}
+  a:hover{text-decoration:underline}
+
+  .top{position:sticky;top:0;z-index:20;background:rgba(255,255,255,.78);backdrop-filter:saturate(180%) blur(20px);-webkit-backdrop-filter:saturate(180%) blur(20px);border-bottom:1px solid var(--line)}
+  .top .wrap{display:flex;align-items:center;justify-content:space-between;height:52px;gap:12px}
+  .brand{display:flex;align-items:center;gap:9px;font-weight:700;color:var(--ink);letter-spacing:-.02em;font-size:15px;min-width:0}
+  .brand .mark{width:26px;height:26px;border-radius:7px;background:#1d1d1f;display:grid;place-items:center;color:#fff;font-size:13px;font-weight:700;flex:0 0 auto}
+  .brand .name{white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+  .top .asof{font-size:12px;color:var(--muted);white-space:nowrap}
+  .tabs{margin-left:auto;display:flex;align-items:center;gap:2px;background:#f5f5f7;border-radius:11px;padding:3px;flex:0 0 auto}
+  .tabs a{font-size:12.5px;font-weight:600;color:var(--ink2);padding:6px 11px;border-radius:8px;white-space:nowrap;line-height:1.2}
+  .tabs a:hover{text-decoration:none;color:var(--ink)}
+  .tabs a[aria-current="page"]{background:#fff;color:var(--ink);font-weight:700;box-shadow:0 1px 3px rgba(0,0,0,.10)}
+  @media (max-width:820px){.top .asof{display:none}}
+  @media (max-width:520px){.brand .name{display:none}.tabs a{font-size:12px;padding:6px 9px}}
+
+  .hero{padding:28px 0 6px}
+  .hero h1{margin:0 0 8px;font-size:clamp(22px,4.6vw,30px);line-height:1.32;letter-spacing:-.03em;font-weight:800}
+  .hero p{margin:0;color:var(--ink2);font-size:14.5px;max-width:46em}
+
+  .card{background:var(--card);border:1px solid var(--line);border-radius:var(--radius);box-shadow:var(--shadow);padding:18px;margin:16px 0}
+  .card h2{margin:0 0 4px;font-size:17px;letter-spacing:-.02em}
+  .card .sub{display:block;font-size:12px;color:var(--muted);margin-bottom:14px}
+
+  .tbl-wrap{overflow-x:auto;-webkit-overflow-scrolling:touch}
+  table.cmp{width:100%;border-collapse:collapse;font-size:14px}
+  table.cmp th,table.cmp td{padding:11px 10px;text-align:left;vertical-align:top}
+  table.cmp thead th{font-size:12px;font-weight:700;color:var(--muted);border-bottom:1.5px solid var(--line);padding-bottom:9px;white-space:nowrap}
+  table.cmp tbody tr{border-bottom:1px solid #f1f4f7}
+  table.cmp tbody tr:last-child{border-bottom:0}
+  table.cmp td{color:var(--ink2);font-weight:600;font-variant-numeric:tabular-nums}
+  table.cmp td.name{font-weight:800;color:var(--ink);white-space:nowrap}
+  table.cmp td small{display:block;font-size:11px;color:var(--muted);font-weight:600;margin-top:2px;line-height:1.45}
+  @media (max-width:640px){
+    table.cmp, table.cmp thead, table.cmp tbody, table.cmp tr, table.cmp th, table.cmp td{display:block}
+    table.cmp thead{display:none}
+    table.cmp tbody tr{border:1px solid var(--line);border-radius:12px;padding:8px 12px;margin-bottom:10px}
+    table.cmp td{display:flex;justify-content:space-between;gap:12px;padding:5px 0;border:0}
+    table.cmp td::before{content:attr(data-label);color:var(--muted);font-weight:600;font-size:12.5px;flex:0 0 auto;text-align:left}
+    table.cmp td.name{border-bottom:1px dashed var(--line);padding-bottom:8px;margin-bottom:4px;font-size:15px}
+    table.cmp td.name::before{content:""}
+  }
+
+  .btn-row{display:flex;flex-wrap:wrap;gap:10px;margin-top:6px}
+  .btn-main,.btn-sub{display:inline-flex;align-items:center;gap:8px;font-weight:600;font-size:14.5px;padding:11px 20px;border-radius:999px;border:1px solid transparent;cursor:pointer;font-family:inherit}
+  .btn-main{background:#0071e3;color:#fff}
+  .btn-main:hover{text-decoration:none;background:#0077ed}
+  .btn-sub{background:#f5f5f7;color:var(--ink);border-color:var(--line)}
+  .btn-sub:hover{text-decoration:none;background:#eceef1}
+
+  .formula{background:#f5f5f7;border-radius:14px;padding:14px 16px;font-size:14px;color:var(--ink2);margin:0}
+  .formula b{color:var(--ink)}
+  .worked{margin:12px 0 0;padding:0;list-style:none;font-size:13.5px;color:var(--ink2)}
+  .worked li{display:flex;justify-content:space-between;gap:10px;padding:6px 0;border-bottom:1px dashed #eef1f4}
+  .worked li:last-child{border-bottom:0}
+  .worked li b{font-variant-numeric:tabular-nums;white-space:nowrap;color:var(--ink)}
+  .worked li.total{border-top:2px solid var(--ink);border-bottom:0;margin-top:4px;padding-top:10px;font-weight:700;color:var(--ink)}
+  .worked li.total b{color:var(--brand);font-size:16px}
+
+  .tips{margin:0;padding-left:18px;font-size:13.5px;color:var(--ink2)}
+  .tips li{margin:8px 0}
+  .tips b{color:var(--ink)}
+
+  .cta{border-radius:var(--radius);padding:24px;margin:16px 0;background:#fff;border:1px solid var(--line);box-shadow:var(--shadow)}
+  .cta .kicker{font-size:12px;font-weight:700;color:var(--brand)}
+  .cta h3{margin:6px 0 8px;font-size:clamp(18px,3.6vw,21px);letter-spacing:-.025em;line-height:1.35}
+  .cta p{margin:0 0 16px;font-size:14px;color:var(--ink2)}
+  .cta .fine{font-size:11.5px;color:var(--muted);margin:10px 0 0}
+
+  .src{font-size:12px;color:var(--muted);line-height:1.65}
+  .src a{color:var(--ink2);text-decoration:underline}
+  .disclaim{font-size:12px;color:var(--muted);line-height:1.55;margin:12px 0 0;padding:10px 12px;background:#f8fafc;border:1px solid var(--line);border-radius:10px}
+
+  .site-footer{margin-top:30px;background:#fff;border-top:1px solid var(--line);padding:22px 0 34px}
+  .foot-links{display:flex;flex-wrap:wrap;gap:8px 18px;font-size:13px;font-weight:700;margin-bottom:12px}
+  .foot-links a{color:var(--ink2)}
+  .foot-disc{font-size:12px;color:var(--ink2);line-height:1.6;margin:0 0 8px;padding:10px 12px;background:#f8fafc;border:1px solid var(--line);border-radius:10px}
+  .foot-tm{font-size:11.5px;color:var(--muted);line-height:1.6;margin:0 0 8px}
+  .foot-copy{font-size:11.5px;color:#9ca3af;margin:0}
+
+  @media print{
+    @page{size:A4;margin:12mm}
+    body{background:#fff;font-size:11.5px}
+    .top,.btn-row,.cta .btn-row,.site-footer .foot-links,.no-print{display:none !important}
+    .wrap{max-width:none;padding:0}
+    .card{box-shadow:none;border:1px solid #ddd;break-inside:avoid;margin:8px 0;padding:12px}
+    .hero{padding:0 0 6px}
+    .hero h1{font-size:20px}
+    table.cmp{font-size:11px}
+    table.cmp td,table.cmp th{padding:6px 6px}
+    .cta{box-shadow:none;border:1px solid #ddd;padding:12px}
+    a{color:inherit;text-decoration:none}
+  }
+</style>
+</head>
+<body>
+
+<header class="top">
+  <div class="wrap">
+    <a class="brand" href="./index.html"><span class="mark">₩</span><span class="name">배달앱 실수령 마진 계산기</span></a>
+    <nav class="tabs" aria-label="도구 선택">
+      <a href="./index.html">배달앱 마진</a>
+      <a href="./labor.html">인건비·주휴수당</a>
+      <a href="./fees.html" aria-current="page">3사 요금 한 장</a>
+    </nav>
+    <span class="asof">2026년 12월 요금제 기준</span>
+  </div>
+</header>
+
+<main class="wrap">
+
+  <section class="hero">
+    <h1>배달 3사 수수료·정산일, A4 한 장 정리</h1>
+    <p>배민배달·쿠팡이츠·요기요에서 <b>무엇이 얼마나 빠지고, 언제 통장에 들어오는지</b>만 모았습니다. 가입도, 이메일 입력도 없습니다. 인쇄해서 계산대 옆에 붙여 두세요.</p>
+    <div class="btn-row no-print" style="margin-top:14px">
+      <a class="btn-main" href="./delivery-fees-2026.pdf?utm_source=ddosil-fnb&amp;utm_medium=feesheet&amp;utm_campaign=delivery_calc" target="_blank" rel="noopener">PDF 한 장 받기</a>
+      <a class="btn-sub" href="./index.html?utm_source=ddosil-fnb&amp;utm_medium=feesheet&amp;utm_campaign=delivery_calc">내 매장 숫자로 계산하기</a>
+    </div>
+  </section>
+
+  <section class="card">
+    <h2>1. 한 건에서 빠지는 돈 — 3사 비교</h2>
+    <span class="sub">2026년 12월에 각 사가 공개한 요금표 기준</span>
+    <div class="tbl-wrap">
+      <table class="cmp">
+        <thead>
+          <tr>
+            <th scope="col">구분</th>
+            <th scope="col">배민배달</th>
+            <th scope="col">쿠팡이츠</th>
+            <th scope="col">요기요(요기배달)</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td class="name" data-label="구분">중개수수료</td>
+            <td data-label="배민배달">매출 구간별 7.8% / 6.8% / 2.0%<small>상위 35% 7.8% · 하위 20% 2.0%</small></td>
+            <td data-label="쿠팡이츠">매출 구간별 7.8% / 6.8% / 2.0%<small>상생 요금제, 새 입점은 7.8%부터</small></td>
+            <td data-label="요기요">9.7%에서 성과에 따라 최저 4.7%<small>포장 주문 7.7%</small></td>
+          </tr>
+          <tr>
+            <td class="name" data-label="구분">결제수수료</td>
+            <td data-label="배민배달">카드·간편결제 3.0%<small>연매출 3억 이하 1.4% 등 우대</small></td>
+            <td data-label="쿠팡이츠">카드·간편결제 3.0%<small>연매출 구간별 우대 동일</small></td>
+            <td data-label="요기요">카드·간편결제 3.0%<small>연매출 구간별 우대 동일</small></td>
+          </tr>
+          <tr>
+            <td class="name" data-label="구분">배달비</td>
+            <td data-label="배민배달">사장님 부담<small>지역·구간별 2,400~3,400원</small></td>
+            <td data-label="쿠팡이츠">업주 부담<small>계약 조건에 따라 다름</small></td>
+            <td data-label="요기요">요기배달 이용료 건당 2,900원<small>+ 사장님 부담분</small></td>
+          </tr>
+          <tr>
+            <td class="name" data-label="구분">부가세</td>
+            <td data-label="배민배달">수수료·배달비의 10% 별도</td>
+            <td data-label="쿠팡이츠">수수료·배달비의 10% 별도</td>
+            <td data-label="요기요">수수료·배달비의 10% 별도</td>
+          </tr>
+          <tr>
+            <td class="name" data-label="구분">할인 부담</td>
+            <td data-label="배민배달">내가 건 쿠폰은 사장님 부담</td>
+            <td data-label="쿠팡이츠">내가 건 쿠폰은 사장님 부담</td>
+            <td data-label="요기요">내가 건 쿠폰은 사장님 부담</td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+    <p class="disclaim">수수료율은 매출 규모·계약·프로모션에 따라 달라집니다. 실제 적용 요율은 각 사 사장님 사이트의 계약 정보에서 확인하세요.</p>
+  </section>
+
+  <section class="card">
+    <h2>2. 정산일 — 매출이 통장에 들어오는 날</h2>
+    <span class="sub">세 곳 모두 “매일 정산”입니다. 다른 것은 입금까지 걸리는 영업일 수입니다.</span>
+    <div class="tbl-wrap">
+      <table class="cmp">
+        <thead>
+          <tr>
+            <th scope="col">구분</th>
+            <th scope="col">배민배달</th>
+            <th scope="col">쿠팡이츠</th>
+            <th scope="col">요기요</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td class="name" data-label="구분">정산 주기</td>
+            <td data-label="배민배달">일 단위 정산<small>영업일 기준 3일 후 입금</small></td>
+            <td data-label="쿠팡이츠">일 단위 정산<small>4영업일 후 지갑에 정산</small></td>
+            <td data-label="요기요">일 단위 정산<small>주문일 + 5영업일</small></td>
+          </tr>
+          <tr>
+            <td class="name" data-label="구분">통장 입금</td>
+            <td data-label="배민배달">입금예정일에 자동 입금</td>
+            <td data-label="쿠팡이츠"><b>출금 신청</b>해야 입금<small>정산만으로는 통장에 안 들어옴</small></td>
+            <td data-label="요기요">정산일에 자동 입금</td>
+          </tr>
+          <tr>
+            <td class="name" data-label="구분">주말·공휴일</td>
+            <td data-label="배민배달">영업일에서 제외<small>토·일·공휴일 입금 없음</small></td>
+            <td data-label="쿠팡이츠">영업일 기준</td>
+            <td data-label="요기요">비영업일로 계산</td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+
+    <p style="margin:16px 0 6px;font-size:13.5px;color:var(--ink2)"><b>공휴일이 없는 주 기준, 매출일 → 입금일</b></p>
+    <div class="tbl-wrap">
+      <table class="cmp">
+        <thead>
+          <tr>
+            <th scope="col">매출 발생</th>
+            <th scope="col">배민 (+3영업일)</th>
+            <th scope="col">쿠팡이츠 (+4영업일)</th>
+            <th scope="col">요기요 (+5영업일)</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr><td class="name" data-label="매출 발생">월요일</td><td data-label="배민">목요일</td><td data-label="쿠팡이츠">금요일</td><td data-label="요기요">다음 주 월요일</td></tr>
+          <tr><td class="name" data-label="매출 발생">화요일</td><td data-label="배민">금요일</td><td data-label="쿠팡이츠">다음 주 월요일</td><td data-label="요기요">다음 주 화요일</td></tr>
+          <tr><td class="name" data-label="매출 발생">수요일</td><td data-label="배민">다음 주 월요일</td><td data-label="쿠팡이츠">다음 주 화요일</td><td data-label="요기요">다음 주 수요일</td></tr>
+          <tr><td class="name" data-label="매출 발생">목요일</td><td data-label="배민">다음 주 화요일</td><td data-label="쿠팡이츠">다음 주 수요일</td><td data-label="요기요">다음 주 목요일</td></tr>
+          <tr><td class="name" data-label="매출 발생">금요일</td><td data-label="배민">다음 주 수요일</td><td data-label="쿠팡이츠">다음 주 목요일</td><td data-label="요기요">다음 주 금요일</td></tr>
+          <tr><td class="name" data-label="매출 발생">토·일요일</td><td data-label="배민">다음 주 수요일</td><td data-label="쿠팡이츠">다음 주 목요일</td><td data-label="요기요">다음 주 금요일</td></tr>
+        </tbody>
+      </table>
+    </div>
+    <p class="disclaim">공휴일·연휴가 끼면 그만큼 밀립니다. 명절에는 각 사가 조기 지급을 공지하기도 합니다. 내 매장의 실제 입금예정일은 각 사 정산내역 화면이 기준입니다.</p>
+  </section>
+
+  <section class="card">
+    <h2>3. 정산금 계산 — 이 순서로 빠집니다</h2>
+    <span class="sub">계산기와 같은 공식입니다</span>
+    <p class="formula"><b>정산금</b> = 주문금액 − 내가 부담한 할인 − 중개수수료 − 결제수수료 − 배달비 − 부가세<br>
+      <b>부가세</b> = (중개수수료 + 결제수수료 + 배달비) × 10%<br>
+      <b>진짜 내 몫</b> = 정산금 − (주문금액 × 식자재 원가율)</p>
+    <p style="margin:16px 0 4px;font-size:13.5px;color:var(--ink2)"><b>예시 — 주문 2만원 · 원가율 33% · 배민배달 1구간(7.8%) · 배달비 3,400원</b></p>
+    <ul class="worked">
+      <li><span>주문금액</span><b>20,000원</b></li>
+      <li><span>중개수수료 7.8%</span><b>−1,560원</b></li>
+      <li><span>결제수수료 3.0%</span><b>−600원</b></li>
+      <li><span>배달비(사장님 부담)</span><b>−3,400원</b></li>
+      <li><span>부가세 10%</span><b>−556원</b></li>
+      <li class="total"><span>통장에 들어오는 정산금</span><b>13,884원</b></li>
+      <li><span>식자재 원가 33%</span><b>−6,600원</b></li>
+      <li class="total"><span>진짜 내 몫 (마진율 36.4%)</span><b>7,284원</b></li>
+    </ul>
+  </section>
+
+  <section class="card">
+    <h2>4. 자주 틀리는 세 가지</h2>
+    <span class="sub">정산금이 매출과 안 맞는다고 느낄 때 먼저 보세요</span>
+    <ul class="tips">
+      <li><b>수수료 기준금액이 다릅니다.</b> 쿠팡이츠는 할인 전 주문금액에 수수료가 붙고, 배민·요기요는 내가 부담한 할인을 뺀 금액에 붙습니다. 같은 주문이라도 빠지는 돈이 달라집니다.</li>
+      <li><b>부가세는 ‘돌려받는 돈’이지만 먼저 빠집니다.</b> 사업자는 신고 때 매입세액으로 공제받지만, 통장에 찍히는 정산금에서는 먼저 차감됩니다. 이번 달 현금 흐름은 정산금으로 보세요.</li>
+      <li><b>오늘 들어온 돈은 오늘 매출이 아닙니다.</b> 배민 3영업일·쿠팡이츠 4영업일·요기요 5영업일 전 매출입니다. 정산금과 매출을 비교할 때는 기간을 맞춰야 합니다.</li>
+    </ul>
+  </section>
+
+  <section class="cta">
+    <div class="kicker">여기서 한 걸음 더</div>
+    <h3>한 건은 맞았습니다. 문제는 한 달입니다.</h3>
+    <p>임대료·인건비·로스율까지 넣어 손익분기점을 잡는 원가표와, 오픈 30일 실무 매뉴얼을 한 묶음으로 정리했습니다.</p>
+    <a class="btn-main" href="https://kmong.com/@KOD비즈니스랩?utm_source=ddosil-fnb&amp;utm_medium=cta&amp;utm_campaign=fees_sheet" target="_blank" rel="noopener noreferrer">원가·로스율·손익분기점 실무 패키지 보기 →</a>
+    <p class="fine">크몽 <b>KOD비즈니스랩</b> 스토어의 실무 패키지입니다. 결제는 크몽에서 안전하게 진행됩니다.</p>
+  </section>
+
+  <section class="card">
+    <h2>출처</h2>
+    <span class="sub">2026년 12월 16일 확인</span>
+    <p class="src">
+      · 배달의민족 — 배민외식업광장 「정산의 이해」: 일 단위 정산, 영업일 기준 3일 후 입금, 주말·공휴일 입금 없음 (<a href="https://ceo.baemin.com/guide/12702" target="_blank" rel="noopener noreferrer nofollow">ceo.baemin.com/guide/12702</a>)<br>
+      · 쿠팡이츠 — 정산 정책(2025.4.1 시행): 매일 정산, 4영업일 후 지갑 정산, 출금 신청 절차 (<a href="https://partners.coupangeats.com/start-guide/step-4/5324/" target="_blank" rel="noopener noreferrer nofollow">partners.coupangeats.com</a>)<br>
+      · 요기요 — 사장님사이트 「정산 및 결제」: 매일 발생 매출을 +5영업일 정산, 요기배달 이용료 포함 (<a href="https://partner.yogiyo.co.kr/" target="_blank" rel="noopener noreferrer nofollow">partner.yogiyo.co.kr</a>)<br>
+      · 수수료 구간 — 배민배달 요금 안내, 쿠팡이츠 상생 요금제 안내, 요기요 요금제 안내(2026년 12월 확인)
+    </p>
+    <p class="disclaim">본 요약표는 각 사의 공식 자료가 아니며 공개된 요금제를 정리한 참고 자료입니다. 실제 정산액·정산일은 매장별 계약·프로모션·부가세 신고 방식에 따라 다를 수 있습니다.</p>
+  </section>
+
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <nav class="foot-links" aria-label="사이트 안내">
+      <a href="./index.html">배달앱 마진 계산기</a>
+      <a href="./labor.html">인건비·주휴수당 계산기</a>
+      <a href="./fees.html">배달 3사 수수료·정산일 한 장</a>
+      <a href="./privacy.html">개인정보처리방침</a>
+      <a href="./terms.html">이용약관·면책고지</a>
+      <a href="./contact.html">문의</a>
+    </nav>
+    <p class="foot-disc">본 자료는 각 사의 공식 자료가 아니며 공개된 요금제 기준 참고 자료입니다. 실제 정산액은 매장별 계약·프로모션·부가세 신고 방식에 따라 다를 수 있습니다.</p>
+    <p class="foot-tm">배민·배달의민족, 쿠팡이츠, 요기요는 각 사의 상표이며, 이 사이트는 각 사와 제휴·후원 관계가 없습니다. 요금제와 수수료율은 각 사 공지에 따라 바뀔 수 있습니다.</p>
+    <p class="foot-copy">© 2026 배달앱 실수령 마진 계산기 · 기준 2026년 12월 공개 요금표</p>
+  </div>
+</footer>
+
+</body>
+</html>
