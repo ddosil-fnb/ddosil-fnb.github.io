@@ -12,14 +12,14 @@
 <meta property="og:description" content="수수료·배달비·부가세·원가까지 빼고 남는 돈을 10초에 확인하세요. 2026년 공개 요금제 기준 참고용 시뮬레이터.">
 <meta property="og:locale" content="ko_KR">
 <!--
-  ✅ CTA 링크 상태 (2026-12-16 정리)
-  1) CTA는 크몽 프로필 `KOD비즈니스랩`으로 연결됩니다(상품 승인 전 임시 착지점).
-     ⚠️ 크몽 1호(#919910) 승인 후: 아래 CTA 버튼 href의 `/@KOD비즈니스랩` 부분을 상품 URL
-     (예: https://kmong.com/item/외식업-원가-손익-시뮬레이터-919910)로 교체하고
-     utm_campaign 값은 그대로 두세요. 이 index.html과 work/gh-pages-repo/index.html 두 곳 모두 교체합니다.
-  2) 무료 요약표 섹션(#feesheet)의 PDF는 `delivery-fees-2026.pdf` — 요금제가 바뀌면 PDF도 다시 만드세요
+  ✅ CTA 링크 상태 (2026-12-22 갱신)
+  1) CTA는 크몽 1호 상품 `https://kmong.com/gig/919910`(외식업 창업 원가계산 엑셀 + 손익분기 매뉴얼)으로
+     연결됩니다(2026-12-22 승인 반영, utm_campaign=delivery_calc 유지).
+     같은 내용을 work/delivery-margin-calc/index.html에도 반영합니다.
+  2) CTA 아래 '실무 템플릿' 섹션(#series)은 승인된 크몽 2·3·4호(920035·920091·920159)로 연결됩니다(utm_campaign=series).
+  3) 무료 요약표 섹션(#feesheet)의 PDF는 `delivery-fees-2026.pdf` — 요금제가 바뀌면 PDF도 다시 만드세요
      (스크립트: work/delivery-margin-calc/build_fees_pdf.py, 페이지: fees.html).
-  3) 애드센스 승인 후: 본문의 AdSense Slot 주석을 풀고 data-ad-client / data-ad-slot 입력
+  4) 애드센스 승인 후: 본문의 AdSense Slot 주석을 풀고 data-ad-client / data-ad-slot 입력
 -->
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%230f766e'/%3E%3Crect x='14' y='34' width='8' height='16' rx='2' fill='%23fff'/%3E%3Crect x='28' y='24' width='8' height='26' rx='2' fill='%23fff'/%3E%3Crect x='42' y='14' width='8' height='36' rx='2' fill='%23a7f3d0'/%3E%3C/svg%3E">
 <style>
@@ -225,6 +225,15 @@
   }
   .cta .btn:hover{text-decoration:none;background:#0077ed}
   .cta .fine{font-size:11.5px;color:var(--muted);margin:10px 0 0}
+
+  /* KOD비즈니스랩 실무 템플릿 시리즈 */
+  .series-list{list-style:none;margin:0;padding:0}
+  .series-list li{border-bottom:1px dashed var(--line);padding:10px 0}
+  .series-list li:first-child{padding-top:0}
+  .series-list li:last-child{border-bottom:0;padding-bottom:0}
+  .series-list a{display:flex;align-items:baseline;justify-content:space-between;gap:12px;color:var(--ink);font-weight:700;font-size:14px;line-height:1.45}
+  .series-list a:hover{text-decoration:none;color:var(--brand)}
+  .series-list a span{color:var(--brand);font-weight:700;font-size:13px;white-space:nowrap;flex:0 0 auto}
 
   /* 무료 요약표 · 버튼 */
   .btn-row{display:flex;flex-wrap:wrap;gap:10px;margin-top:14px}
@@ -547,11 +556,24 @@
     <div class="kicker">여기서 한 걸음 더</div>
     <h3>이 숫자, 매달 그대로 나갑니다.</h3>
     <p>계산은 했고, 정리는 아직이죠. 20년 외식업 현장에서 쓰던 원가표·로스율·손익분기점 양식을 한 묶음으로 정리해 두었습니다.</p>
-    <!-- ⚠️ 크몽 1호(#919910) 승인 후: 아래 href의 `@KOD비즈니스랩`을 상품 URL로 교체 (utm_campaign은 유지) -->
-    <a class="btn" href="https://kmong.com/@KOD비즈니스랩?utm_source=ddosil-fnb&amp;utm_medium=cta&amp;utm_campaign=delivery_calc" target="_blank" rel="noopener noreferrer">
+    <!-- 크몽 1호(#919910) 2026-12-22 승인 반영: 상품 URL 직결 (utm_campaign 유지) -->
+    <a class="btn" href="https://kmong.com/gig/919910?utm_source=ddosil-fnb&amp;utm_medium=cta&amp;utm_campaign=delivery_calc" target="_blank" rel="noopener noreferrer">
       원가·로스율·손익분기점 실무 패키지 보기 →
     </a>
-    <p class="fine">크몽 <b>KOD비즈니스랩</b> 스토어의 실무 패키지입니다. 결제는 크몽에서 안전하게 진행됩니다.</p>
+    <p class="fine">크몽 <b>KOD비즈니스랩</b>의 「외식업 창업 원가계산 엑셀 + 손익분기 매뉴얼」 상품입니다. 결제는 크몽에서 안전하게 진행됩니다.</p>
+  </section>
+
+  <!-- KOD비즈니스랩 실무 템플릿 시리즈 — 승인된 크몽 2·3·4호 직결 (utm_campaign=series) -->
+  <section class="card" id="series">
+    <div class="card-h">
+      <h2>함께 보면 좋은 실무 템플릿</h2>
+      <span class="sub">크몽 KOD비즈니스랩</span>
+    </div>
+    <ul class="series-list">
+      <li><a href="https://kmong.com/gig/920035?utm_source=ddosil-fnb&amp;utm_medium=cta&amp;utm_campaign=series" target="_blank" rel="noopener noreferrer">외식업 인사기록카드 보건증 관리 엑셀 + 노무 가이드 <span>인사·노무 →</span></a></li>
+      <li><a href="https://kmong.com/gig/920091?utm_source=ddosil-fnb&amp;utm_medium=cta&amp;utm_campaign=series" target="_blank" rel="noopener noreferrer">외식업 거래처 발주관리 엑셀 + 월발주액과 미지급 자동 <span>발주·미지급 →</span></a></li>
+      <li><a href="https://kmong.com/gig/920159?utm_source=ddosil-fnb&amp;utm_medium=cta&amp;utm_campaign=series" target="_blank" rel="noopener noreferrer">외식업 창업 운영 올인원 패키지 + 엑셀3종과 PDF <span>3종 묶음 →</span></a></li>
+    </ul>
   </section>
 
   <!-- AdSense Slot -->

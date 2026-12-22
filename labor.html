@@ -17,7 +17,8 @@
   ✅ CTA 링크 상태 (2026-12-22 갱신)
   1) CTA는 크몽 2호 상품 `https://kmong.com/gig/920035`(외식업 인사기록카드 보건증 관리 엑셀 + 노무 가이드)로
      연결됩니다. (2026-12-22 11:50 승인 반영, utm_campaign=labor_calc 유지)
-  2) 애드센스 승인 후: 본문의 AdSense Slot 주석을 풀고 data-ad-client / data-ad-slot 입력
+  2) CTA 아래 '실무 템플릿' 섹션(#series)은 승인된 크몽 1·3·4호(919910·920091·920159)로 연결됩니다(utm_campaign=series).
+  3) 애드센스 승인 후: 본문의 AdSense Slot 주석을 풀고 data-ad-client / data-ad-slot 입력
 -->
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%230071e3'/%3E%3Ctext x='32' y='45' font-size='36' font-family='-apple-system,sans-serif' font-weight='700' fill='%23fff' text-anchor='middle'%3E%E2%82%A9%3C/text%3E%3C/svg%3E">
 <style>
@@ -275,6 +276,15 @@
   }
   .cta .btn:hover{text-decoration:none;background:#0077ed}
   .cta .fine{font-size:11.5px;color:var(--muted);margin:10px 0 0}
+
+  /* KOD비즈니스랩 실무 템플릿 시리즈 */
+  .series-list{list-style:none;margin:0;padding:0}
+  .series-list li{border-bottom:1px dashed var(--line);padding:10px 0}
+  .series-list li:first-child{padding-top:0}
+  .series-list li:last-child{border-bottom:0;padding-bottom:0}
+  .series-list a{display:flex;align-items:baseline;justify-content:space-between;gap:12px;color:var(--ink);font-weight:700;font-size:14px;line-height:1.45}
+  .series-list a:hover{text-decoration:none;color:var(--brand)}
+  .series-list a span{color:var(--brand);font-weight:700;font-size:13px;white-space:nowrap;flex:0 0 auto}
 
   /* ad slot */
   .ad-slot{margin:20px 0;min-height:100px;border:1px dashed #d7dde4;border-radius:12px;background:#fbfcfd;display:grid;place-items:center;color:#b6bfc9;font-size:12px}
@@ -579,6 +589,19 @@
       외식업 인사·노무 실무 패키지 보기 →
     </a>
     <p class="fine">크몽 <b>KOD비즈니스랩</b>의 「외식업 인사기록카드 보건증 관리 엑셀 + 노무 가이드」 상품입니다. 결제는 크몽에서 안전하게 진행됩니다.</p>
+  </section>
+
+  <!-- KOD비즈니스랩 실무 템플릿 시리즈 — 승인된 크몽 1·3·4호 직결 (utm_campaign=series) -->
+  <section class="card" id="series">
+    <div class="card-h">
+      <h2>함께 보면 좋은 실무 템플릿</h2>
+      <span class="sub">크몽 KOD비즈니스랩</span>
+    </div>
+    <ul class="series-list">
+      <li><a href="https://kmong.com/gig/919910?utm_source=ddosil-fnb&amp;utm_medium=cta&amp;utm_campaign=series" target="_blank" rel="noopener noreferrer">외식업 창업 원가계산 엑셀 + 손익분기 매뉴얼 <span>원가·손익 →</span></a></li>
+      <li><a href="https://kmong.com/gig/920091?utm_source=ddosil-fnb&amp;utm_medium=cta&amp;utm_campaign=series" target="_blank" rel="noopener noreferrer">외식업 거래처 발주관리 엑셀 + 월발주액과 미지급 자동 <span>발주·미지급 →</span></a></li>
+      <li><a href="https://kmong.com/gig/920159?utm_source=ddosil-fnb&amp;utm_medium=cta&amp;utm_campaign=series" target="_blank" rel="noopener noreferrer">외식업 창업 운영 올인원 패키지 + 엑셀3종과 PDF <span>3종 묶음 →</span></a></li>
+    </ul>
   </section>
 
   <!-- AdSense Slot -->
