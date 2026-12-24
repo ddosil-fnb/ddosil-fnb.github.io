@@ -161,6 +161,9 @@
   .gift.tiger{background:linear-gradient(180deg,#EDF1E9 0%,#F7F4EB 52%,var(--card) 100%);border-color:rgba(111,129,112,.32)}
   .gift.tiger .gift-art{width:132px;margin:0 auto 6px}
   .gift.tiger .gift-art img{display:block;width:100%;height:auto;filter:drop-shadow(0 6px 10px rgba(62,54,46,.11))}
+  .gift.sheep{background:linear-gradient(180deg,#F3EEE0 0%,#FAF6EC 52%,var(--card) 100%);border-color:rgba(138,120,102,.32)}
+  .gift.sheep .gift-art{width:132px;margin:0 auto 6px}
+  .gift.sheep .gift-art img{display:block;width:100%;height:auto;filter:drop-shadow(0 6px 10px rgba(62,54,46,.11))}
 
   /* guide */
   .guide{margin-top:20px;padding:0 16px}
@@ -493,6 +496,7 @@
   var DAYS = ['Sun','Mon','Tue','Wed','Thu','Fri','Sat'];
   var SHOP = 'https://ddosil-fnb.github.io/shop.html';
   var ZAZZLE = 'https://www.zazzle.com/store/kodstudioseoul';
+  var LAMB = 'https://www.zazzle.com/little_lamb_2027_year_of_the_sheep_baby_bodysuit-256892519619590369';
   var INSTA = 'https://www.instagram.com/kod.studiokr/';
 
   var ELEMENTS = {
@@ -646,6 +650,18 @@
           '<a class="btn ghost" href="' + SHOP + '">Browse the Storefront <span aria-hidden="true">↗</span></a>' +
         '</div>' +
         '<p class="dm">Want your Ddi illustrated next? DM us on <a href="' + INSTA + '" target="_blank" rel="noopener">@kod.studiokr</a></p>';
+    } else if (a.id === 'sheep') {
+      g.className = 'gift sheep';
+      g.innerHTML =
+        '<div class="gift-art"><img src="assets/zodiac/sheep-baby.webp" width="440" height="485" alt="Little Lamb — a watercolour baby lamb by KOD Studio" loading="lazy" decoding="async"></div>' +
+        '<p class="eyebrow">A little something · 양(羊)</p>' +
+        '<h3 id="giftTitle">Shop Little Lamb Baby Gifts (2027)</h3>' +
+        '<p class="copy">Our watercolour <strong>Little Lamb</strong> (아기 양) was painted for the gentlest sign of the zodiac — a soft keepsake for 2027 Year of the Sheep (정미년) babies, baby showers, 100-day (백일) and first-birthday (돌) celebrations.</p>' +
+        '<div class="gift-btns">' +
+          '<a class="btn terra" href="' + LAMB + '" target="_blank" rel="noopener">Shop Little Lamb · Zazzle <span aria-hidden="true">↗</span></a>' +
+          '<a class="btn ghost" href="' + SHOP + '">Browse the Storefront <span aria-hidden="true">↗</span></a>' +
+        '</div>' +
+        '<p class="dm">Want your Ddi illustrated next? DM us on <a href="' + INSTA + '" target="_blank" rel="noopener">@kod.studiokr</a></p>';
     } else {
       g.className = 'gift';
       g.innerHTML =
@@ -673,6 +689,8 @@
     art.style.setProperty('--el-tint', el.tint);
     if (a.id === 'tiger') {
       art.innerHTML = '<span class="halo" aria-hidden="true"></span><img src="assets/zodiac/tiger-hobaek.webp" width="440" height="485" alt="Little Tiger — watercolour tiger illustration" decoding="async">';
+    } else if (a.id === 'sheep') {
+      art.innerHTML = '<span class="halo" aria-hidden="true"></span><img src="assets/zodiac/sheep-baby.webp" width="440" height="485" alt="Little Lamb — watercolour lamb illustration" decoding="async">';
     } else {
       art.innerHTML = '<span class="halo" aria-hidden="true"></span><svg viewBox="0 0 120 120" role="img" aria-label="' + a.en + ' illustration"><use href="#i-' + a.id + '"/></svg>';
     }
