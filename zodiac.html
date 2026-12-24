@@ -1,0 +1,832 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Korean Zodiac Calculator — What Is My Ddi (띠)? | KOD STUDIO Seoul</title>
+<meta name="description" content="Find your Korean zodiac animal (Ddi · 띠) from your birthday — using the exact Seollal (Korean Lunar New Year) date for 1920–2030. Twelve animals, five elements, a warm blessing, and Korean baby gifts for showers, 100-day (백일) and Dol (돌) celebrations.">
+<meta name="robots" content="index, follow">
+<meta name="theme-color" content="#F4F1E8">
+<link rel="canonical" href="https://ddosil-fnb.github.io/zodiac.html">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="KOD STUDIO · SEOUL">
+<meta property="og:title" content="Korean Zodiac Calculator — What is your Ddi (띠)?">
+<meta property="og:description" content="Your Korean zodiac turns on Seollal, the Lunar New Year. Enter a birthday to find your Ddi, element, colour and a warm blessing.">
+<meta property="og:url" content="https://ddosil-fnb.github.io/zodiac.html">
+<meta property="og:image" content="https://ddosil-fnb.github.io/assets/zodiac/og-zodiac.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:locale" content="en_US">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Korean Zodiac Calculator — What is your Ddi (띠)?">
+<meta name="twitter:description" content="Your Korean zodiac turns on Seollal, the Lunar New Year. Enter a birthday to find your Ddi.">
+<meta name="twitter:image" content="https://ddosil-fnb.github.io/assets/zodiac/og-zodiac.jpg">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%23F4F1E8'/%3E%3Cpath d='M14 50V30a18 18 0 0 1 36 0v20' fill='none' stroke='%233E362E' stroke-width='5' stroke-linecap='round'/%3E%3Ccircle cx='32' cy='34' r='6' fill='%23C17A5A'/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,500;1,600&family=Inter:wght@400;500;600;700&family=Noto+Serif+KR:wght@500;600;700&display=swap" rel="stylesheet">
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"WebApplication","name":"Korean Zodiac Calculator — Ddi (띠)","url":"https://ddosil-fnb.github.io/zodiac.html","applicationCategory":"LifestyleApplication","operatingSystem":"Any","inLanguage":"en","browserRequirements":"Requires JavaScript","offers":{"@type":"Offer","price":"0","priceCurrency":"USD"},"publisher":{"@type":"Organization","name":"KOD Studio · Seoul","url":"https://ddosil-fnb.github.io/shop.html"}}
+</script>
+<style>
+  :root{
+    --hanji:#F4F1E8; --card:#FBF8F1; --oat:#E4DDD0; --oat2:#EDE7DB;
+    --sage:#9BA896; --sage-d:#6F8170; --ink:#3E362E; --ink2:#5B5146; --muted:#8B7F70;
+    --terra:#C17A5A; --terra-d:#A55F41; --line:rgba(62,54,46,.13);
+    --serif:"Cormorant Garamond","Noto Serif KR",Georgia,"Times New Roman",serif;
+    --kr:"Noto Serif KR",Georgia,serif;
+    --sans:"Inter",-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,"Noto Sans KR",Arial,sans-serif;
+  }
+  *{box-sizing:border-box}
+  html{-webkit-text-size-adjust:100%;scroll-behavior:smooth}
+  body{margin:0;background:var(--oat);color:var(--ink);font-family:var(--sans);font-size:15.5px;line-height:1.55;-webkit-font-smoothing:antialiased;text-rendering:optimizeLegibility}
+  a{color:inherit}
+  button,input{font:inherit;color:inherit}
+  [hidden]{display:none !important}
+  ::selection{background:#E8D3C2}
+  :focus-visible{outline:2px solid var(--terra-d);outline-offset:2px}
+  .sr-only{position:absolute;width:1px;height:1px;padding:0;margin:-1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap;border:0}
+
+  .page{
+    position:relative;max-width:480px;margin:0 auto;min-height:100vh;overflow:hidden;background-color:var(--hanji);
+    background-image:
+      radial-gradient(120% 38% at 100% 0%,rgba(193,122,90,.11),transparent 60%),
+      radial-gradient(90% 30% at 0% 22%,rgba(155,168,150,.20),transparent 62%),
+      radial-gradient(100% 28% at 100% 66%,rgba(155,168,150,.11),transparent 60%);
+    box-shadow:0 0 70px rgba(48,36,22,.18);
+  }
+  .page::before{content:"";display:block;height:4px;background:linear-gradient(90deg,var(--sage) 0%,#BCC5B1 30%,#D3A98D 68%,var(--terra) 100%)}
+
+  /* top bar */
+  .top{display:flex;align-items:center;justify-content:space-between;padding:17px 18px 0}
+  .brand{display:flex;align-items:center;gap:9px;text-decoration:none}
+  .brand-mark{width:30px;height:30px;border-radius:10px;background:var(--ink);color:var(--hanji);display:grid;place-items:center;flex:0 0 auto}
+  .brand-mark svg{width:19px;height:19px;display:block}
+  .brand-txt{font-size:10px;font-weight:700;letter-spacing:.22em;color:var(--ink2)}
+  .top .shop{font-size:10.5px;font-weight:700;letter-spacing:.1em;text-transform:uppercase;color:var(--ink2);text-decoration:none;border-bottom:1px solid rgba(62,54,46,.28);padding-bottom:2px}
+  .top .shop:hover{color:var(--terra-d);border-color:var(--terra-d)}
+
+  /* hero */
+  .hero{padding:28px 22px 4px;text-align:center}
+  .eyebrow{margin:0;font-size:9.5px;font-weight:700;letter-spacing:.26em;text-transform:uppercase;color:var(--terra-d)}
+  h1{margin:10px 0 0;font-family:var(--serif);font-weight:600;font-size:48px;line-height:1;letter-spacing:-.015em;color:var(--ink)}
+  h1 em{font-style:italic;color:var(--terra);padding-left:.09em}
+  .h1-kr{margin:9px 0 0;font-family:var(--kr);font-size:18px;font-weight:600;letter-spacing:.3em;color:var(--ink2)}
+  .h1-kr span{font-family:var(--serif);color:var(--terra);letter-spacing:0;margin:0 4px}
+  .h1-kr i{font-family:var(--serif);font-size:21px;font-weight:600;letter-spacing:.02em;color:var(--ink2)}
+  .lede{margin:15px auto 0;max-width:368px;font-size:13px;line-height:1.68;color:var(--ink2)}
+  .lede strong{font-weight:600;color:var(--ink)}
+
+  /* finder */
+  .finder{margin:18px 16px 0;padding:16px 16px 15px;background:var(--card);border:1px solid var(--line);border-radius:22px;box-shadow:0 8px 26px rgba(72,54,30,.08)}
+  .field-label{display:flex;align-items:baseline;justify-content:space-between;font-size:10.5px;font-weight:700;letter-spacing:.16em;text-transform:uppercase;color:var(--ink2)}
+  .field-label small{font-size:9.5px;font-weight:600;letter-spacing:.08em;text-transform:uppercase;color:var(--muted)}
+  input[type=date]{-webkit-appearance:none;appearance:none;display:block;width:100%;height:56px;margin-top:8px;padding:0 15px;border:1px solid rgba(62,54,46,.22);border-radius:15px;background:var(--hanji);color:var(--ink);font-family:var(--serif);font-size:21px;font-weight:600;letter-spacing:.02em}
+  input[type=date]::-webkit-calendar-picker-indicator{opacity:.6;cursor:pointer}
+  input[type=date]:hover{border-color:rgba(62,54,46,.4)}
+  .btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;width:100%;min-height:52px;padding:0 16px;border-radius:15px;border:0;background:var(--ink);color:var(--hanji);font-size:13px;font-weight:600;letter-spacing:.05em;text-align:center;text-decoration:none;cursor:pointer;transition:transform .12s ease,background .16s ease,border-color .16s ease}
+  .btn:hover{background:#2E2821}
+  .btn:active{transform:scale(.985)}
+  .btn.ghost{background:transparent;color:var(--ink);border:1px solid rgba(62,54,46,.3)}
+  .btn.ghost:hover{background:rgba(62,54,46,.05)}
+  .btn.terra{background:var(--terra-d);color:#FFF9F1}
+  .btn.terra:hover{background:#8E4F35}
+  #findForm .btn{margin-top:9px}
+  .hint{margin:9px 2px 0;font-size:11px;line-height:1.5;color:var(--muted)}
+  .hint.err{color:var(--terra-d);font-weight:600}
+  .quick{margin-top:14px;padding-top:13px;border-top:1px solid var(--line)}
+  .quick-head{margin:0;font-size:9.5px;font-weight:700;letter-spacing:.18em;text-transform:uppercase;color:var(--muted)}
+  .chips{display:grid;grid-template-columns:repeat(4,1fr);gap:6px;margin-top:8px}
+  .chip{display:flex;flex-direction:column;align-items:center;gap:2px;padding:9px 2px 8px;border:1px solid rgba(62,54,46,.16);border-radius:13px;background:var(--hanji);cursor:pointer;transition:.15s ease}
+  .chip b{font-family:var(--serif);font-size:19px;font-weight:600;line-height:1;color:var(--ink)}
+  .chip span{font-size:9px;font-weight:600;color:var(--ink2);letter-spacing:.01em;white-space:nowrap}
+  .chip:hover{border-color:var(--terra);background:#F8F0E3}
+  .chip:active{transform:scale(.97)}
+  .quick-note{margin:9px 0 0;font-size:10.5px;line-height:1.55;color:var(--muted)}
+  .quick-note strong{color:var(--ink2);font-weight:600}
+
+  /* result */
+  .result{margin-top:20px;padding:0 16px;scroll-margin-top:6px}
+  .boundary{display:flex;gap:10px;align-items:flex-start;margin:0 0 12px;padding:12px 14px;border-radius:17px;background:#EDF1E9;border:1px solid rgba(111,129,112,.32);color:#3F4737}
+  .boundary>svg{flex:0 0 auto;width:22px;height:22px;margin-top:1px;color:var(--sage-d)}
+  .boundary p{margin:0;font-size:12px;line-height:1.58}
+  .boundary strong{display:block;font-size:9px;font-weight:700;letter-spacing:.18em;text-transform:uppercase;color:var(--sage-d);margin-bottom:2px}
+  .boundary em{display:block;margin-top:5px;font-style:normal;font-weight:600;font-size:11.5px;color:var(--ink)}
+  .zcard{background:var(--card);border:1px solid var(--line);border-radius:26px;overflow:hidden;box-shadow:0 12px 34px rgba(72,54,30,.10)}
+  @media (prefers-reduced-motion:no-preference){
+    .result:not([hidden]) .zcard{animation:rise .42s cubic-bezier(.2,.7,.2,1) both}
+    @keyframes rise{from{opacity:0;transform:translateY(10px)}to{opacity:1;transform:none}}
+  }
+  .art{position:relative;margin:12px 12px 0;height:252px;border-radius:128px 128px 22px 22px;display:grid;place-items:center;overflow:hidden;border:1px solid rgba(62,54,46,.08);background:radial-gradient(66% 52% at 50% 62%,rgba(155,168,150,.26),transparent 70%),linear-gradient(180deg,#F7F2E6,#EAE3D4)}
+  .art::before{content:"";position:absolute;left:50%;top:50%;width:154px;height:154px;margin:-88px 0 0 -77px;border-radius:50%;background:var(--el-tint,rgba(155,168,150,.28))}
+  .art .halo{position:absolute;left:50%;top:50%;width:198px;height:198px;margin:-110px 0 0 -99px;border-radius:50%;border:1px solid rgba(62,54,46,.13)}
+  .art>svg{position:relative;width:190px;height:190px;margin-bottom:18px;filter:drop-shadow(0 4px 7px rgba(62,54,46,.09))}
+  .art>img{position:relative;width:206px;height:auto;margin-bottom:16px;display:block;filter:drop-shadow(0 6px 10px rgba(62,54,46,.12))}
+  .art-cap{position:absolute;left:0;right:0;bottom:11px;text-align:center;font-size:8.5px;font-weight:700;letter-spacing:.22em;text-transform:uppercase;color:rgba(62,54,46,.55)}
+  .zbody{padding:15px 20px 20px;text-align:center}
+  .zkicker{margin:1px 0 0;font-size:9.5px;font-weight:700;letter-spacing:.26em;text-transform:uppercase;color:var(--terra-d)}
+  .zname{margin:7px 0 0;font-family:var(--kr);font-weight:700;font-size:32px;line-height:1.12;letter-spacing:.01em;color:var(--ink)}
+  .zname .z-en{display:block;margin-top:5px;font-family:var(--serif);font-size:21px;font-weight:600;line-height:1.2;color:var(--ink2)}
+  .zname .z-en i{font-style:italic}
+  .zname .z-en b{font-weight:600}
+  .zcalc{margin:10px auto 0;max-width:330px;font-size:11px;line-height:1.62;color:var(--muted)}
+  .zbadges{display:flex;flex-wrap:wrap;gap:6px;justify-content:center;margin-top:12px}
+  .zbadge{display:inline-flex;align-items:center;gap:6px;padding:6px 10px;border-radius:999px;background:var(--hanji);border:1px solid rgba(62,54,46,.12);font-size:10.5px;font-weight:600;color:var(--ink2);letter-spacing:.01em;line-height:1.2}
+  .zbadge i{width:9px;height:9px;border-radius:50%;display:inline-block;flex:0 0 auto;border:1px solid rgba(62,54,46,.2)}
+  .zcolor{margin:11px 0 0;font-family:var(--serif);font-size:19px;font-weight:600;font-style:italic;color:var(--ink);letter-spacing:.005em}
+  .zcolor span{color:var(--terra);font-style:normal;margin:0 2px}
+  .keywords{list-style:none;display:flex;flex-wrap:wrap;justify-content:center;gap:3px 0;margin:14px 0 0;padding:0}
+  .keywords li{font-size:10.5px;font-weight:700;letter-spacing:.12em;text-transform:uppercase;color:var(--ink2);white-space:nowrap}
+  .keywords li+li::before{content:"·";margin:0 7px;color:var(--terra);font-weight:700}
+  .blessing{margin:15px 0 0;padding:15px 6px 0;border-top:1px solid var(--line);font-family:var(--serif);font-style:italic;font-size:19.5px;line-height:1.42;font-weight:500;color:var(--ink);letter-spacing:.005em}
+  .blessing::before{content:"\201C";color:var(--terra);font-size:26px;line-height:0;vertical-align:-5px;margin-right:1px}
+  .blessing::after{content:"\201D";color:var(--terra);font-size:26px;line-height:0;vertical-align:-7px;margin-left:1px}
+  .zmeta{margin:16px 0 0;border-top:1px solid var(--line);text-align:left}
+  .zmeta>div{display:flex;align-items:baseline;justify-content:space-between;gap:12px;padding:10px 1px;border-bottom:1px solid var(--line)}
+  .zmeta dt{flex:0 0 auto;margin:0;font-size:9.5px;font-weight:700;letter-spacing:.15em;text-transform:uppercase;color:var(--muted)}
+  .zmeta dd{margin:0;font-size:12px;font-weight:600;color:var(--ink2);text-align:right;line-height:1.5}
+  .zmeta dd .dot{margin:0 4px;color:rgba(62,54,46,.35)}
+  .zmeta dd .you{color:var(--ink);text-decoration:underline;text-decoration-color:var(--terra);text-decoration-thickness:1.5px;text-underline-offset:3px}
+  .share-row{display:flex;flex-direction:column;gap:8px;margin-top:16px}
+
+  /* gift */
+  .gift{margin-top:16px;padding:18px 18px 16px;border-radius:24px;background:var(--card);border:1px solid var(--line);box-shadow:0 8px 24px rgba(72,54,30,.07);text-align:center}
+  .gift .eyebrow{color:var(--sage-d)}
+  .gift h3{margin:8px 0 0;font-family:var(--serif);font-size:26px;font-weight:600;line-height:1.12;letter-spacing:-.005em;color:var(--ink)}
+  .gift .copy{margin:9px auto 0;max-width:330px;font-size:12px;line-height:1.64;color:var(--ink2)}
+  .gift .copy strong{font-weight:600;color:var(--ink)}
+  .gift-btns{display:flex;flex-direction:column;gap:8px;margin-top:14px}
+  .dm{margin:12px 0 0;font-size:11px;line-height:1.55;color:var(--muted)}
+  .dm a{color:var(--terra-d);font-weight:600;text-decoration:underline;text-underline-offset:2px}
+  .gift.tiger{background:linear-gradient(180deg,#EDF1E9 0%,#F7F4EB 52%,var(--card) 100%);border-color:rgba(111,129,112,.32)}
+  .gift.tiger .gift-art{width:132px;margin:0 auto 6px}
+  .gift.tiger .gift-art img{display:block;width:100%;height:auto;filter:drop-shadow(0 6px 10px rgba(62,54,46,.11))}
+
+  /* guide */
+  .guide{margin-top:20px;padding:0 16px}
+  .sec-head{display:flex;align-items:baseline;justify-content:space-between;gap:10px;margin:0 2px 8px;padding-top:16px;border-top:1px solid var(--line)}
+  .sec-head h2{margin:0;font-family:var(--serif);font-size:22px;font-weight:600;line-height:1.15;letter-spacing:-.01em;color:var(--ink)}
+  .sec-head span{font-size:8.5px;font-weight:700;letter-spacing:.2em;text-transform:uppercase;color:var(--terra-d);white-space:nowrap}
+  .sec-sub{margin:0 2px 12px;font-size:11.5px;line-height:1.55;color:var(--muted)}
+  .zodiac-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:8px}
+  .animal{display:flex;flex-direction:column;align-items:center;padding:7px 4px 9px;background:var(--card);border:1px solid rgba(62,54,46,.11);border-radius:17px;cursor:pointer;text-align:center;transition:transform .16s ease,border-color .16s ease,box-shadow .16s ease}
+  .animal:hover{border-color:var(--terra);transform:translateY(-1px);box-shadow:0 7px 16px rgba(72,54,30,.09)}
+  .animal:active{transform:scale(.98)}
+  .animal .a-art{width:100%;height:76px;display:grid;place-items:center;border-radius:44px 44px 12px 12px;background:linear-gradient(180deg,#F7F2E6,#ECE6D8)}
+  .animal .a-art svg{width:64px;height:64px}
+  .animal b{margin-top:6px;font-family:var(--kr);font-size:12.5px;font-weight:600;line-height:1.2;color:var(--ink)}
+  .animal span{font-size:9px;color:var(--muted);letter-spacing:.01em;margin-top:1px;white-space:nowrap}
+  .animal em{margin-top:3px;font-style:normal;font-size:9px;font-weight:700;letter-spacing:.1em;color:var(--terra-d)}
+  .howto{display:grid;gap:8px}
+  .step{display:flex;gap:12px;padding:13px 14px;background:var(--card);border:1px solid var(--line);border-radius:17px;text-align:left}
+  .step-n{flex:0 0 auto;width:24px;height:24px;border-radius:50%;background:var(--ink);color:var(--hanji);display:grid;place-items:center;font-family:var(--serif);font-size:14px;font-weight:600;line-height:1;margin-top:1px}
+  .step h4{margin:0;font-size:12.5px;font-weight:700;letter-spacing:.01em;color:var(--ink)}
+  .step p{margin:3px 0 0;font-size:11.5px;line-height:1.58;color:var(--ink2)}
+
+  /* footer */
+  footer{margin-top:24px;padding:22px 20px 30px;text-align:center;border-top:1px solid var(--line);background:linear-gradient(180deg,transparent,rgba(228,221,208,.4))}
+  .f-brand{display:inline-flex;align-items:center;gap:8px;text-decoration:none}
+  .f-brand .brand-mark{width:26px;height:26px;border-radius:9px}
+  .f-brand .brand-mark svg{width:16px;height:16px}
+  .f-brand span{font-size:10px;font-weight:700;letter-spacing:.22em;color:var(--ink2)}
+  .f-links{display:flex;justify-content:center;gap:16px;margin-top:11px;font-size:10.5px;color:var(--ink2)}
+  .f-links a{text-decoration:none;border-bottom:1px solid rgba(62,54,46,.25);padding-bottom:1px}
+  .f-links a:hover{color:var(--terra-d);border-color:var(--terra-d)}
+  .f-note{margin:14px auto 0;max-width:330px;font-size:9.5px;line-height:1.65;color:var(--muted)}
+
+  /* toast */
+  .toast{position:fixed;left:50%;bottom:26px;transform:translate(-50%,14px);max-width:90vw;background:var(--ink);color:var(--hanji);font-size:12px;font-weight:600;letter-spacing:.01em;padding:11px 17px;border-radius:999px;box-shadow:0 10px 28px rgba(0,0,0,.24);opacity:0;pointer-events:none;transition:opacity .24s ease,transform .24s ease;z-index:60;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+  .toast.on{opacity:1;transform:translate(-50%,0)}
+  @media (prefers-reduced-motion:reduce){
+    html{scroll-behavior:auto}
+    *{transition:none !important;animation:none !important}
+  }
+</style>
+</head>
+<body>
+
+<!-- Bespoke line-art Ddi icon sprite (12 animals) -->
+<svg width="0" height="0" style="position:absolute" aria-hidden="true" focusable="false"><defs>
+<symbol id="i-rat" viewBox="0 0 120 120">
+  <g fill="none" stroke="#3E362E" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M80 88c14 1 18 13 9 19-7 4-13-1-11-7"/>
+    <circle cx="44" cy="46" r="12" fill="#E9E1D2"/>
+    <circle cx="44" cy="46" r="5.5" fill="#C17A5A" stroke="none"/>
+    <circle cx="76" cy="46" r="12" fill="#E9E1D2"/>
+    <circle cx="76" cy="46" r="5.5" fill="#C17A5A" stroke="none"/>
+    <path d="M36 74c0-17 11-29 24-29s24 12 24 29c0 13-11 21-24 21s-24-8-24-21Z" fill="#F3ECDD"/>
+    <circle cx="51" cy="70" r="2.4" fill="#3E362E" stroke="none"/>
+    <circle cx="69" cy="70" r="2.4" fill="#3E362E" stroke="none"/>
+    <circle cx="60" cy="78" r="2.8" fill="#C17A5A" stroke="none"/>
+    <path d="M42 82l-11 2M42 87l-10 5M78 82l11 2M78 87l10 5"/>
+  </g>
+</symbol>
+<symbol id="i-ox" viewBox="0 0 120 120">
+  <g fill="none" stroke="#3E362E" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M44 52C36 40 24 36 15 42c8 1 15 6 19 14Z" fill="#E9E1D2"/>
+    <path d="M76 52c8-12 20-16 29-10-8 1-15 6-19 14Z" fill="#E9E1D2"/>
+    <path d="M38 63C30 61 24 64 21 70c6 2 13 1 18-3"/>
+    <path d="M82 63c8-2 14 1 17 7-6 2-13 1-18-3"/>
+    <path d="M35 68c0-19 11-31 25-31s25 12 25 31c0 15-10 25-25 25s-25-10-25-25Z" fill="#F3ECDD"/>
+    <circle cx="49" cy="66" r="2.5" fill="#3E362E" stroke="none"/>
+    <circle cx="71" cy="66" r="2.5" fill="#3E362E" stroke="none"/>
+    <ellipse cx="60" cy="85" rx="15" ry="10.5" fill="#E9E1D2"/>
+    <circle cx="54.5" cy="84" r="1.8" fill="#3E362E" stroke="none"/>
+    <circle cx="65.5" cy="84" r="1.8" fill="#3E362E" stroke="none"/>
+    <path d="M56 90c2 2 6 2 8 0"/>
+  </g>
+</symbol>
+<symbol id="i-tiger" viewBox="0 0 120 120">
+  <g fill="none" stroke="#3E362E" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round">
+    <circle cx="38" cy="43" r="11" fill="#E9E1D2"/>
+    <circle cx="38" cy="43" r="5" fill="#C17A5A" stroke="none"/>
+    <circle cx="82" cy="43" r="11" fill="#E9E1D2"/>
+    <circle cx="82" cy="43" r="5" fill="#C17A5A" stroke="none"/>
+    <path d="M32 67c0-18 12-30 28-30s28 12 28 30c0 16-12 27-28 27s-28-11-28-27Z" fill="#F3ECDD"/>
+    <path d="M52 44v9M60 41v12M68 44v9" stroke="#C17A5A" stroke-width="3"/>
+    <path d="M37 68h10M35 77h11M83 68h-10M85 77h-11" stroke="#C17A5A" stroke-width="3"/>
+    <circle cx="50" cy="68" r="2.5" fill="#3E362E" stroke="none"/>
+    <circle cx="70" cy="68" r="2.5" fill="#3E362E" stroke="none"/>
+    <path d="M55 79h10l-5 6Z" fill="#C17A5A" stroke="#C17A5A"/>
+    <path d="M60 85c0 4-4 6-8 4M60 85c0 4 4 6 8 4"/>
+  </g>
+</symbol>
+<symbol id="i-rabbit" viewBox="0 0 120 120">
+  <g fill="none" stroke="#3E362E" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M50 52C43 38 43 20 50 16c5 3 6 20 5 36" fill="#E9E1D2"/>
+    <path d="M48 46c-3-11-3-21 2-24 2 4 2 15 2 24" stroke="#C17A5A" stroke-width="1.8"/>
+    <path d="M66 52c0-16 3-32 11-33 5 2 4 18-2 33" fill="#E9E1D2"/>
+    <path d="M70 47c1-11 4-20 8-22 2 4-1 15-4 22" stroke="#C17A5A" stroke-width="1.8"/>
+    <path d="M40 104c-2-18 5-31 18-31s20 13 18 31Z" fill="#F3ECDD"/>
+    <circle cx="82" cy="90" r="7" fill="#E9E1D2"/>
+    <circle cx="58" cy="62" r="15" fill="#F3ECDD"/>
+    <circle cx="52" cy="60" r="2.3" fill="#3E362E" stroke="none"/>
+    <circle cx="44.5" cy="66" r="2.4" fill="#C17A5A" stroke="none"/>
+    <path d="M50 104v-9M66 104v-9"/>
+  </g>
+</symbol>
+<symbol id="i-dragon" viewBox="0 0 120 120">
+  <g fill="none" stroke="#3E362E" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M26 100C12 88 16 68 36 64c16-3 26 8 40 6 12-2 18-12 14-22" stroke="#3E362E" stroke-width="14"/>
+    <path d="M26 100C12 88 16 68 36 64c16-3 26 8 40 6 12-2 18-12 14-22" stroke="#F3ECDD" stroke-width="9"/>
+    <path d="M76 46c2-9 13-13 21-8 6 4 7 12 2 17-5 5-14 5-20 0-3-3-4-6-3-9Z" fill="#F3ECDD"/>
+    <path d="M80 40c-2-8-8-13-17-15 5 5 9 10 10 17"/>
+    <path d="M94 40c4-7 3-15-1-20 1 6-1 12-5 16"/>
+    <circle cx="89" cy="50" r="2.3" fill="#3E362E" stroke="none"/>
+    <path d="M101 54c6 2 8 9 5 15M97 61c4 4 3 10-2 14" stroke-width="2"/>
+    <path d="M42 58l3-6 5 5M62 66l4-7 4 7" stroke-width="2"/>
+    <circle cx="52" cy="76" r="1.8" fill="#C17A5A" stroke="none"/>
+    <circle cx="72" cy="70" r="1.8" fill="#C17A5A" stroke="none"/>
+    <circle cx="40" cy="90" r="8" fill="#DDE4D6"/>
+  </g>
+</symbol>
+<symbol id="i-snake" viewBox="0 0 120 120">
+  <g fill="none" stroke="#3E362E" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M28 100C12 94 12 72 32 68c16-3 24 10 38 8 14-2 16-18 4-24-10-5-22-1-24 9-2 12 8 19 20 16 10-3 16-12 14-22" stroke="#3E362E" stroke-width="14"/>
+    <path d="M28 100C12 94 12 72 32 68c16-3 24 10 38 8 14-2 16-18 4-24-10-5-22-1-24 9-2 12 8 19 20 16 10-3 16-12 14-22" stroke="#F3ECDD" stroke-width="9"/>
+    <ellipse cx="86" cy="40" rx="14" ry="10" transform="rotate(-22 86 40)" fill="#F3ECDD"/>
+    <circle cx="92" cy="36" r="2.2" fill="#3E362E" stroke="none"/>
+    <path d="M98 44c5 1 9 0 12-3M110 41l4 4M110 41l2-5" stroke="#C17A5A"/>
+    <circle cx="46" cy="82" r="1.8" fill="#C17A5A" stroke="none"/>
+    <circle cx="66" cy="86" r="1.8" fill="#C17A5A" stroke="none"/>
+  </g>
+</symbol>
+<symbol id="i-horse" viewBox="0 0 120 120">
+  <g fill="none" stroke="#3E362E" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M34 102c0-16 4-30 10-40-10-4-18-12-20-22-2-8 3-14 9-16l5-11 6 9c9-4 19-2 25 6 6 8 9 18 11 28 4 16 7 30 9 46Z" fill="#F3ECDD"/>
+    <path d="M60 22c10-7 22-5 29 3-8 0-14 4-16 12 8-4 18-2 23 6-8-2-16 0-20 8 6 0 12 2 16 8"/>
+    <path d="M62 24c4 4 6 8 7 13" stroke-width="1.8"/>
+    <circle cx="50" cy="40" r="2.5" fill="#3E362E" stroke="none"/>
+    <circle cx="26" cy="55" r="1.9" fill="#3E362E" stroke="none"/>
+    <path d="M24 62c2 2 5 3 8 2"/>
+  </g>
+</symbol>
+<symbol id="i-sheep" viewBox="0 0 120 120">
+  <g fill="none" stroke="#3E362E" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round">
+    <circle cx="44" cy="66" r="14" fill="#F3ECDD"/>
+    <circle cx="76" cy="66" r="14" fill="#F3ECDD"/>
+    <circle cx="60" cy="58" r="16" fill="#F3ECDD"/>
+    <circle cx="50" cy="82" r="12" fill="#F3ECDD"/>
+    <circle cx="70" cy="82" r="12" fill="#F3ECDD"/>
+    <path d="M48 96v8M72 96v8"/>
+    <path d="M45 56c-9-4-14 4-10 11 3 5 9 3 8-2"/>
+    <path d="M75 56c9-4 14 4 10 11-3 5-9 3-8-2"/>
+    <ellipse cx="60" cy="72" rx="14" ry="16" fill="#F3ECDD"/>
+    <circle cx="54" cy="70" r="2.2" fill="#3E362E" stroke="none"/>
+    <circle cx="66" cy="70" r="2.2" fill="#3E362E" stroke="none"/>
+    <path d="M56 82c2 2 6 2 8 0"/>
+  </g>
+</symbol>
+<symbol id="i-monkey" viewBox="0 0 120 120">
+  <g fill="none" stroke="#3E362E" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round">
+    <circle cx="31" cy="60" r="10" fill="#E9E1D2"/>
+    <circle cx="89" cy="60" r="10" fill="#E9E1D2"/>
+    <circle cx="60" cy="58" r="27" fill="#E9E1D2"/>
+    <path d="M60 46c-5-9-21-7-21 6 0 9 8 12 13 18 4 4 6 7 8 11 2-4 4-7 8-11 5-6 13-9 13-18 0-13-16-15-21-6Z" fill="#F3ECDD"/>
+    <circle cx="51" cy="58" r="2.4" fill="#3E362E" stroke="none"/>
+    <circle cx="69" cy="58" r="2.4" fill="#3E362E" stroke="none"/>
+    <path d="M53 68c4 5 10 5 14 0"/>
+    <path d="M56 30c0-6 4-9 8-9"/>
+  </g>
+</symbol>
+<symbol id="i-rooster" viewBox="0 0 120 120">
+  <g fill="none" stroke="#3E362E" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M84 72c14-6 20-18 18-32M86 78c14-4 22-14 26-26M84 84c12 0 22-8 26-18"/>
+    <ellipse cx="68" cy="76" rx="20" ry="17" fill="#F3ECDD"/>
+    <path d="M60 72c6 0 12 4 14 10"/>
+    <circle cx="50" cy="50" r="14" fill="#F3ECDD"/>
+    <path d="M40 40c0-6 6-8 9-4 1-6 8-7 11-2 3-4 8-2 8 3 3-1 5 1 5 4" stroke="#C17A5A" stroke-width="3"/>
+    <path d="M36 50l-10 4 10 5Z" fill="#C17A5A"/>
+    <path d="M42 60c2 6 0 10-3 12-3-4-3-9-1-12" fill="#C17A5A"/>
+    <circle cx="51" cy="48" r="2.4" fill="#3E362E" stroke="none"/>
+    <path d="M62 94v8M74 94v8M58 102h8M70 102h8"/>
+  </g>
+</symbol>
+<symbol id="i-dog" viewBox="0 0 120 120">
+  <g fill="none" stroke="#3E362E" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M72 68c14-2 16-15 8-19-6-2-10 4-6 10"/>
+    <path d="M44 62c-10 8-14 24-12 40h38c0-16-4-30-10-38" fill="#F3ECDD"/>
+    <path d="M40 42L32 24l14 8"/>
+    <path d="M58 34l10-14 4 18"/>
+    <circle cx="52" cy="50" r="15" fill="#F3ECDD"/>
+    <ellipse cx="38" cy="58" rx="9" ry="7" fill="#F3ECDD"/>
+    <circle cx="31" cy="55" r="2.4" fill="#3E362E" stroke="none"/>
+    <circle cx="50" cy="50" r="2.4" fill="#3E362E" stroke="none"/>
+    <path d="M50 78v24"/>
+  </g>
+</symbol>
+<symbol id="i-pig" viewBox="0 0 120 120">
+  <g fill="none" stroke="#3E362E" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M82 68c8-2 12 4 8 10-3 4-8 2-7-2"/>
+    <path d="M38 52c-6-8-4-14 2-14l10 8"/>
+    <path d="M82 52c6-8 4-14-2-14l-10 8"/>
+    <circle cx="58" cy="70" r="24" fill="#F1E1D2"/>
+    <ellipse cx="58" cy="76" rx="12" ry="9" fill="#E9C9B4"/>
+    <circle cx="53.5" cy="76" r="1.8" fill="#3E362E" stroke="none"/>
+    <circle cx="62.5" cy="76" r="1.8" fill="#3E362E" stroke="none"/>
+    <circle cx="47" cy="62" r="2.3" fill="#3E362E" stroke="none"/>
+    <circle cx="69" cy="62" r="2.3" fill="#3E362E" stroke="none"/>
+    <path d="M46 94v8M70 94v8"/>
+  </g>
+</symbol>
+</defs></svg>
+
+<div class="page">
+
+  <header class="top">
+    <a class="brand" href="shop.html" aria-label="KOD Studio · Seoul — shop">
+      <span class="brand-mark"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4.5 20v-8.5a7.5 7.5 0 0 1 15 0V20" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/><circle cx="12" cy="12.2" r="2.6" fill="currentColor"/></svg></span>
+      <span class="brand-txt">KOD STUDIO · SEOUL</span>
+    </a>
+    <a class="shop" href="shop.html">Shop ↗</a>
+  </header>
+
+  <section class="hero">
+    <p class="eyebrow">Seollal tradition · 설날</p>
+    <h1>Korean <em>Zodiac</em></h1>
+    <p class="h1-kr">띠 <span>·</span> <i>Ddi</i></p>
+    <p class="lede">In Korea the year turns at <strong>Seollal</strong> — the Lunar New Year. So a January or February birthday can belong to the animal of the year before. Enter a birthday to find your true Ddi — with its element, colour and a warm blessing.</p>
+  </section>
+
+  <section class="finder" aria-labelledby="finderTitle">
+    <h2 class="sr-only" id="finderTitle">Find your Korean zodiac</h2>
+    <form id="findForm" novalidate>
+      <label class="field-label" for="bday">Birthday <small>Solar · Gregorian</small></label>
+      <input type="date" id="bday" name="bday" min="1920-01-01" max="2030-12-31" required autocomplete="off">
+      <button type="submit" class="btn" id="findBtn">Find my Ddi <span aria-hidden="true">→</span></button>
+      <p class="hint" id="hint">Enter a birthday — yours, or a little one's you're shopping for.</p>
+      <noscript><p class="hint err">This calculator runs in your browser. Please enable JavaScript to see your Ddi.</p></noscript>
+    </form>
+    <div class="quick">
+      <p class="quick-head">Recent &amp; upcoming babies</p>
+      <div class="chips" id="quickChips">
+        <button type="button" class="chip" data-date="2024-06-01"><b>2024</b><span>용 Dragon</span></button>
+        <button type="button" class="chip" data-date="2025-06-01"><b>2025</b><span>사 Snake</span></button>
+        <button type="button" class="chip" data-date="2026-06-01"><b>2026</b><span>말 Horse</span></button>
+        <button type="button" class="chip" data-date="2027-06-01"><b>2027</b><span>양 Sheep</span></button>
+      </div>
+      <p class="quick-note"><strong>2027</strong> is the Year of the Sheep — Seollal falls on <strong>7 February 2027</strong>. A little one born before that day is still a Horse.</p>
+    </div>
+  </section>
+
+  <section class="result" id="result" hidden aria-live="polite">
+    <div class="boundary" id="boundary" hidden>
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 14.5A8.5 8.5 0 0 1 9.5 4a8.5 8.5 0 1 0 10.5 10.5Z"/></svg>
+      <p>
+        <strong>Born before Seollal</strong>
+        <span>Because you were born before Korean Lunar New Year (<span id="bDate"></span>), your traditional Korean Ddi belongs to the previous year!</span>
+        <em id="bExtra"></em>
+      </p>
+    </div>
+
+    <article class="zcard" id="zcard" aria-labelledby="rKr">
+      <div class="art" id="art" data-el="Wood"></div>
+      <div class="zbody">
+        <p class="zkicker">Your Korean Ddi</p>
+        <h2 class="zname"><span id="rKr">호랑이띠</span><span class="z-en"><i id="rRom">Horangi</i> · <b id="rEn">Tiger</b></span></h2>
+        <p class="zcalc" id="rCalc"></p>
+        <div class="zbadges">
+          <span class="zbadge" id="bElem"></span>
+          <span class="zbadge" id="bPillar"></span>
+          <span class="zbadge" id="bColor"></span>
+        </div>
+        <p class="zcolor" id="rColor"></p>
+        <ul class="keywords" id="rKeys"></ul>
+        <blockquote class="blessing" id="rBless"></blockquote>
+        <dl class="zmeta">
+          <div><dt>Best matches</dt><dd id="rMatch"></dd></div>
+          <div><dt id="rYearsLabel">Years of the Tiger</dt><dd id="rYears"></dd></div>
+        </dl>
+        <div class="share-row">
+          <button type="button" class="btn" id="copyBtn">Copy Result Link</button>
+          <button type="button" class="btn ghost" id="againBtn">Try another birthday</button>
+        </div>
+      </div>
+    </article>
+
+    <section class="gift" id="gift" aria-labelledby="giftTitle"></section>
+  </section>
+
+  <section class="guide" aria-labelledby="guideTitle">
+    <div class="sec-head"><h2 id="guideTitle">The twelve Ddi</h2><span>띠 · Twelve animals</span></div>
+    <p class="sec-sub">Tap any animal for a recent year — or enter a birthday above for an exact reading.</p>
+    <div class="zodiac-grid" id="zodiacGrid"></div>
+  </section>
+
+  <section class="guide" aria-labelledby="howTitle">
+    <div class="sec-head"><h2 id="howTitle">How Korea counts a birthday</h2><span>설날 · Seollal</span></div>
+    <div class="howto">
+      <div class="step"><span class="step-n">1</span><div><h4>The year turns at Seollal</h4><p>Seollal (설날), the Korean Lunar New Year, falls between late January and late February. In the traditional Ddi calendar the new year — and its animal — begins on that day, not on 1 January.</p></div></div>
+      <div class="step"><span class="step-n">2</span><div><h4>Born before Seollal?</h4><p>A birthday before that year's Seollal still belongs to the previous animal. We check the exact Seollal date for every year from 1920 to 2030.</p></div></div>
+      <div class="step"><span class="step-n">3</span><div><h4>Twelve animals, sixty colours</h4><p>Each year pairs one of the twelve animals with a heavenly stem, which brings its own element and colour — that's how 2024 became the Blue Dragon (푸른 용) and 2026 the Red Horse (붉은 말).</p></div></div>
+    </div>
+  </section>
+
+  <footer>
+    <a class="f-brand" href="shop.html" aria-label="KOD Studio · Seoul — shop">
+      <span class="brand-mark"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4.5 20v-8.5a7.5 7.5 0 0 1 15 0V20" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/><circle cx="12" cy="12.2" r="2.6" fill="currentColor"/></svg></span>
+      <span>KOD STUDIO · SEOUL</span>
+    </a>
+    <div class="f-links">
+      <a href="shop.html">Storefront</a>
+      <a href="https://www.zazzle.com/store/kodstudioseoul" target="_blank" rel="noopener">Zazzle</a>
+      <a href="https://www.instagram.com/kod.studiokr/" target="_blank" rel="noopener">@kod.studiokr</a>
+    </div>
+    <p class="f-note">Seollal dates 1920–2030 follow the Korea Astronomy and Space Science Institute (KASI) lunar calendar, so they can differ by a day from Chinese New Year (1997, 2027 and 2028 are examples). Made for fun and gifting — no cookies, no tracking, nothing stored.</p>
+  </footer>
+</div>
+
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<script>
+(function(){
+  'use strict';
+
+  /* Korean Lunar New Year (Seollal, KST) — solar dates for lunar 1/1, 1920–2030.
+     Source: Korea Astronomy and Space Science Institute (KASI) lunar calendar data
+     (via the korean_lunar_calendar dataset). Note: KST-based, so 2027-02-07 and
+     2028-01-27 differ by one day from Chinese New Year (Feb 6 / Jan 26). */
+  var SEOLLAL = {1920:"1920-02-20",1921:"1921-02-08",1922:"1922-01-28",1923:"1923-02-16",1924:"1924-02-05",1925:"1925-01-24",1926:"1926-02-13",1927:"1927-02-02",1928:"1928-01-23",1929:"1929-02-10",1930:"1930-01-30",1931:"1931-02-17",1932:"1932-02-06",1933:"1933-01-26",1934:"1934-02-14",1935:"1935-02-04",1936:"1936-01-24",1937:"1937-02-11",1938:"1938-01-31",1939:"1939-02-19",1940:"1940-02-08",1941:"1941-01-27",1942:"1942-02-15",1943:"1943-02-05",1944:"1944-01-26",1945:"1945-02-13",1946:"1946-02-02",1947:"1947-01-22",1948:"1948-02-10",1949:"1949-01-29",1950:"1950-02-17",1951:"1951-02-06",1952:"1952-01-27",1953:"1953-02-14",1954:"1954-02-04",1955:"1955-01-24",1956:"1956-02-12",1957:"1957-01-31",1958:"1958-02-19",1959:"1959-02-08",1960:"1960-01-28",1961:"1961-02-15",1962:"1962-02-05",1963:"1963-01-25",1964:"1964-02-13",1965:"1965-02-02",1966:"1966-01-22",1967:"1967-02-09",1968:"1968-01-30",1969:"1969-02-17",1970:"1970-02-06",1971:"1971-01-27",1972:"1972-02-15",1973:"1973-02-03",1974:"1974-01-23",1975:"1975-02-11",1976:"1976-01-31",1977:"1977-02-18",1978:"1978-02-07",1979:"1979-01-28",1980:"1980-02-16",1981:"1981-02-05",1982:"1982-01-25",1983:"1983-02-13",1984:"1984-02-02",1985:"1985-02-20",1986:"1986-02-09",1987:"1987-01-29",1988:"1988-02-18",1989:"1989-02-06",1990:"1990-01-27",1991:"1991-02-15",1992:"1992-02-04",1993:"1993-01-23",1994:"1994-02-10",1995:"1995-01-31",1996:"1996-02-19",1997:"1997-02-08",1998:"1998-01-28",1999:"1999-02-16",2000:"2000-02-05",2001:"2001-01-24",2002:"2002-02-12",2003:"2003-02-01",2004:"2004-01-22",2005:"2005-02-09",2006:"2006-01-29",2007:"2007-02-18",2008:"2008-02-07",2009:"2009-01-26",2010:"2010-02-14",2011:"2011-02-03",2012:"2012-01-23",2013:"2013-02-10",2014:"2014-01-31",2015:"2015-02-19",2016:"2016-02-08",2017:"2017-01-28",2018:"2018-02-16",2019:"2019-02-05",2020:"2020-01-25",2021:"2021-02-12",2022:"2022-02-01",2023:"2023-01-22",2024:"2024-02-10",2025:"2025-01-29",2026:"2026-02-17",2027:"2027-02-07",2028:"2028-01-27",2029:"2029-02-13",2030:"2030-02-03"};
+
+  var MIN_YEAR = 1920, MAX_YEAR = 2030;
+  var MONTHS = ['Jan','Feb','Mar','Apr','May','Jun','Jul','Aug','Sep','Oct','Nov','Dec'];
+  var DAYS = ['Sun','Mon','Tue','Wed','Thu','Fri','Sat'];
+  var SHOP = 'https://ddosil-fnb.github.io/shop.html';
+  var ZAZZLE = 'https://www.zazzle.com/store/kodstudioseoul';
+  var INSTA = 'https://www.instagram.com/kod.studiokr/';
+
+  var ELEMENTS = {
+    Wood:  {en:'Wood',  ko:'나무', color:'#7A9472', tint:'rgba(122,148,114,.32)'},
+    Fire:  {en:'Fire',  ko:'불',   color:'#C17A5A', tint:'rgba(193,122,90,.26)'},
+    Earth: {en:'Earth', ko:'흙',   color:'#BE9A5F', tint:'rgba(190,154,95,.30)'},
+    Metal: {en:'Metal', ko:'쇠',   color:'#A8A192', tint:'rgba(168,161,146,.32)'},
+    Water: {en:'Water', ko:'물',   color:'#63808F', tint:'rgba(99,128,143,.26)'}
+  };
+
+  /* Heavenly stems (천간): element, yin/yang and the traditional year colour. */
+  var STEMS = [
+    {ko:'갑', rom:'Gap',    el:'Wood',  yy:'Yang', color:'Blue',   colorWord:'푸른', sw:'#4F6D8A'},
+    {ko:'을', rom:'Eul',    el:'Wood',  yy:'Yin',  color:'Green',  colorWord:'푸른', sw:'#6F8F6B'},
+    {ko:'병', rom:'Byeong', el:'Fire',  yy:'Yang', color:'Red',    colorWord:'붉은', sw:'#B9563A'},
+    {ko:'정', rom:'Jeong',  el:'Fire',  yy:'Yin',  color:'Red',    colorWord:'붉은', sw:'#B9563A'},
+    {ko:'무', rom:'Mu',     el:'Earth', yy:'Yang', color:'Yellow', colorWord:'황금', sw:'#C39A4E'},
+    {ko:'기', rom:'Gi',     el:'Earth', yy:'Yin',  color:'Yellow', colorWord:'황금', sw:'#C39A4E'},
+    {ko:'경', rom:'Gyeong', el:'Metal', yy:'Yang', color:'White',  colorWord:'흰',   sw:'#D8D0BF'},
+    {ko:'신', rom:'Sin',    el:'Metal', yy:'Yin',  color:'White',  colorWord:'흰',   sw:'#D8D0BF'},
+    {ko:'임', rom:'Im',     el:'Water', yy:'Yang', color:'Black',  colorWord:'검은', sw:'#3E362E'},
+    {ko:'계', rom:'Gye',    el:'Water', yy:'Yin',  color:'Black',  colorWord:'검은', sw:'#3E362E'}
+  ];
+
+  /* Earthly branches (지지) — index 0 = Rat (자) … 11 = Pig (해). */
+  var BRANCHES = [
+    {ko:'자', rom:'Ja'}, {ko:'축', rom:'Chuk'}, {ko:'인', rom:'In'}, {ko:'묘', rom:'Myo'},
+    {ko:'진', rom:'Jin'}, {ko:'사', rom:'Sa'}, {ko:'오', rom:'O'}, {ko:'미', rom:'Mi'},
+    {ko:'신', rom:'Sin'}, {ko:'유', rom:'Yu'}, {ko:'술', rom:'Sul'}, {ko:'해', rom:'Hae'}
+  ];
+
+  /* The twelve Ddi. Branch element (fixed): Rat/Ox/Pig = Water, Tiger/Rabbit = Wood, etc. */
+  var ANIMALS = [
+    {id:'rat', ddi:'쥐띠', rom:'Jwi', en:'Rat', kr:'쥐', el:'Water',
+     keys:['Quick-witted','Resourceful','Charming'],
+     bless:'May your little one always find the bright path — clever, curious, and quick to turn a small chance into good fortune.'},
+    {id:'ox', ddi:'소띠', rom:'So', en:'Ox', kr:'소', el:'Earth',
+     keys:['Steady','Diligent','Trustworthy'],
+     bless:'May your little one grow strong and patient — every step taken with care, and every harvest sweet.'},
+    {id:'tiger', ddi:'호랑이띠', rom:'Horangi', en:'Tiger', kr:'호랑이', el:'Wood',
+     keys:['Courageous','Independent','Magnetic'],
+     bless:'May your little one meet the world with a brave heart and bright eyes — guardian of the mountain, gentle soul.'},
+    {id:'rabbit', ddi:'토끼띠', rom:'Tokki', en:'Rabbit', kr:'토끼', el:'Wood',
+     keys:['Gentle','Graceful','Discerning'],
+     bless:'May your little one lead a life of gentle grace — lucky as the moon rabbit, and loved at every turn.'},
+    {id:'dragon', ddi:'용띠', rom:'Yong', en:'Dragon', kr:'용', el:'Earth',
+     keys:['Ambitious','Charismatic','Visionary'],
+     bless:'May your little one rise high and far like the dragon in the clouds — blessed with courage, wisdom, and abundant luck.'},
+    {id:'snake', ddi:'뱀띠', rom:'Baem', en:'Snake', kr:'뱀', el:'Fire',
+     keys:['Wise','Intuitive','Elegant'],
+     bless:'May your little one move through the world with quiet wisdom — graceful, intuitive, and never far from good fortune.'},
+    {id:'horse', ddi:'말띠', rom:'Mal', en:'Horse', kr:'말', el:'Fire',
+     keys:['Free-spirited','Energetic','Warm'],
+     bless:'May your little one gallop toward every dream — full of energy, sunshine, and open horizons.'},
+    {id:'sheep', ddi:'양띠', rom:'Yang', en:'Sheep', kr:'양', el:'Earth',
+     keys:['Kind','Creative','Harmonious'],
+     bless:'May your little one live surrounded by warmth — gentle-hearted, creative, and forever at peace.'},
+    {id:'monkey', ddi:'원숭이띠', rom:'Wonsungi', en:'Monkey', kr:'원숭이', el:'Metal',
+     keys:['Clever','Playful','Inventive'],
+     bless:'May your little one delight in every discovery — bright, playful, and quick to find joy in almost everything.'},
+    {id:'rooster', ddi:'닭띠', rom:'Dak', en:'Rooster', kr:'닭', el:'Metal',
+     keys:['Confident','Precise','Honest'],
+     bless:'May your little one wake each morning with a song — confident, bright, and honest in all things.'},
+    {id:'dog', ddi:'개띠', rom:'Gae', en:'Dog', kr:'개', el:'Earth',
+     keys:['Loyal','Sincere','Protective'],
+     bless:'May your little one always be met with love that matches their own — loyal, faithful, and true-hearted.'},
+    {id:'pig', ddi:'돼지띠', rom:'Dwaeji', en:'Pig', kr:'돼지', el:'Water',
+     keys:['Generous','Warm','Lucky'],
+     bless:'May your little one live rich in love and fortune — generous of heart, warm of spirit, and often blessed with luck.'}
+  ];
+
+  /* 삼합 (three-harmony) groups in traditional order: 申子辰 · 寅午戌 · 巳酉丑 · 亥卯未 */
+  var TRIPLES = [[8,0,4],[2,6,10],[5,9,1],[11,3,7]];
+  /* 육합 (six-harmony partner): Rat–Ox, Tiger–Pig, Rabbit–Dog, Dragon–Rooster, Snake–Monkey, Horse–Sheep */
+  var LIUHE = [1,0,11,10,9,8,7,6,5,4,3,2];
+  /* Representative recent year for each animal in the gallery (index = branch). */
+  var REP_YEAR = [2020,2021,2022,2023,2024,2025,2026,2027,2028,2029,2030,2019];
+
+  var current = null;
+
+  function $(id){ return document.getElementById(id); }
+  function mod(n, m){ return ((n % m) + m) % m; }
+
+  function parseISO(v){
+    if (typeof v !== 'string') return null;
+    var m = /^(\d{4})-(\d{2})-(\d{2})$/.exec(v.trim());
+    if (!m) return null;
+    var y = +m[1], mo = +m[2], d = +m[3];
+    if (mo < 1 || mo > 12 || d < 1 || d > 31) return null;
+    var t = new Date(Date.UTC(y, mo - 1, d));
+    if (t.getUTCFullYear() !== y || t.getUTCMonth() !== mo - 1 || t.getUTCDate() !== d) return null;
+    return {year:y, month:mo, day:d, iso:m[1] + '-' + m[2] + '-' + m[3]};
+  }
+  function fmtDate(iso){
+    var p = parseISO(iso); if (!p) return iso;
+    return p.day + ' ' + MONTHS[p.month - 1] + ' ' + p.year;
+  }
+  function weekday(iso){
+    var p = parseISO(iso); if (!p) return '';
+    return DAYS[new Date(Date.UTC(p.year, p.month - 1, p.day)).getUTCDay()];
+  }
+
+  /* Core date maths: a birthday before that year's Seollal belongs to the previous year. */
+  function compute(p){
+    var seollal = SEOLLAL[p.year];
+    if (!seollal) return null;
+    var before = p.iso < seollal;
+    var ddiYear = before ? p.year - 1 : p.year;
+    var bi = mod(ddiYear - 4, 12);
+    var si = mod(ddiYear - 4, 10);
+    return {before:before, onSeollal:(p.iso === seollal), seollal:seollal, ddiYear:ddiYear,
+            bi:bi, si:si, animal:ANIMALS[bi], stem:STEMS[si], branch:BRANCHES[bi]};
+  }
+
+  function yearsFor(bi){
+    var nowY = new Date().getFullYear();
+    var recent = nowY - mod(mod(nowY - 4, 12) - bi, 12);
+    var out = [];
+    for (var k = -1; k <= 1; k++) out.push(recent + 12 * k);
+    return out;
+  }
+
+  function showHint(msg, isErr){
+    var h = $('hint');
+    h.textContent = msg;
+    h.classList.toggle('err', !!isErr);
+  }
+
+  function buildGallery(){
+    var html = '';
+    for (var i = 0; i < ANIMALS.length; i++) {
+      var a = ANIMALS[i], y = REP_YEAR[i];
+      html += '<button type="button" class="animal" data-date="' + y + '-06-01" aria-label="' + a.en + ' — see the ' + y + ' example">' +
+        '<span class="a-art"><svg viewBox="0 0 120 120" aria-hidden="true"><use href="#i-' + a.id + '"/></svg></span>' +
+        '<b>' + a.ddi + '</b><span>' + a.rom + ' · ' + a.en + '</span><em>' + y + '</em></button>';
+    }
+    $('zodiacGrid').innerHTML = html;
+  }
+
+  function renderGift(a){
+    var g = $('gift');
+    if (a.id === 'tiger') {
+      g.className = 'gift tiger';
+      g.innerHTML =
+        '<div class="gift-art"><img src="assets/zodiac/tiger-hobaek.webp" width="440" height="485" alt="Little Tiger — a watercolour baby tiger by KOD Studio" loading="lazy" decoding="async"></div>' +
+        '<p class="eyebrow">A little something · 복</p>' +
+        '<h3 id="giftTitle">Shop Little Tiger Baby Gifts</h3>' +
+        '<p class="copy">Our watercolour <strong>Little Tiger</strong> (아기호백이) was painted for the gentlest of tigers — a soft keepsake for baby showers, 100-day (백일) and first-birthday (돌) celebrations.</p>' +
+        '<div class="gift-btns">' +
+          '<a class="btn terra" href="' + ZAZZLE + '" target="_blank" rel="noopener">Shop Little Tiger · Zazzle <span aria-hidden="true">↗</span></a>' +
+          '<a class="btn ghost" href="' + SHOP + '">Browse the Storefront <span aria-hidden="true">↗</span></a>' +
+        '</div>' +
+        '<p class="dm">Want your Ddi illustrated next? DM us on <a href="' + INSTA + '" target="_blank" rel="noopener">@kod.studiokr</a></p>';
+    } else {
+      g.className = 'gift';
+      g.innerHTML =
+        '<p class="eyebrow">A little something · 복 (Bok)</p>' +
+        '<h3 id="giftTitle">Shop Korean Blessing Bok (복) Baby Gifts</h3>' +
+        '<p class="copy">Fortune, health and luck in our modern Korean palette of hanji cream, sage and terracotta — keepsakes for baby showers, 100-day (백일) and first-birthday (돌) tables.</p>' +
+        '<div class="gift-btns">' +
+          '<a class="btn" href="' + SHOP + '">Shop Bok (복) Baby Gifts <span aria-hidden="true">↗</span></a>' +
+          '<a class="btn ghost" href="' + ZAZZLE + '" target="_blank" rel="noopener">Zazzle Store <span aria-hidden="true">↗</span></a>' +
+        '</div>' +
+        '<p class="dm">Want your Ddi illustrated next? DM us on <a href="' + INSTA + '" target="_blank" rel="noopener">@kod.studiokr</a></p>';
+    }
+  }
+
+  function render(p, opts){
+    opts = opts || {};
+    var c = compute(p);
+    if (!c) { showHint('Verified Seollal dates are available for birthdays from 1920 to 2030.', true); return; }
+    current = {p:p, c:c};
+    var a = c.animal, st = c.stem, el = ELEMENTS[a.el], br = c.branch;
+
+    /* illustration */
+    var art = $('art');
+    art.setAttribute('data-el', a.el);
+    art.style.setProperty('--el-tint', el.tint);
+    if (a.id === 'tiger') {
+      art.innerHTML = '<span class="halo" aria-hidden="true"></span><img src="assets/zodiac/tiger-hobaek.webp" width="440" height="485" alt="Little Tiger — watercolour tiger illustration" decoding="async">';
+    } else {
+      art.innerHTML = '<span class="halo" aria-hidden="true"></span><svg viewBox="0 0 120 120" role="img" aria-label="' + a.en + ' illustration"><use href="#i-' + a.id + '"/></svg>';
+    }
+    art.insertAdjacentHTML('beforeend', '<span class="art-cap">Ddi element · ' + el.en + ' ' + el.ko + '</span>');
+
+    /* names */
+    $('rKr').textContent = a.ddi;
+    $('rRom').textContent = a.rom;
+    $('rEn').textContent = a.en;
+
+    /* Seollal boundary badge */
+    var bd = $('boundary');
+    if (c.before) {
+      $('bDate').textContent = c.seollal;
+      $('bExtra').textContent = 'Counted as ' + c.ddiYear + ' — Year of the ' + a.en + '.';
+      bd.hidden = false;
+    } else {
+      bd.hidden = true;
+    }
+
+    /* how it was counted */
+    var sel = weekday(c.seollal) + ' ' + fmtDate(c.seollal);
+    var calc;
+    if (c.before) calc = 'Born ' + fmtDate(p.iso) + ' · before Seollal (' + sel + ') → counted in ' + c.ddiYear + ', Year of the ' + a.en + '.';
+    else if (c.onSeollal) calc = 'Born ' + fmtDate(p.iso) + ' · on Seollal (' + sel + ') → ' + c.ddiYear + ', Year of the ' + a.en + '.';
+    else calc = 'Born ' + fmtDate(p.iso) + ' · after Seollal (' + sel + ') → ' + c.ddiYear + ', Year of the ' + a.en + '.';
+    $('rCalc').textContent = calc;
+
+    /* badges */
+    var ddiYy = (c.bi % 2 === 0) ? 'Yang' : 'Yin';
+    $('bElem').innerHTML = '<i style="background:' + el.color + '"></i>Ddi element · ' + el.en + ' ' + el.ko + ' · ' + ddiYy;
+    $('bPillar').textContent = st.ko + br.ko + ' ' + st.rom + '-' + br.rom.toLowerCase() + ' · ' + st.yy + ' ' + st.el;
+    $('bColor').innerHTML = '<i style="background:' + st.sw + '"></i>' + st.color + ' · ' + st.colorWord;
+    $('rColor').innerHTML = st.color + ' ' + a.en + ' <span>·</span> ' + st.colorWord + ' ' + a.kr;
+
+    /* keywords + blessing */
+    $('rKeys').innerHTML = a.keys.map(function(k){ return '<li>' + k + '</li>'; }).join('');
+    $('rBless').textContent = a.bless;
+
+    /* matches: the two 삼합 partners (in traditional order) + the 육합 partner */
+    var mIdx = [];
+    for (var ti = 0; ti < TRIPLES.length; ti++) {
+      if (TRIPLES[ti].indexOf(c.bi) !== -1) {
+        mIdx = TRIPLES[ti].filter(function(x){ return x !== c.bi; });
+        break;
+      }
+    }
+    mIdx.push(LIUHE[c.bi]);
+    $('rMatch').textContent = mIdx.map(function(i){ return ANIMALS[i].en; }).join(' · ');
+
+    /* years */
+    $('rYearsLabel').textContent = 'Years of the ' + a.en;
+    $('rYears').innerHTML = yearsFor(c.bi).map(function(y){
+      return '<span' + (y === c.ddiYear ? ' class="you"' : '') + '>' + y + '</span>';
+    }).join('<span class="dot">·</span>');
+
+    renderGift(a);
+
+    $('result').hidden = false;
+    showHint('Enter a birthday — yours, or a little one\'s you\'re shopping for.', false);
+
+    try { history.replaceState(null, '', location.pathname + '?date=' + p.iso); } catch (e) {}
+
+    if (opts.scroll) {
+      var box = $('result');
+      try { box.scrollIntoView({behavior: opts.smooth ? 'smooth' : 'auto', block: 'start'}); }
+      catch (e2) { box.scrollIntoView(); }
+    }
+  }
+
+  function go(iso, smooth){
+    var p = parseISO(iso);
+    if (!p) { showHint('Please choose a birthday first.', true); return; }
+    if (p.year < MIN_YEAR || p.year > MAX_YEAR) { showHint('Verified Seollal dates are available for birthdays from 1920 to 2030.', true); return; }
+    $('bday').value = p.iso;
+    render(p, {scroll:true, smooth: smooth !== false});
+  }
+
+  var toastTimer = null;
+  function toast(msg){
+    var t = $('toast');
+    t.textContent = msg;
+    t.classList.add('on');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ t.classList.remove('on'); }, 2400);
+  }
+
+  function fallbackCopy(text){
+    try {
+      var ta = document.createElement('textarea');
+      ta.value = text; ta.setAttribute('readonly', '');
+      ta.style.position = 'fixed'; ta.style.top = '-1000px'; ta.style.opacity = '0';
+      document.body.appendChild(ta);
+      ta.select(); ta.setSelectionRange(0, text.length);
+      var ok = document.execCommand('copy');
+      document.body.removeChild(ta);
+      return ok;
+    } catch (e) { return false; }
+  }
+
+  function copyLink(){
+    if (!current) return;
+    var url = location.href.split('#')[0].split('?')[0] + '?date=' + current.p.iso;
+    function done(ok){
+      if (ok) {
+        toast('Link copied — share this Ddi');
+        $('copyBtn').textContent = '✓ Link copied';
+        setTimeout(function(){ $('copyBtn').textContent = 'Copy Result Link'; }, 2200);
+      } else {
+        toast('Copy failed');
+      }
+    }
+    if (navigator.clipboard && navigator.clipboard.writeText) {
+      navigator.clipboard.writeText(url).then(function(){ done(true); }, function(){ done(fallbackCopy(url)); });
+    } else {
+      done(fallbackCopy(url));
+    }
+  }
+
+  /* events */
+  $('findForm').addEventListener('submit', function(e){
+    e.preventDefault();
+    go($('bday').value, true);
+  });
+  $('bday').addEventListener('change', function(){
+    if (this.value) go(this.value, true);
+  });
+  $('quickChips').addEventListener('click', function(e){
+    var b = e.target.closest ? e.target.closest('button.chip') : null;
+    if (b) go(b.getAttribute('data-date'), true);
+  });
+  $('zodiacGrid').addEventListener('click', function(e){
+    var b = e.target.closest ? e.target.closest('button.animal') : null;
+    if (b) go(b.getAttribute('data-date'), true);
+  });
+  $('againBtn').addEventListener('click', function(){
+    var f = document.querySelector('.finder');
+    try { f.scrollIntoView({behavior:'smooth', block:'center'}); } catch (e) { f.scrollIntoView(); }
+    setTimeout(function(){ try { $('bday').focus(); } catch (e) {} }, 350);
+  });
+  $('copyBtn').addEventListener('click', copyLink);
+
+  /* init */
+  buildGallery();
+  (function(){
+    var q = null;
+    try { q = new URLSearchParams(location.search).get('date'); } catch (e) {}
+    if (!q) return;
+    var p = parseISO(q);
+    if (!p || p.year < MIN_YEAR || p.year > MAX_YEAR) return;
+    $('bday').value = p.iso;
+    render(p, {scroll:true, smooth:false});
+  })();
+})();
+</script>
+</body>
+</html>
