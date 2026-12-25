@@ -94,6 +94,42 @@
   .cta.ghost{background:rgba(255,252,244,.82);border-color:rgba(31,26,20,.18);color:#2a231b;box-shadow:none}
   .cta.ghost:hover{border-color:var(--orange);color:var(--orange-deep)}
 
+  /* Haenarae lookbook film */
+  .film{
+    display:grid;grid-template-columns:minmax(0,42%) minmax(0,1fr);gap:14px;align-items:start;
+    margin:0 14px 14px;padding:10px;border:1px solid rgba(31,26,20,.10);border-radius:16px;
+    background:var(--card);box-shadow:0 3px 12px rgba(70,48,12,.06);
+  }
+  .grid > .film{grid-column:1/-1;margin:0 0 2px}
+  .film-frame{position:relative;width:100%;aspect-ratio:9/16;border-radius:12px;overflow:hidden;background:#cfc5b2}
+  .film-frame video{display:block;width:100%;height:100%;object-fit:cover}
+  .film-tag{
+    position:absolute;left:8px;top:8px;display:inline-flex;align-items:center;gap:5px;
+    padding:4px 7px;border-radius:8px;background:rgba(31,26,20,.78);color:#fdf8ec;
+    font-size:8.5px;font-weight:800;letter-spacing:.12em;line-height:1;pointer-events:none;
+  }
+  .film-tag::before{content:"";width:5px;height:5px;border-radius:50%;background:#ff7a3d;box-shadow:0 0 0 2px rgba(255,122,61,.28)}
+  .film-copy{display:flex;flex-direction:column;min-width:0}
+  .film-kicker{margin:1px 0 5px;font-size:8.5px;font-weight:800;letter-spacing:.14em;line-height:1.35;color:var(--orange-deep)}
+  .film-title{margin:0;font-family:var(--serif);font-size:23px;line-height:1.05;font-weight:800;letter-spacing:-.015em;color:var(--ink)}
+  .film-title em{font-style:italic;font-weight:700;color:#7a4b2a}
+  .film-desc{margin:7px 0 0;font-size:10.8px;line-height:1.5;color:var(--ink2)}
+  .film-links{margin-top:auto;padding-top:9px;display:flex;flex-direction:column;gap:6px}
+  .film-link{
+    display:flex;flex-direction:column;align-items:flex-start;gap:1px;padding:6px 8px 7px;
+    border:1px solid rgba(31,26,20,.16);border-radius:10px;background:rgba(247,238,219,.72);
+    transition:.15s ease;
+  }
+  .film-link:hover{border-color:var(--orange);background:#fffaf0}
+  .film-link:active{transform:translateY(1px)}
+  .film-link .look{font-size:8px;font-weight:800;letter-spacing:.12em;color:var(--orange-deep);line-height:1.2}
+  .film-link .name{font-size:11px;font-weight:800;line-height:1.25;color:var(--ink)}
+  .film-link .meta{font-size:9.5px;font-weight:600;line-height:1.3;color:var(--muted);font-variant-numeric:tabular-nums}
+  .film-link.solid{background:var(--orange);border-color:#b9451a}
+  .film-link.solid .look,.film-link.solid .meta{color:#ffe4cf}
+  .film-link.solid .name{color:#fff9ef}
+  .film-link.solid:hover{filter:brightness(1.06);border-color:#b9451a;background:var(--orange)}
+
   /* cards */
   .grid{display:grid;grid-template-columns:1fr 1fr;gap:12px;padding:0 14px 10px}
   .grid.single{grid-template-columns:1fr}
@@ -154,6 +190,11 @@
     .page{margin-top:24px;margin-bottom:24px;min-height:calc(100vh - 48px);border-radius:22px}
     .page::before{border-radius:22px 22px 0 0}
   }
+  @media (max-width:379px){
+    .film{grid-template-columns:1fr;gap:10px}
+    .film-frame{max-width:230px;margin:0 auto}
+    .film-links{margin-top:0}
+  }
   @media (max-width:359px){
     .grid{gap:8px;padding:0 10px 10px}
     h1{font-size:28px}
@@ -193,6 +234,32 @@
   <p class="sec-sub">The seven looks from today's Reels lookbook — each one in Tee, Sweatshirt or Hoodie. Same art, your cut.</p>
 
   <section class="grid" aria-label="New · Reels Lookbook Apparel — seven looks in Tee, Sweatshirt or Hoodie">
+
+    <section class="film" aria-label="Haenarae · Seoul Studio Lookbook — 3 looks in motion">
+      <div class="film-frame">
+        <video width="720" height="1280" autoplay loop muted playsinline preload="metadata" poster="assets/video/haenarae-lookbook-poster.jpg" aria-label="Haenarae dancing in three KOD Studio tees — Collect Moments, Neon Pink Tiger &amp; Peony, and Good Luck Charm">
+          <source src="assets/video/haenarae-lookbook-loop.mp4" type="video/mp4">
+        </video>
+        <span class="film-tag">0:07 LOOP</span>
+      </div>
+      <div class="film-copy">
+        <p class="film-kicker">HAENARAE · SEOUL STUDIO LOOKBOOK</p>
+        <h3 class="film-title">3 Looks <em>in Motion</em></h3>
+        <p class="film-desc">One silent studio loop in three of today's Reels tees — black Collect Moments, white Neon Pink Tiger &amp; Peony, and cream Good Luck Charm.</p>
+        <div class="film-links">
+          <a class="film-link solid" href="https://www.zazzle.com/neon_pink_tiger_peony_korean_minhwa_tee-256451308388945688" target="_blank" rel="noopener">
+            <span class="look">LOOK 02 · WHITE TEE</span>
+            <span class="name">Neon Pink Tiger &amp; Peony Tee</span>
+            <span class="meta">$20.43 · Zazzle ↗</span>
+          </a>
+          <a class="film-link" href="https://www.teepublic.com/tank-top/103816105-collect-moments-not-things-korean-mugunghwa" target="_blank" rel="noopener">
+            <span class="look">LOOK 01 · BLACK</span>
+            <span class="name">Collect Moments Not Things</span>
+            <span class="meta">Tank Top $18 · TeePublic ↗</span>
+          </a>
+        </div>
+      </div>
+    </section>
 
     <!-- 01 Zero Stress Club Jindo Dog -->
     <article class="card">
@@ -820,7 +887,7 @@
   <footer class="foot">
     <p class="foot-brand">KOD STUDIO · SEOUL — PARIS</p>
     <p>Tapping a button opens that item on Zazzle, TeePublic or Gumroad in a new tab. Payment and shipping are handled by each store.</p>
-    <p>Prices: new lookbook, 2027 calendar and hat cards show Zazzle list prices (USD) as published Dec 23–24, 2026; baby &amp; 2027 sheep cards show the Zazzle sale price checked Dec 25, 2026 (list price struck through); earlier picks show the sale price checked Dec 22, 2026. Zazzle promotions may lower the checkout price.</p>
+    <p>Prices: new lookbook, 2027 calendar and hat cards show Zazzle list prices (USD) as published Dec 23–24, 2026; baby &amp; 2027 sheep cards show the Zazzle sale price checked Dec 25, 2026 (list price struck through); lookbook film links show the Zazzle &amp; TeePublic sale price checked Dec 25, 2026; earlier picks show the sale price checked Dec 22, 2026. Zazzle promotions may lower the checkout price.</p>
     <p class="ai">Every piece is art-directed by a human and made with digital &amp; AI tools. · Made in Seoul</p>
   </footer>
 
