@@ -164,6 +164,9 @@
   .gift.sheep{background:linear-gradient(180deg,#F3EEE0 0%,#FAF6EC 52%,var(--card) 100%);border-color:rgba(138,120,102,.32)}
   .gift.sheep .gift-art{width:132px;margin:0 auto 6px}
   .gift.sheep .gift-art img{display:block;width:100%;height:auto;filter:drop-shadow(0 6px 10px rgba(62,54,46,.11))}
+  .gift.horse,.gift.snake,.gift.dragon,.gift.rabbit,.gift.ox,.gift.rat,.gift.pig,.gift.dog,.gift.rooster,.gift.monkey{background:linear-gradient(180deg,#F3EEE0 0%,#FAF6EC 52%,var(--card) 100%);border-color:rgba(138,120,102,.32)}
+  .gift.horse .gift-art,.gift.snake .gift-art,.gift.dragon .gift-art,.gift.rabbit .gift-art,.gift.ox .gift-art,.gift.rat .gift-art,.gift.pig .gift-art,.gift.dog .gift-art,.gift.rooster .gift-art,.gift.monkey .gift-art{width:132px;margin:0 auto 6px}
+  .gift.horse .gift-art img,.gift.snake .gift-art img,.gift.dragon .gift-art img,.gift.rabbit .gift-art img,.gift.ox .gift-art img,.gift.rat .gift-art img,.gift.pig .gift-art img,.gift.dog .gift-art img,.gift.rooster .gift-art img,.gift.monkey .gift-art img{display:block;width:100%;height:auto;filter:drop-shadow(0 6px 10px rgba(62,54,46,.11))}
 
   /* guide */
   .guide{margin-top:20px;padding:0 16px}
@@ -498,6 +501,29 @@
   var ZAZZLE = 'https://www.zazzle.com/store/kodstudioseoul';
   var LAMB = 'https://www.zazzle.com/little_lamb_2027_year_of_the_sheep_baby_bodysuit-256892519619590369';
   var INSTA = 'https://www.instagram.com/kod.studiokr/';
+  /* 2026–2016 십이지 아기 바디수트 (Zazzle KodStudioSeoul, 2026-12-26 게시 확인분만) */
+  var BABY10 = {
+    horse: {url:'https://www.zazzle.com/little_horse_2026_year_of_the_horse_baby_bodysuit-256958219248437753', img:'horse-baby.webp', alt:'Little Horse — watercolour horse illustration', cls:'gift horse', eyebrow:'A little something · 말', title:'Shop Little Horse Baby Gifts (2026)', btn:'Shop Little Horse · Zazzle',
+      copy:'Our watercolour <strong>Little Horse</strong> (아기 말) was painted for the free-spirited Horse — a soft keepsake for 2026 Year of the Horse (병오년) babies, baby showers, 100-day (백일) and first-birthday (돌) celebrations.'},
+    snake: {url:'https://www.zazzle.com/little_snake_2025_year_of_the_snake_baby_bodysuit-256286794812139693', img:'snake-baby.webp', alt:'Little Snake — watercolour snake illustration', cls:'gift snake', eyebrow:'A little something · 뱀', title:'Shop Little Snake Baby Gifts (2025)', btn:'Shop Little Snake · Zazzle',
+      copy:'Our watercolour <strong>Little Snake</strong> (아기 뱀) was painted for the wise little Snake — a soft keepsake for 2025 Year of the Snake (을사년) babies, baby showers, 100-day (백일) and first-birthday (돌) celebrations.'},
+    dragon: {url:'https://www.zazzle.com/little_dragon_2024_year_of_the_dragon_bodysuit-256514883420783662', img:'dragon-baby.webp', alt:'Little Dragon — watercolour dragon illustration', cls:'gift dragon', eyebrow:'A little something · 용', title:'Shop Little Dragon Baby Gifts (2024)', btn:'Shop Little Dragon · Zazzle',
+      copy:'Our watercolour <strong>Little Dragon</strong> (아기 용) was painted for the bold little Dragon — a soft keepsake for 2024 Year of the Dragon (갑진년) babies, baby showers, 100-day (백일) and first-birthday (돌) celebrations.'},
+    rabbit: {url:'https://www.zazzle.com/little_rabbit_2023_year_of_the_rabbit_bodysuit-256376136644617909', img:'rabbit-baby.webp', alt:'Little Rabbit — watercolour rabbit illustration', cls:'gift rabbit', eyebrow:'A little something · 토끼', title:'Shop Little Rabbit Baby Gifts (2023)', btn:'Shop Little Rabbit · Zazzle',
+      copy:'Our watercolour <strong>Little Rabbit</strong> (아기 토끼) was painted for the gentle little Rabbit — a soft keepsake for 2023 Year of the Rabbit (계묘년) babies, baby showers, 100-day (백일) and first-birthday (돌) celebrations.'},
+    ox: {url:'https://www.zazzle.com/little_ox_2021_year_of_the_ox_baby_bodysuit-256057435847324703', img:'ox-baby.webp', alt:'Little Ox — watercolour ox illustration', cls:'gift ox', eyebrow:'A little something · 소', title:'Shop Little Ox Baby Gifts (2021)', btn:'Shop Little Ox · Zazzle',
+      copy:'Our watercolour <strong>Little Ox</strong> (아기 소) was painted for the steady little Ox — a soft keepsake for 2021 Year of the Ox (신축년) babies, baby showers, 100-day (백일) and first-birthday (돌) celebrations.'},
+    rat: {url:'https://www.zazzle.com/little_rat_2020_year_of_the_rat_baby_bodysuit-256652991119928766', img:'rat-baby.webp', alt:'Little Rat — watercolour rat illustration', cls:'gift rat', eyebrow:'A little something · 쥐', title:'Shop Little Rat Baby Gifts (2020)', btn:'Shop Little Rat · Zazzle',
+      copy:'Our watercolour <strong>Little Rat</strong> (아기 쥐) was painted for the bright little Rat — a soft keepsake for 2020 Year of the Rat (경자년) babies, baby showers, 100-day (백일) and first-birthday (돌) celebrations.'},
+    pig: {url:'https://www.zazzle.com/little_pig_2019_year_of_the_pig_baby_bodysuit-256565215409400330', img:'pig-baby.webp', alt:'Little Pig — watercolour pig illustration', cls:'gift pig', eyebrow:'A little something · 돼지', title:'Shop Little Pig Baby Gifts (2019)', btn:'Shop Little Pig · Zazzle',
+      copy:'Our watercolour <strong>Little Pig</strong> (아기 돼지) was painted for the lucky little Pig — a soft keepsake for 2019 Year of the Pig (기해년) babies, baby showers, 100-day (백일) and first-birthday (돌) celebrations.'},
+    dog: {url:'https://www.zazzle.com/little_dog_2018_year_of_the_dog_baby_bodysuit-256834982844052229', img:'dog-baby.webp', alt:'Little Dog — watercolour dog illustration', cls:'gift dog', eyebrow:'A little something · 개', title:'Shop Little Dog Baby Gifts (2018)', btn:'Shop Little Dog · Zazzle',
+      copy:'Our watercolour <strong>Little Dog</strong> (아기 개) was painted for the loyal little Dog — a soft keepsake for 2018 Year of the Dog (무술년) babies, baby showers, 100-day (백일) and first-birthday (돌) celebrations.'},
+    rooster: {url:'https://www.zazzle.com/little_rooster_2017_year_of_the_rooster_bodysuit-256063288656163189', img:'rooster-baby.webp', alt:'Little Rooster — watercolour rooster illustration', cls:'gift rooster', eyebrow:'A little something · 닭', title:'Shop Little Rooster Baby Gifts (2017)', btn:'Shop Little Rooster · Zazzle',
+      copy:'Our watercolour <strong>Little Rooster</strong> (아기 닭) was painted for the bright little Rooster — a soft keepsake for 2017 Year of the Rooster (정유년) babies, baby showers, 100-day (백일) and first-birthday (돌) celebrations.'},
+    monkey: {url:'https://www.zazzle.com/little_monkey_2016_year_of_the_monkey_bodysuit-256025393814999108', img:'monkey-baby.webp', alt:'Little Monkey — watercolour monkey illustration', cls:'gift monkey', eyebrow:'A little something · 원숭이', title:'Shop Little Monkey Baby Gifts (2016)', btn:'Shop Little Monkey · Zazzle',
+      copy:'Our watercolour <strong>Little Monkey</strong> (아기 원숭이) was painted for the playful little Monkey — a soft keepsake for 2016 Year of the Monkey (병신년) babies, baby showers, 100-day (백일) and first-birthday (돌) celebrations.'}
+  };
 
   var ELEMENTS = {
     Wood:  {en:'Wood',  ko:'나무', color:'#7A9472', tint:'rgba(122,148,114,.32)'},
@@ -662,6 +688,19 @@
           '<a class="btn ghost" href="' + SHOP + '">Browse the Storefront <span aria-hidden="true">↗</span></a>' +
         '</div>' +
         '<p class="dm">Want your Ddi illustrated next? DM us on <a href="' + INSTA + '" target="_blank" rel="noopener">@kod.studiokr</a></p>';
+    } else if (BABY10[a.id]) {
+      var bb = BABY10[a.id];
+      g.className = bb.cls;
+      g.innerHTML =
+        '<div class="gift-art"><img src="assets/zodiac/' + bb.img + '" width="440" height="485" alt="' + bb.alt + '" loading="lazy" decoding="async"></div>' +
+        '<p class="eyebrow">' + bb.eyebrow + '</p>' +
+        '<h3 id="giftTitle">' + bb.title + '</h3>' +
+        '<p class="copy">' + bb.copy + '</p>' +
+        '<div class="gift-btns">' +
+          '<a class="btn terra" href="' + bb.url + '" target="_blank" rel="noopener">' + bb.btn + ' <span aria-hidden="true">↗</span></a>' +
+          '<a class="btn ghost" href="' + SHOP + '">Browse the Storefront <span aria-hidden="true">↗</span></a>' +
+        '</div>' +
+        '<p class="dm">Want your Ddi illustrated next? DM us on <a href="' + INSTA + '" target="_blank" rel="noopener">@kod.studiokr</a></p>';
     } else {
       g.className = 'gift';
       g.innerHTML =
@@ -691,6 +730,8 @@
       art.innerHTML = '<span class="halo" aria-hidden="true"></span><img src="assets/zodiac/tiger-hobaek.webp" width="440" height="485" alt="Little Tiger — watercolour tiger illustration" decoding="async">';
     } else if (a.id === 'sheep') {
       art.innerHTML = '<span class="halo" aria-hidden="true"></span><img src="assets/zodiac/sheep-baby.webp" width="440" height="485" alt="Little Lamb — watercolour lamb illustration" decoding="async">';
+    } else if (BABY10[a.id]) {
+      art.innerHTML = '<span class="halo" aria-hidden="true"></span><img src="assets/zodiac/' + BABY10[a.id].img + '" width="440" height="485" alt="' + BABY10[a.id].alt + '" decoding="async">';
     } else {
       art.innerHTML = '<span class="halo" aria-hidden="true"></span><svg viewBox="0 0 120 120" role="img" aria-label="' + a.en + ' illustration"><use href="#i-' + a.id + '"/></svg>';
     }
