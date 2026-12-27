@@ -158,6 +158,7 @@
       color: var(--vermilion);
       margin-left: 6px;
       letter-spacing: 0.04em;
+      white-space: nowrap;
     }
 
     .hero-copy p {
@@ -817,7 +818,7 @@
           <div class="split-2">
             <div class="section-block">
               <div class="label-row">
-                <label for="englishInput" class="field-label">English Name</label>
+                <label for="englishInput" class="field-label">First Name or Nickname</label>
                 <span id="matchBadge" class="origin-tag dict">Dictionary</span>
               </div>
               <input
@@ -825,7 +826,7 @@
                 class="line-input"
                 type="text"
                 value="Emma"
-                placeholder="Emma, Liam, Sophia…"
+                placeholder="e.g. Emma, Liam, Chris"
                 autocomplete="off"
                 spellcheck="false"
               />
@@ -1998,11 +1999,18 @@
         }
       }
 
+      function extractFirstName(raw) {
+        return (raw || "").trim().split(/\s+/)[0] || "";
+      }
+
       function applyEnglishName(raw, gentle = false) {
-        state.englishName = raw;
-        const cleaned = raw.trim().toLowerCase().replace(/[^a-z]/g, "");
+        const firstName = extractFirstName(raw);
+        state.englishName = firstName;
+        const cleaned = firstName.toLowerCase().replace(/[^a-z]/g, "");
 
         if (!cleaned) {
+          state.hangul = "";
+          hangulInput.value = "";
           state.source = "custom";
           refreshPreview(gentle);
           return;
