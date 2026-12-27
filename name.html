@@ -1,0 +1,2180 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+  <title>Korean Calligraphy Name Wallpaper — KOD Studio, Seoul</title>
+  <meta name="description" content="Turn your English name into a museum-grade Korean brush calligraphy and traditional vermilion seal (Nakgwan) 1080×1920 phone wallpaper." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400&family=East+Sea+Dokdo&family=Nanum+Brush+Script&family=Yeon+Sung&display=swap" rel="stylesheet" />
+  <style>
+    :root {
+      --bg-page: #f4f0e8;
+      --bg-page-tint: #ebe4d7;
+      --surface: rgba(252, 249, 244, 0.88);
+      --surface-solid: #fcf9f4;
+      --surface-muted: #efe9de;
+      --ink: #1a1816;
+      --ink-secondary: #585148;
+      --ink-muted: #847b70;
+      --hairline: rgba(26, 24, 22, 0.12);
+      --hairline-strong: rgba(26, 24, 22, 0.24);
+      --vermilion: #c23b2b;
+      --vermilion-deep: #9e2d20;
+      --vermilion-soft: rgba(194, 59, 43, 0.07);
+      --warn-bg: rgba(204, 146, 62, 0.1);
+      --warn-border: rgba(180, 120, 42, 0.34);
+      --warn-ink: #7a4b12;
+      --ok-bg: rgba(48, 92, 66, 0.08);
+      --ok-border: rgba(48, 92, 66, 0.24);
+      --ok-ink: #285239;
+      --font-display: "Cormorant Garamond", Georgia, "Times New Roman", serif;
+      --font-ui: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+    }
+
+    *, *::before, *::after {
+      box-sizing: border-box;
+    }
+
+    html {
+      -webkit-text-size-adjust: 100%;
+    }
+
+    body {
+      margin: 0;
+      min-height: 100vh;
+      color: var(--ink);
+      font-family: var(--font-ui);
+      background-color: var(--bg-page);
+      background-image:
+        radial-gradient(ellipse 90% 60% at 15% 0%, rgba(255, 252, 247, 0.9), transparent 65%),
+        radial-gradient(ellipse 70% 50% at 88% 100%, rgba(214, 204, 188, 0.38), transparent 60%),
+        linear-gradient(180deg, var(--bg-page) 0%, #f1ece2 100%);
+      line-height: 1.5;
+      -webkit-font-smoothing: antialiased;
+    }
+
+    .page-shell {
+      max-width: 1120px;
+      margin: 0 auto;
+      padding: 20px 18px 52px;
+    }
+
+    /* Editorial Header */
+    .masthead {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 16px;
+      padding-bottom: 18px;
+      margin-bottom: 30px;
+      border-bottom: 1px solid var(--hairline);
+    }
+
+    .brand {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+    }
+
+    .brand-mark {
+      width: 28px;
+      height: 28px;
+      border-radius: 3px;
+      background: var(--vermilion);
+      color: #f4efe6;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      font-family: "Yeon Sung", serif;
+      font-size: 15px;
+      line-height: 1;
+      flex-shrink: 0;
+    }
+
+    .brand-meta {
+      display: flex;
+      flex-direction: column;
+      line-height: 1.15;
+    }
+
+    .brand-title {
+      font-family: var(--font-display);
+      font-size: 17px;
+      font-weight: 600;
+      letter-spacing: 0.14em;
+      text-transform: uppercase;
+      color: var(--ink);
+    }
+
+    .brand-sub {
+      font-size: 10.5px;
+      letter-spacing: 0.16em;
+      text-transform: uppercase;
+      color: var(--ink-muted);
+      margin-top: 2px;
+    }
+
+    .masthead-spec {
+      font-size: 10.5px;
+      letter-spacing: 0.16em;
+      text-transform: uppercase;
+      color: var(--ink-secondary);
+      border-bottom: 1px solid var(--hairline-strong);
+      padding-bottom: 2px;
+      white-space: nowrap;
+    }
+
+    /* Hero Title */
+    .hero-copy {
+      margin-bottom: 28px;
+      max-width: 720px;
+    }
+
+    .eyebrow {
+      font-size: 10.5px;
+      font-weight: 600;
+      letter-spacing: 0.2em;
+      text-transform: uppercase;
+      color: var(--vermilion);
+      margin-bottom: 8px;
+    }
+
+    .hero-copy h1 {
+      margin: 0 0 8px;
+      font-family: var(--font-display);
+      font-size: clamp(28px, 4.8vw, 44px);
+      font-weight: 500;
+      letter-spacing: -0.015em;
+      line-height: 1.12;
+      color: var(--ink);
+    }
+
+    .hero-copy h1 .kr {
+      font-family: "Yeon Sung", serif;
+      font-weight: 400;
+      font-size: 0.86em;
+      color: var(--vermilion);
+      margin-left: 6px;
+      letter-spacing: 0.04em;
+    }
+
+    .hero-copy p {
+      margin: 0;
+      font-size: 14px;
+      color: var(--ink-secondary);
+      max-width: 58ch;
+      line-height: 1.6;
+    }
+
+    /* Workspace Layout */
+    .atelier {
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 32px;
+      align-items: start;
+    }
+
+    @media (min-width: 880px) {
+      .page-shell {
+        padding: 32px 32px 64px;
+      }
+      .atelier {
+        grid-template-columns: minmax(320px, 410px) 1fr;
+        gap: 52px;
+      }
+      .preview-stage {
+        position: sticky;
+        top: 28px;
+      }
+    }
+
+    /* Gallery Preview Stage */
+    .preview-stage {
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      gap: 14px;
+    }
+
+    .plinth {
+      position: relative;
+      width: 100%;
+      max-width: 318px;
+      padding: 11px;
+      border-radius: 38px;
+      background: linear-gradient(155deg, #272522 0%, #141311 55%, #1f1d1a 100%);
+      box-shadow:
+        0 34px 70px -24px rgba(20, 18, 15, 0.34),
+        0 10px 24px -10px rgba(20, 18, 15, 0.2),
+        inset 0 1px 0 rgba(255, 255, 255, 0.14);
+    }
+
+    @media (min-width: 880px) {
+      .plinth {
+        max-width: 356px;
+      }
+    }
+
+    .dynamic-island {
+      position: absolute;
+      top: 19px;
+      left: 50%;
+      transform: translateX(-50%);
+      width: 68px;
+      height: 17px;
+      border-radius: 999px;
+      background: rgba(12, 11, 10, 0.78);
+      z-index: 3;
+      pointer-events: none;
+      backdrop-filter: blur(6px);
+    }
+
+    .screen-viewport {
+      position: relative;
+      width: 100%;
+      aspect-ratio: 9 / 16;
+      border-radius: 28px;
+      overflow: hidden;
+      background: #f4efe6;
+    }
+
+    #previewCanvas {
+      display: block;
+      width: 100%;
+      height: 100%;
+      transition: opacity 0.22s ease, transform 0.28s cubic-bezier(0.22, 1, 0.36, 1);
+      will-change: opacity, transform;
+    }
+
+    #previewCanvas.updating {
+      opacity: 0.76;
+      transform: scale(0.992);
+    }
+
+    .preview-meta {
+      display: flex;
+      align-items: center;
+      gap: 8px;
+      font-size: 11px;
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
+      color: var(--ink-muted);
+    }
+
+    .status-dot {
+      width: 6px;
+      height: 6px;
+      border-radius: 50%;
+      background: #c89438;
+      transition: background 0.25s ease;
+    }
+
+    .status-dot.ready {
+      background: #356e4a;
+    }
+
+    /* Editorial Control Panel */
+    .panel {
+      background: var(--surface);
+      backdrop-filter: blur(8px);
+      border: 1px solid var(--hairline);
+      border-radius: 4px;
+      padding: 24px 20px;
+      display: flex;
+      flex-direction: column;
+      gap: 24px;
+      box-shadow: 0 20px 50px -36px rgba(26, 24, 22, 0.22);
+    }
+
+    @media (min-width: 600px) {
+      .panel {
+        padding: 34px 36px;
+      }
+    }
+
+    .section-block {
+      display: flex;
+      flex-direction: column;
+      gap: 10px;
+    }
+
+    .split-2 {
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 18px;
+    }
+
+    @media (min-width: 540px) {
+      .split-2 {
+        grid-template-columns: 1fr 1fr;
+        gap: 20px;
+      }
+    }
+
+    .label-row {
+      display: flex;
+      align-items: baseline;
+      justify-content: space-between;
+      gap: 8px;
+    }
+
+    .field-label {
+      font-size: 10.5px;
+      font-weight: 600;
+      letter-spacing: 0.16em;
+      text-transform: uppercase;
+      color: var(--ink-secondary);
+    }
+
+    .field-label .kr {
+      font-weight: 400;
+      letter-spacing: 0.02em;
+      text-transform: none;
+      color: var(--ink-muted);
+      margin-left: 5px;
+    }
+
+    .origin-tag {
+      font-size: 10px;
+      font-weight: 600;
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
+      padding: 2px 8px;
+      border-radius: 2px;
+      border: 1px solid transparent;
+      white-space: nowrap;
+    }
+
+    .origin-tag.dict {
+      background: var(--ok-bg);
+      border-color: var(--ok-border);
+      color: var(--ok-ink);
+    }
+
+    .origin-tag.fallback {
+      background: var(--warn-bg);
+      border-color: var(--warn-border);
+      color: var(--warn-ink);
+    }
+
+    .origin-tag.custom {
+      background: var(--surface-muted);
+      border-color: var(--hairline);
+      color: var(--ink-secondary);
+    }
+
+    /* Hairline Editorial Inputs */
+    .line-input {
+      width: 100%;
+      min-height: 44px;
+      padding: 8px 2px;
+      font-size: 20px;
+      font-family: var(--font-display);
+      font-weight: 500;
+      letter-spacing: 0.02em;
+      color: var(--ink);
+      background: transparent;
+      border: none;
+      border-bottom: 1px solid var(--hairline-strong);
+      border-radius: 0;
+      outline: none;
+      transition: border-color 0.2s ease;
+    }
+
+    .line-input::placeholder {
+      color: var(--ink-muted);
+      opacity: 0.7;
+    }
+
+    .line-input:focus {
+      border-bottom-color: var(--vermilion);
+    }
+
+    .line-input.hangul {
+      font-family: "Yeon Sung", serif;
+      font-size: 24px;
+      letter-spacing: 0.1em;
+    }
+
+    .note-line {
+      font-size: 11.5px;
+      color: var(--ink-muted);
+      margin: -2px 0 0;
+      line-height: 1.45;
+    }
+
+    .warning-note {
+      display: none;
+      font-size: 12px;
+      line-height: 1.5;
+      color: var(--warn-ink);
+      background: var(--warn-bg);
+      border-left: 2px solid var(--vermilion);
+      padding: 9px 12px;
+    }
+
+    .warning-note.visible {
+      display: block;
+    }
+
+    /* Preset Chips */
+    .preset-row {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      gap: 6px;
+    }
+
+    .preset-label {
+      font-size: 10px;
+      letter-spacing: 0.14em;
+      text-transform: uppercase;
+      color: var(--ink-muted);
+      margin-right: 4px;
+    }
+
+    .preset-chip {
+      appearance: none;
+      border: 1px solid var(--hairline);
+      background: transparent;
+      color: var(--ink-secondary);
+      font-family: var(--font-display);
+      font-size: 14px;
+      font-weight: 500;
+      padding: 3px 12px;
+      border-radius: 2px;
+      cursor: pointer;
+      transition: all 0.16s ease;
+    }
+
+    .preset-chip:hover {
+      border-color: var(--hairline-strong);
+      color: var(--ink);
+      background: rgba(255, 255, 255, 0.55);
+    }
+
+    .preset-chip.active {
+      border-color: var(--vermilion);
+      color: var(--vermilion);
+      background: var(--vermilion-soft);
+    }
+
+    .rule {
+      height: 1px;
+      background: var(--hairline);
+      border: none;
+      margin: 0;
+    }
+
+    /* Option Grids */
+    .grid-3 {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 8px;
+    }
+
+    .grid-2 {
+      display: grid;
+      grid-template-columns: repeat(2, 1fr);
+      gap: 8px;
+    }
+
+    .opt-card {
+      appearance: none;
+      position: relative;
+      border: 1px solid var(--hairline);
+      background: rgba(255, 253, 249, 0.55);
+      color: var(--ink);
+      border-radius: 3px;
+      padding: 12px 8px 10px;
+      min-height: 70px;
+      cursor: pointer;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      gap: 4px;
+      font-family: var(--font-ui);
+      transition: border-color 0.18s ease, background 0.18s ease, transform 0.12s ease;
+    }
+
+    .opt-card:hover {
+      border-color: var(--hairline-strong);
+      background: var(--surface-solid);
+    }
+
+    .opt-card.active {
+      border-color: var(--ink);
+      background: var(--surface-solid);
+      box-shadow: inset 0 -2px 0 var(--vermilion);
+    }
+
+    .opt-glyph {
+      line-height: 1.05;
+      color: var(--ink);
+    }
+
+    .opt-glyph.dokdo {
+      font-family: "East Sea Dokdo", serif;
+      font-size: 28px;
+    }
+
+    .opt-glyph.nanum {
+      font-family: "Nanum Brush Script", cursive;
+      font-size: 24px;
+    }
+
+    .opt-glyph.yeonsung {
+      font-family: "Yeon Sung", serif;
+      font-size: 21px;
+    }
+
+    .opt-title {
+      font-size: 11.5px;
+      font-weight: 600;
+      letter-spacing: 0.02em;
+      color: var(--ink);
+    }
+
+    .opt-sub {
+      font-size: 10px;
+      color: var(--ink-muted);
+      letter-spacing: 0.02em;
+    }
+
+    /* Paper Theme Swatches */
+    .paper-swatch {
+      width: 30px;
+      height: 30px;
+      border-radius: 2px;
+      border: 1px solid rgba(26, 24, 22, 0.16);
+      display: inline-flex;
+      align-items: flex-end;
+      justify-content: flex-end;
+      padding: 4px;
+    }
+
+    .paper-swatch-seal {
+      width: 8px;
+      height: 8px;
+      border-radius: 1px;
+    }
+
+    /* Seal Style Icons */
+    .seal-glyph {
+      width: 26px;
+      height: 26px;
+      border-radius: 3px;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      font-family: "Yeon Sung", serif;
+      font-size: 14px;
+      line-height: 1;
+    }
+
+    .seal-glyph.intaglio {
+      background: var(--vermilion);
+      color: #f4efe6;
+    }
+
+    .seal-glyph.relief {
+      background: transparent;
+      border: 1.8px solid var(--vermilion);
+      color: var(--vermilion);
+    }
+
+    /* Minimal Hairline Toggles */
+    .toggle-group {
+      display: flex;
+      flex-direction: column;
+      border-top: 1px solid var(--hairline);
+    }
+
+    .toggle-row {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 14px;
+      padding: 12px 0;
+      border-bottom: 1px solid var(--hairline);
+      cursor: pointer;
+    }
+
+    .toggle-row input {
+      position: absolute;
+      opacity: 0;
+      width: 0;
+      height: 0;
+    }
+
+    .toggle-copy strong {
+      display: block;
+      font-size: 12.5px;
+      font-weight: 500;
+      color: var(--ink);
+    }
+
+    .toggle-copy small {
+      display: block;
+      font-size: 11px;
+      color: var(--ink-muted);
+    }
+
+    .switch-track {
+      width: 34px;
+      height: 18px;
+      border-radius: 999px;
+      background: rgba(26, 24, 22, 0.18);
+      position: relative;
+      flex-shrink: 0;
+      transition: background 0.2s ease;
+    }
+
+    .switch-track::after {
+      content: "";
+      position: absolute;
+      top: 2px;
+      left: 2px;
+      width: 14px;
+      height: 14px;
+      border-radius: 50%;
+      background: #fcf9f4;
+      box-shadow: 0 1px 2px rgba(0, 0, 0, 0.18);
+      transition: transform 0.2s cubic-bezier(0.22, 1, 0.36, 1);
+    }
+
+    .toggle-row input:checked + .switch-track {
+      background: var(--vermilion);
+    }
+
+    .toggle-row input:checked + .switch-track::after {
+      transform: translateX(16px);
+    }
+
+    .toggle-row input:focus-visible + .switch-track {
+      box-shadow: 0 0 0 3px var(--vermilion-soft);
+    }
+
+    /* Primary Export Button */
+    .export-wrap {
+      display: flex;
+      flex-direction: column;
+      gap: 9px;
+      padding-top: 4px;
+    }
+
+    .export-btn {
+      width: 100%;
+      min-height: 52px;
+      border: 1px solid var(--ink);
+      border-radius: 3px;
+      background: var(--ink);
+      color: #f4efe6;
+      font-family: var(--font-ui);
+      font-size: 12.5px;
+      font-weight: 600;
+      letter-spacing: 0.14em;
+      text-transform: uppercase;
+      cursor: pointer;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 10px;
+      transition: background 0.2s ease, border-color 0.2s ease, transform 0.12s ease;
+    }
+
+    .export-btn:hover {
+      background: var(--vermilion);
+      border-color: var(--vermilion);
+    }
+
+    .export-btn:active {
+      transform: translateY(1px);
+    }
+
+    .export-btn:disabled {
+      opacity: 0.65;
+      cursor: wait;
+    }
+
+    .export-caption {
+      text-align: center;
+      font-size: 11px;
+      letter-spacing: 0.04em;
+      color: var(--ink-muted);
+      margin: 0;
+    }
+
+    /* Toast */
+    .toast {
+      position: fixed;
+      bottom: 24px;
+      left: 50%;
+      transform: translateX(-50%) translateY(14px);
+      background: #1a1816;
+      color: #f4efe6;
+      font-size: 12px;
+      letter-spacing: 0.06em;
+      padding: 10px 18px;
+      border-radius: 2px;
+      opacity: 0;
+      pointer-events: none;
+      transition: opacity 0.24s ease, transform 0.24s ease;
+      z-index: 100;
+      white-space: nowrap;
+      box-shadow: 0 12px 30px rgba(0, 0, 0, 0.24);
+    }
+
+    .toast.show {
+      opacity: 1;
+      transform: translateX(-50%) translateY(0);
+    }
+
+    /* Footer */
+    .footer {
+      margin-top: 46px;
+      padding-top: 24px;
+      border-top: 1px solid var(--hairline);
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      gap: 14px;
+      text-align: center;
+    }
+
+    .footer-links {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: center;
+      gap: 12px 24px;
+    }
+
+    .footer-link {
+      font-size: 12px;
+      font-weight: 500;
+      letter-spacing: 0.06em;
+      color: var(--ink);
+      text-decoration: none;
+      border-bottom: 1px solid var(--hairline-strong);
+      padding-bottom: 3px;
+      transition: color 0.16s ease, border-color 0.16s ease;
+    }
+
+    .footer-link:hover {
+      color: var(--vermilion);
+      border-bottom-color: var(--vermilion);
+    }
+
+    .footer-colophon {
+      font-family: var(--font-display);
+      font-size: 13px;
+      font-style: italic;
+      color: var(--ink-muted);
+      margin: 0;
+    }
+  </style>
+</head>
+<body>
+  <div class="page-shell">
+    <header class="masthead">
+      <div class="brand">
+        <span class="brand-mark" aria-hidden="true">코</span>
+        <div class="brand-meta">
+          <span class="brand-title">KOD Studio</span>
+          <span class="brand-sub">Seoul · Calligraphy Atelier</span>
+        </div>
+      </div>
+      <span class="masthead-spec">1080 × 1920 Edition</span>
+    </header>
+
+    <section class="hero-copy">
+      <div class="eyebrow">Bespoke Hangul Art Print</div>
+      <h1>Your Name in Korean Brush Calligraphy <span class="kr">낙관</span></h1>
+      <p>Composed on procedural mulberry paper with organic ink bleed and a carved-stone vermilion seal (Nakgwan). Exported at full 1080×1920 lock-screen resolution.</p>
+    </section>
+
+    <main class="atelier">
+      <!-- Live Gallery Preview -->
+      <section class="preview-stage" aria-label="Live wallpaper preview">
+        <div class="plinth">
+          <div class="dynamic-island" aria-hidden="true"></div>
+          <div class="screen-viewport">
+            <canvas id="previewCanvas" width="540" height="960" aria-label="Korean brush calligraphy phone wallpaper preview"></canvas>
+          </div>
+        </div>
+        <div class="preview-meta">
+          <span id="fontDot" class="status-dot" aria-hidden="true"></span>
+          <span id="fontStatus">Preparing brush typefaces…</span>
+        </div>
+      </section>
+
+      <!-- Editorial Controls -->
+      <section class="panel" aria-label="Wallpaper customization controls">
+        <div class="section-block">
+          <div class="split-2">
+            <div class="section-block">
+              <div class="label-row">
+                <label for="englishInput" class="field-label">English Name</label>
+                <span id="matchBadge" class="origin-tag dict">Dictionary</span>
+              </div>
+              <input
+                id="englishInput"
+                class="line-input"
+                type="text"
+                value="Emma"
+                placeholder="Emma, Liam, Sophia…"
+                autocomplete="off"
+                spellcheck="false"
+              />
+            </div>
+
+            <div class="section-block">
+              <div class="label-row">
+                <label for="hangulInput" class="field-label">Hangul <span class="kr">직접 입력</span></label>
+                <span id="charCount" class="note-line">2 chars</span>
+              </div>
+              <input
+                id="hangulInput"
+                class="line-input hangul"
+                type="text"
+                value="엠마"
+                maxlength="6"
+                placeholder="1–4 chars best"
+                autocomplete="off"
+              />
+            </div>
+          </div>
+
+          <p class="note-line">Generated from phonetic approximation — adjust Hangul spelling before saving</p>
+          <div id="warningBanner" class="warning-note" role="status" aria-live="polite"></div>
+
+          <div class="preset-row" aria-label="Sample names">
+            <span class="preset-label">Try</span>
+            <button type="button" class="preset-chip active" data-name="Emma">Emma</button>
+            <button type="button" class="preset-chip" data-name="Liam">Liam</button>
+            <button type="button" class="preset-chip" data-name="Sophia">Sophia</button>
+            <button type="button" class="preset-chip" data-name="Noah">Noah</button>
+            <button type="button" class="preset-chip" data-name="Olivia">Olivia</button>
+            <button type="button" class="preset-chip" data-name="Ethan">Ethan</button>
+          </div>
+        </div>
+
+        <hr class="rule" />
+
+        <!-- Brush Typeface -->
+        <div class="section-block">
+          <label class="field-label">Calligraphy Hand <span class="kr">서체</span></label>
+          <div class="grid-3" id="fontOptions">
+            <button type="button" class="opt-card active" data-font="East Sea Dokdo">
+              <span class="opt-glyph dokdo">붓글</span>
+              <span class="opt-title">East Sea</span>
+              <span class="opt-sub">Dry Brush</span>
+            </button>
+            <button type="button" class="opt-card" data-font="Nanum Brush Script">
+              <span class="opt-glyph nanum">붓글</span>
+              <span class="opt-title">Nanum Brush</span>
+              <span class="opt-sub">Warm Ink</span>
+            </button>
+            <button type="button" class="opt-card" data-font="Yeon Sung">
+              <span class="opt-glyph yeonsung">붓글</span>
+              <span class="opt-title">Yeon Sung</span>
+              <span class="opt-sub">Soft Classic</span>
+            </button>
+          </div>
+        </div>
+
+        <!-- Atmosphere / Paper Theme -->
+        <div class="section-block">
+          <label class="field-label">Paper &amp; Atmosphere <span class="kr">배경</span></label>
+          <div class="grid-3" id="themeOptions">
+            <button type="button" class="opt-card active" data-theme="hanji">
+              <span class="paper-swatch" style="background:linear-gradient(145deg,#faf6ef,#e8dfd0);">
+                <span class="paper-swatch-seal" style="background:#C23B2B;"></span>
+              </span>
+              <span class="opt-title">Hanji Cream</span>
+              <span class="opt-sub">한지 미색</span>
+            </button>
+            <button type="button" class="opt-card" data-theme="dark">
+              <span class="paper-swatch" style="background:linear-gradient(145deg,#222226,#0e0e10);border-color:rgba(255,255,255,0.2);">
+                <span class="paper-swatch-seal" style="background:#B5332A;"></span>
+              </span>
+              <span class="opt-title">Ink Dark</span>
+              <span class="opt-sub">수묵 먹색</span>
+            </button>
+            <button type="button" class="opt-card" data-theme="celadon">
+              <span class="paper-swatch" style="background:linear-gradient(145deg,#2a414c,#131e24);border-color:rgba(255,255,255,0.18);">
+                <span class="paper-swatch-seal" style="background:#C23B2B;"></span>
+              </span>
+              <span class="opt-title">Celadon Indigo</span>
+              <span class="opt-sub">청자 쪽빛</span>
+            </button>
+          </div>
+        </div>
+
+        <!-- Direction & Seal -->
+        <div class="split-2">
+          <div class="section-block">
+            <label class="field-label">Direction <span class="kr">방향</span></label>
+            <div class="grid-2" id="directionOptions">
+              <button type="button" class="opt-card active" data-direction="vertical">
+                <span class="opt-title">Vertical</span>
+                <span class="opt-sub">세로쓰기</span>
+              </button>
+              <button type="button" class="opt-card" data-direction="horizontal">
+                <span class="opt-title">Horizontal</span>
+                <span class="opt-sub">가로쓰기</span>
+              </button>
+            </div>
+          </div>
+
+          <div class="section-block">
+            <label class="field-label">Red Seal <span class="kr">낙관</span></label>
+            <div class="grid-2" id="sealOptions">
+              <button type="button" class="opt-card active" data-seal="intaglio">
+                <span class="seal-glyph intaglio">인</span>
+                <span class="opt-title">Baekmunin</span>
+                <span class="opt-sub">음각 · Intaglio</span>
+              </button>
+              <button type="button" class="opt-card" data-seal="relief">
+                <span class="seal-glyph relief">인</span>
+                <span class="opt-title">Jumunin</span>
+                <span class="opt-sub">양각 · Relief</span>
+              </button>
+            </div>
+          </div>
+        </div>
+
+        <!-- Minimal Print Toggles -->
+        <div class="toggle-group">
+          <label class="toggle-row" for="frameToggle">
+            <span class="toggle-copy">
+              <strong>Exhibition hairline frame</strong>
+              <small>Ultra-thin architectural border with delicate corner accents</small>
+            </span>
+            <input id="frameToggle" type="checkbox" checked />
+            <span class="switch-track" aria-hidden="true"></span>
+          </label>
+
+          <label class="toggle-row" for="subtitleToggle">
+            <span class="toggle-copy">
+              <strong>English name subtitle</strong>
+              <small>Subtle serif inscription beneath the vermilion seal</small>
+            </span>
+            <input id="subtitleToggle" type="checkbox" checked />
+            <span class="switch-track" aria-hidden="true"></span>
+          </label>
+
+          <label class="toggle-row" for="brandToggle">
+            <span class="toggle-copy">
+              <strong>KOD Studio colophon</strong>
+              <small>Toggle off to download completely unmarked artwork</small>
+            </span>
+            <input id="brandToggle" type="checkbox" checked />
+            <span class="switch-track" aria-hidden="true"></span>
+          </label>
+        </div>
+
+        <!-- Export -->
+        <div class="export-wrap">
+          <button id="downloadBtn" type="button" class="export-btn">
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4" />
+              <polyline points="7 10 12 15 17 10" />
+              <line x1="12" y1="15" x2="12" y2="3" />
+            </svg>
+            Download 1080×1920 PNG
+          </button>
+          <p class="export-caption">Crisp offscreen render · Zero server upload · Fits iPhone &amp; Android lock screens</p>
+        </div>
+      </section>
+    </main>
+
+    <footer class="footer">
+      <div class="footer-links">
+        <a class="footer-link" href="https://ddosil-fnb.github.io/shop.html" target="_blank" rel="noopener noreferrer">Explore KOD Studio Shop</a>
+        <a class="footer-link" href="https://ddosil-fnb.github.io/zodiac.html" target="_blank" rel="noopener noreferrer">Free 2027 Korean Baby Zodiac Finder</a>
+      </div>
+      <p class="footer-colophon">KOD Studio, Seoul — Traditional Korean paper &amp; Hangul seal craft</p>
+    </footer>
+  </div>
+
+  <div id="toast" class="toast" role="status" aria-live="polite"></div>
+
+  <script>
+    (() => {
+      // Exact 100-name dictionary: 50 male + 50 female/unisex, zero duplicates
+      const NAME_DICTIONARY = {
+        // 50 Male Names
+        liam: "리암",
+        noah: "노아",
+        oliver: "올리버",
+        james: "제임스",
+        elijah: "일라이저",
+        william: "윌리엄",
+        henry: "헨리",
+        lucas: "루카스",
+        benjamin: "벤자민",
+        theodore: "시오도어",
+        jack: "잭",
+        levi: "리바이",
+        alexander: "알렉산더",
+        jackson: "잭슨",
+        mateo: "마테오",
+        daniel: "다니엘",
+        michael: "마이클",
+        mason: "메이슨",
+        sebastian: "세바스찬",
+        ethan: "이든",
+        logan: "로건",
+        owen: "오웬",
+        samuel: "사무엘",
+        jacob: "제이콥",
+        asher: "애셔",
+        aiden: "에이든",
+        john: "존",
+        joseph: "조셉",
+        wyatt: "와이어트",
+        david: "데이비드",
+        leo: "레오",
+        luke: "루크",
+        julian: "줄리안",
+        hudson: "허드슨",
+        grayson: "그레이슨",
+        matthew: "매튜",
+        ezra: "에즈라",
+        gabriel: "가브리엘",
+        carter: "카터",
+        isaac: "아이작",
+        jayden: "제이든",
+        luca: "루카",
+        anthony: "앤서니",
+        dylan: "딜런",
+        lincoln: "링컨",
+        thomas: "토마스",
+        maverick: "매버릭",
+        elias: "엘리아스",
+        josiah: "조시아",
+        charles: "찰스",
+
+        // 50 Female / Unisex Names
+        olivia: "올리비아",
+        emma: "엠마",
+        charlotte: "샬럿",
+        amelia: "아멜리아",
+        sophia: "소피아",
+        mia: "미아",
+        isabella: "이사벨라",
+        ava: "에이바",
+        evelyn: "에블린",
+        luna: "루나",
+        harper: "하퍼",
+        camila: "카밀라",
+        gianna: "지아나",
+        elizabeth: "엘리자베스",
+        eleanor: "엘리너",
+        ella: "엘라",
+        abigail: "아비게일",
+        chloe: "클로이",
+        scarlett: "스칼렛",
+        emily: "에밀리",
+        aria: "아리아",
+        penelope: "페넬로페",
+        layla: "레일라",
+        mila: "밀라",
+        nora: "노라",
+        hazel: "헤이즐",
+        madison: "매디슨",
+        ellie: "엘리",
+        lily: "릴리",
+        nova: "노바",
+        isla: "아일라",
+        grace: "그레이스",
+        violet: "바이올렛",
+        aurora: "오로라",
+        riley: "라일리",
+        zoey: "조이",
+        willow: "윌로우",
+        emilia: "에밀리아",
+        stella: "스텔라",
+        avery: "에이브리",
+        victoria: "빅토리아",
+        hannah: "해나",
+        addison: "애디슨",
+        leah: "레아",
+        lucy: "루시",
+        eliana: "엘리아나",
+        ivy: "아이비",
+        everly: "에벌리",
+        lillian: "릴리안",
+        maya: "마야"
+      };
+
+      const THEMES = {
+        hanji: {
+          bg: "#F4EFE6",
+          ink: "#1E1C1A",
+          inkBleed: "rgba(30, 28, 26, 0.12)",
+          inkSoft: "rgba(30, 28, 26, 0.56)",
+          inkFaint: "rgba(30, 28, 26, 0.34)",
+          frame: "rgba(30, 28, 26, 0.11)",
+          seal: "#C23B2B",
+          sealPaper: "#F4EFE6",
+          grainType: "hanji"
+        },
+        dark: {
+          bg: "#141416",
+          ink: "#EDE7DC",
+          inkBleed: "rgba(237, 231, 220, 0.14)",
+          inkSoft: "rgba(237, 231, 220, 0.56)",
+          inkFaint: "rgba(237, 231, 220, 0.34)",
+          frame: "rgba(237, 231, 220, 0.11)",
+          seal: "#B5332A",
+          sealPaper: "#141416",
+          grainType: "dark"
+        },
+        celadon: {
+          bg: "#1C2B33",
+          ink: "#F2EDE2",
+          inkBleed: "rgba(242, 237, 226, 0.13)",
+          inkSoft: "rgba(242, 237, 226, 0.56)",
+          inkFaint: "rgba(242, 237, 226, 0.34)",
+          frame: "rgba(242, 237, 226, 0.115)",
+          seal: "#C23B2B",
+          sealPaper: "#1C2B33",
+          grainType: "celadon"
+        }
+      };
+
+      // Hangul Jamo tables for clean syllable composition
+      const CHO = {
+        "ㄱ": 0, "ㄲ": 1, "ㄴ": 2, "ㄷ": 3, "ㄸ": 4, "ㄹ": 5, "ㅁ": 6,
+        "ㅂ": 7, "ㅃ": 8, "ㅅ": 9, "ㅆ": 10, "ㅇ": 11, "ㅈ": 12, "ㅉ": 13,
+        "ㅊ": 14, "ㅋ": 15, "ㅌ": 16, "ㅍ": 17, "ㅎ": 18
+      };
+      const JUNG = {
+        "ㅏ": 0, "ㅐ": 1, "ㅑ": 2, "ㅒ": 3, "ㅓ": 4, "ㅔ": 5, "ㅕ": 6,
+        "ㅖ": 7, "ㅗ": 8, "ㅘ": 9, "ㅙ": 10, "ㅚ": 11, "ㅛ": 12, "ㅜ": 13,
+        "ㅝ": 14, "ㅞ": 15, "ㅟ": 16, "ㅠ": 17, "ㅡ": 18, "ㅢ": 19, "ㅣ": 20
+      };
+      const JONG = {
+        "": 0, "ㄱ": 1, "ㄴ": 4, "ㄹ": 8, "ㅁ": 16, "ㅂ": 17, "ㅇ": 21
+      };
+
+      function composeHangul(c, v, f = "") {
+        const ci = CHO[c] ?? 11;
+        const vi = JUNG[v] ?? 18;
+        const fi = JONG[f] ?? 0;
+        return String.fromCharCode(0xAC00 + (ci * 21 + vi) * 28 + fi);
+      }
+
+      // Smart phonetic approximation fallback for unlisted English names
+      function phoneticToHangul(raw) {
+        let word = raw.toLowerCase().replace(/[^a-z]/g, "");
+        if (!word) return "";
+
+        if (word.length > 2 && word.endsWith("e") && !word.endsWith("ee") && !word.endsWith("le")) {
+          if (/[bcdfghjkmnpqrstvwxz]e$/.test(word)) {
+            word = word.slice(0, -1);
+          }
+        }
+
+        word = word
+          .replace(/ck/g, "k")
+          .replace(/ph/g, "f")
+          .replace(/qu/g, "kw")
+          .replace(/tion$/g, "shon")
+          .replace(/sion$/g, "zhon");
+
+        const tokens = [];
+        let i = 0;
+        while (i < word.length) {
+          const two = word.slice(i, i + 2);
+          if (two === "ch") {
+            tokens.push({ type: "c", val: "ㅊ", defaultV: "ㅣ" });
+            i += 2;
+          } else if (two === "sh") {
+            tokens.push({ type: "c", val: "ㅅ", defaultV: "ㅣ" });
+            i += 2;
+          } else if (two === "th") {
+            tokens.push({ type: "c", val: "ㅅ", defaultV: "ㅡ" });
+            i += 2;
+          } else if (two === "ng") {
+            tokens.push({ type: "ng", val: "ㅇ", defaultV: "ㅡ" });
+            i += 2;
+          } else if (two === "ee" || two === "ea") {
+            tokens.push({ type: "v", val: "ㅣ" });
+            i += 2;
+          } else if (two === "oo") {
+            tokens.push({ type: "v", val: "ㅜ" });
+            i += 2;
+          } else if (two === "ai" || two === "ay") {
+            tokens.push({ type: "v", val: "ㅔ" });
+            i += 2;
+          } else if (two === "oa" || two === "ou" || two === "ow") {
+            tokens.push({ type: "v", val: "ㅗ" });
+            i += 2;
+          } else {
+            const ch = word[i];
+            if ("aeiouy".includes(ch)) {
+              const vMap = { a: "ㅏ", e: "ㅔ", i: "ㅣ", o: "ㅗ", u: "ㅜ", y: "ㅣ" };
+              tokens.push({ type: "v", val: vMap[ch] });
+            } else {
+              const cMap = {
+                b: { val: "ㅂ", d: "ㅡ" },
+                c: { val: "ㅋ", d: "ㅡ" },
+                d: { val: "ㄷ", d: "ㅡ" },
+                f: { val: "ㅍ", d: "ㅡ" },
+                g: { val: "ㄱ", d: "ㅡ" },
+                h: { val: "ㅎ", d: "ㅡ" },
+                j: { val: "ㅈ", d: "ㅣ" },
+                k: { val: "ㅋ", d: "ㅡ" },
+                l: { val: "ㄹ", d: "ㅡ" },
+                m: { val: "ㅁ", d: "ㅡ" },
+                n: { val: "ㄴ", d: "ㅡ" },
+                p: { val: "ㅍ", d: "ㅡ" },
+                q: { val: "ㅋ", d: "ㅡ" },
+                r: { val: "ㄹ", d: "ㅡ" },
+                s: { val: "ㅅ", d: "ㅡ" },
+                t: { val: "ㅌ", d: "ㅡ" },
+                v: { val: "ㅂ", d: "ㅡ" },
+                w: { val: "ㅇ", d: "ㅜ" },
+                x: { val: "ㅋ", d: "ㅡ" },
+                z: { val: "ㅈ", d: "ㅡ" }
+              };
+              const mapped = cMap[ch];
+              if (mapped) {
+                tokens.push({ type: "c", val: mapped.val, defaultV: mapped.d });
+                if (ch === "x") {
+                  tokens.push({ type: "c", val: "ㅅ", defaultV: "ㅡ" });
+                }
+              }
+            }
+            i += 1;
+          }
+        }
+
+        const clean = [];
+        for (let t = 0; t < tokens.length; t++) {
+          const cur = tokens[t];
+          const prev = clean[clean.length - 1];
+          if (prev && prev.type === "c" && cur.type === "c" && prev.val === cur.val) {
+            continue;
+          }
+          clean.push(cur);
+        }
+
+        const batchimMap = { "ㄴ": "ㄴ", "ㅁ": "ㅁ", "ㄹ": "ㄹ", "ㅇ": "ㅇ" };
+        let result = "";
+        let idx = 0;
+        while (idx < clean.length) {
+          const cur = clean[idx];
+          const next = clean[idx + 1];
+          const afterNext = clean[idx + 2];
+
+          if (cur.type === "v") {
+            let jong = "";
+            if (next && (next.type === "ng" || (next.type === "c" && batchimMap[next.val] && (!afterNext || afterNext.type !== "v")))) {
+              jong = next.type === "ng" ? "ㅇ" : batchimMap[next.val];
+              idx += 1;
+            }
+            result += composeHangul("ㅇ", cur.val, jong);
+            idx += 1;
+          } else if (cur.type === "ng") {
+            result += composeHangul("ㅇ", "ㅡ", "ㅇ");
+            idx += 1;
+          } else if (cur.type === "c") {
+            if (next && next.type === "v") {
+              let jong = "";
+              if (afterNext && (afterNext.type === "ng" || (afterNext.type === "c" && batchimMap[afterNext.val] && (!clean[idx + 3] || clean[idx + 3].type !== "v")))) {
+                jong = afterNext.type === "ng" ? "ㅇ" : batchimMap[afterNext.val];
+                idx += 1;
+              }
+              result += composeHangul(cur.val, next.val, jong);
+              idx += 2;
+            } else {
+              result += composeHangul(cur.val, cur.defaultV || "ㅡ", "");
+              idx += 1;
+            }
+          } else {
+            idx += 1;
+          }
+        }
+        return result.slice(0, 6);
+      }
+
+      // Deterministic PRNG so textures remain cohesive and flicker-free
+      function hashString(str) {
+        let h = 2166136261 >>> 0;
+        for (let i = 0; i < str.length; i++) {
+          h ^= str.charCodeAt(i);
+          h = Math.imul(h, 16777619);
+        }
+        return h >>> 0;
+      }
+
+      function mulberry32(seed) {
+        let a = seed >>> 0;
+        return function () {
+          a |= 0;
+          a = (a + 0x6D2B79F5) | 0;
+          let t = Math.imul(a ^ (a >>> 15), 1 | a);
+          t = (t + Math.imul(t ^ (t >>> 7), 61 | t)) ^ t;
+          return ((t ^ (t >>> 14)) >>> 0) / 4294967296;
+        };
+      }
+
+      // Organic hand-carved rounded square path (tiny stone edge irregularity)
+      function traceOrganicSealPath(ctx, x, y, size, r, rand) {
+        const stepsPerEdge = 16;
+        const jitter = size * 0.0085;
+        const pts = [];
+
+        const addPoint = (px, py, isCorner) => {
+          const j = isCorner ? jitter * 0.25 : jitter;
+          pts.push([px + (rand() - 0.5) * j, py + (rand() - 0.5) * j]);
+        };
+
+        // Top edge
+        for (let i = 0; i <= stepsPerEdge; i++) {
+          const t = i / stepsPerEdge;
+          addPoint(x + r + (size - 2 * r) * t, y, i === 0 || i === stepsPerEdge);
+        }
+        // Top-right corner
+        addPoint(x + size - r * 0.22, y + r * 0.22, true);
+        // Right edge
+        for (let i = 0; i <= stepsPerEdge; i++) {
+          const t = i / stepsPerEdge;
+          addPoint(x + size, y + r + (size - 2 * r) * t, i === 0 || i === stepsPerEdge);
+        }
+        // Bottom-right corner
+        addPoint(x + size - r * 0.22, y + size - r * 0.22, true);
+        // Bottom edge
+        for (let i = 0; i <= stepsPerEdge; i++) {
+          const t = i / stepsPerEdge;
+          addPoint(x + size - r - (size - 2 * r) * t, y + size, i === 0 || i === stepsPerEdge);
+        }
+        // Bottom-left corner
+        addPoint(x + r * 0.22, y + size - r * 0.22, true);
+        // Left edge
+        for (let i = 0; i <= stepsPerEdge; i++) {
+          const t = i / stepsPerEdge;
+          addPoint(x, y + size - r - (size - 2 * r) * t, i === 0 || i === stepsPerEdge);
+        }
+        // Top-left corner
+        addPoint(x + r * 0.22, y + r * 0.22, true);
+
+        ctx.beginPath();
+        ctx.moveTo(pts[0][0], pts[0][1]);
+        for (let i = 1; i < pts.length; i++) {
+          const prev = pts[i - 1];
+          const curr = pts[i];
+          const mx = (prev[0] + curr[0]) * 0.5;
+          const my = (prev[1] + curr[1]) * 0.5;
+          ctx.quadraticCurveTo(prev[0], prev[1], mx, my);
+        }
+        ctx.closePath();
+      }
+
+      // Application State
+      const state = {
+        englishName: "Emma",
+        hangul: "엠마",
+        source: "dict", // "dict" | "fallback" | "custom"
+        font: "East Sea Dokdo",
+        theme: "hanji",
+        direction: "vertical",
+        sealStyle: "intaglio",
+        showFrame: true,
+        showSubtitle: true,
+        showBrand: true
+      };
+
+      // Cache procedural 1080x1920 museum-grade paper/atmosphere textures
+      const textureCache = {};
+
+      function getTextureCanvas(themeKey) {
+        if (textureCache[themeKey]) return textureCache[themeKey];
+
+        const W = 1080;
+        const H = 1920;
+        const c = document.createElement("canvas");
+        c.width = W;
+        c.height = H;
+        const ctx = c.getContext("2d");
+        const theme = THEMES[themeKey];
+        const rand = mulberry32(hashString("kod-museum-v2-" + themeKey));
+
+        ctx.fillStyle = theme.bg;
+        ctx.fillRect(0, 0, W, H);
+
+        if (theme.grainType === "hanji") {
+          // 1. Warm parchment radial glow
+          const glow = ctx.createRadialGradient(W * 0.5, hPos(0.42, H), 60, W * 0.5, hPos(0.48, H), 1240);
+          glow.addColorStop(0, "rgba(255, 252, 245, 0.55)");
+          glow.addColorStop(0.55, "rgba(244, 239, 230, 0.0)");
+          glow.addColorStop(1, "rgba(176, 159, 134, 0.28)");
+          ctx.fillStyle = glow;
+          ctx.fillRect(0, 0, W, H);
+
+          // 2. Soft organic tea/parchment clouding
+          for (let i = 0; i < 16; i++) {
+            const cx = rand() * W;
+            const cy = rand() * H;
+            const rad = 180 + rand() * 380;
+            const mottle = ctx.createRadialGradient(cx, cy, 10, cx, cy, rad);
+            const warm = rand() > 0.5;
+            mottle.addColorStop(0, warm ? "rgba(255, 251, 240, 0.08)" : "rgba(164, 146, 118, 0.045)");
+            mottle.addColorStop(1, "rgba(244, 239, 230, 0)");
+            ctx.fillStyle = mottle;
+            ctx.fillRect(0, 0, W, H);
+          }
+
+          // 3. Delicate deckle edge warmth vignette
+          const topFade = ctx.createLinearGradient(0, 0, 0, 260);
+          topFade.addColorStop(0, "rgba(155, 138, 114, 0.12)");
+          topFade.addColorStop(1, "rgba(155, 138, 114, 0)");
+          ctx.fillStyle = topFade;
+          ctx.fillRect(0, 0, W, 260);
+
+          const botFade = ctx.createLinearGradient(0, H - 280, 0, H);
+          botFade.addColorStop(0, "rgba(155, 138, 114, 0)");
+          botFade.addColorStop(1, "rgba(155, 138, 114, 0.14)");
+          ctx.fillStyle = botFade;
+          ctx.fillRect(0, H - 280, W, 280);
+
+          // 4. Multi-layered translucent mulberry hanji fibers
+          ctx.lineCap = "round";
+          for (let i = 0; i < 620; i++) {
+            const x = rand() * W;
+            const y = rand() * H;
+            const len = 14 + rand() * 110;
+            const ang = rand() * Math.PI * 2;
+            const bend = (rand() - 0.5) * len * 0.55;
+            const mx = x + Math.cos(ang) * len * 0.5 - Math.sin(ang) * bend;
+            const my = y + Math.sin(ang) * len * 0.5 + Math.cos(ang) * bend;
+            const ex = x + Math.cos(ang) * len;
+            const ey = y + Math.sin(ang) * len;
+            const isSilky = rand() > 0.36;
+            ctx.strokeStyle = isSilky
+              ? `rgba(255, 253, 248, ${0.14 + rand() * 0.24})`
+              : `rgba(138, 120, 96, ${0.032 + rand() * 0.055})`;
+            ctx.lineWidth = isSilky ? 0.55 + rand() * 1.15 : 0.45 + rand() * 0.9;
+            ctx.beginPath();
+            ctx.moveTo(x, y);
+            ctx.quadraticCurveTo(mx, my, ex, ey);
+            ctx.stroke();
+          }
+
+          // 5. Fine paper tooth grain
+          for (let i = 0; i < 6500; i++) {
+            const x = rand() * W;
+            const y = rand() * H;
+            const s = 0.6 + rand() * 1.6;
+            ctx.fillStyle = rand() > 0.48
+              ? `rgba(255, 255, 250, ${0.06 + rand() * 0.12})`
+              : `rgba(105, 90, 70, ${0.02 + rand() * 0.042})`;
+            ctx.fillRect(x, y, s, s);
+          }
+        } else if (theme.grainType === "dark") {
+          // 1. Deep sumi-ink stone gradient
+          const stone = ctx.createLinearGradient(0, 0, W * 0.4, H);
+          stone.addColorStop(0, "#1C1C20");
+          stone.addColorStop(0.42, "#141416");
+          stone.addColorStop(1, "#0C0C0E");
+          ctx.fillStyle = stone;
+          ctx.fillRect(0, 0, W, H);
+
+          // 2. Subtle slate mist atmosphere
+          for (let i = 0; i < 12; i++) {
+            const cx = rand() * W;
+            const cy = rand() * H;
+            const rad = 220 + rand() * 420;
+            const mist = ctx.createRadialGradient(cx, cy, 10, cx, cy, rad);
+            mist.addColorStop(0, i % 2 === 0 ? "rgba(182, 186, 194, 0.042)" : "rgba(232, 220, 198, 0.024)");
+            mist.addColorStop(1, "rgba(20, 20, 22, 0)");
+            ctx.fillStyle = mist;
+            ctx.fillRect(0, 0, W, H);
+          }
+
+          // Center gallery illumination halo
+          const halo = ctx.createRadialGradient(W * 0.5, H * 0.44, 40, W * 0.5, H * 0.44, 860);
+          halo.addColorStop(0, "rgba(237, 231, 220, 0.055)");
+          halo.addColorStop(1, "rgba(0, 0, 0, 0)");
+          ctx.fillStyle = halo;
+          ctx.fillRect(0, 0, W, H);
+
+          // 3. Fine mineral stone grain
+          for (let i = 0; i < 7200; i++) {
+            const x = rand() * W;
+            const y = rand() * H;
+            const s = 0.8 + rand() * 1.4;
+            ctx.fillStyle = rand() > 0.48
+              ? `rgba(240, 236, 226, ${0.016 + rand() * 0.032})`
+              : `rgba(0, 0, 0, ${0.04 + rand() * 0.06})`;
+            ctx.fillRect(x, y, s, s);
+          }
+
+          // 4. Barely visible gold-dust & silver-fleck warmth (museum lacquer feel)
+          for (let i = 0; i < 165; i++) {
+            const x = rand() * W;
+            const y = rand() * H;
+            const r = 0.7 + rand() * 1.9;
+            const isGold = rand() > 0.38;
+            ctx.fillStyle = isGold
+              ? `rgba(218, 191, 134, ${0.05 + rand() * 0.14})`
+              : `rgba(220, 224, 228, ${0.04 + rand() * 0.1})`;
+            ctx.beginPath();
+            ctx.arc(x, y, r, 0, Math.PI * 2);
+            ctx.fill();
+          }
+        } else {
+          // Celadon Indigo — Goryeo celadon meets midnight indigo glaze
+          const glaze = ctx.createLinearGradient(0, 0, W * 0.25, H);
+          glaze.addColorStop(0, "#243943");
+          glaze.addColorStop(0.45, "#1C2B33");
+          glaze.addColorStop(1, "#121C22");
+          ctx.fillStyle = glaze;
+          ctx.fillRect(0, 0, W, H);
+
+          // Subtle horizon wash
+          const horizon = ctx.createLinearGradient(0, H * 0.2, 0, H * 0.88);
+          horizon.addColorStop(0, "rgba(130, 174, 176, 0.0)");
+          horizon.addColorStop(0.45, "rgba(128, 172, 168, 0.085)");
+          horizon.addColorStop(1, "rgba(10, 16, 20, 0.24)");
+          ctx.fillStyle = horizon;
+          ctx.fillRect(0, 0, W, H);
+
+          // Soft mineral celadon mottling
+          for (let i = 0; i < 18; i++) {
+            const cx = rand() * W;
+            const cy = rand() * H;
+            const rad = 160 + rand() * 380;
+            const patch = ctx.createRadialGradient(cx, cy, 12, cx, cy, rad);
+            patch.addColorStop(0, i % 3 === 0 ? "rgba(154, 190, 182, 0.065)" : "rgba(12, 22, 28, 0.08)");
+            patch.addColorStop(1, "rgba(28, 43, 51, 0)");
+            ctx.fillStyle = patch;
+            ctx.fillRect(0, 0, W, H);
+          }
+
+          // Fine ceramic/mineral speckle
+          for (let i = 0; i < 6200; i++) {
+            const x = rand() * W;
+            const y = rand() * H;
+            const s = 0.7 + rand() * 1.5;
+            ctx.fillStyle = rand() > 0.5
+              ? `rgba(222, 234, 230, ${0.014 + rand() * 0.03})`
+              : `rgba(8, 14, 18, ${0.035 + rand() * 0.065})`;
+            ctx.fillRect(x, y, s, s);
+          }
+
+          // Subtle wispy celadon glaze hairline striations
+          ctx.lineCap = "round";
+          for (let i = 0; i < 140; i++) {
+            const x = rand() * W;
+            const y = rand() * H;
+            const len = 36 + rand() * 140;
+            ctx.strokeStyle = `rgba(182, 210, 204, ${0.018 + rand() * 0.028})`;
+            ctx.lineWidth = 0.7 + rand() * 1.2;
+            ctx.beginPath();
+            ctx.moveTo(x, y);
+            ctx.quadraticCurveTo(x + len * 0.5, y + (rand() - 0.5) * 18, x + len, y + (rand() - 0.5) * 10);
+            ctx.stroke();
+          }
+        }
+
+        textureCache[themeKey] = c;
+        return c;
+      }
+
+      function hPos(ratio, h) {
+        return Math.round(h * ratio);
+      }
+
+      // Draw ultra-thin architectural hairline border with delicate corner ticks
+      function drawGalleryFrame(ctx, W, H, color) {
+        const mx = 62;
+        const my = 78;
+        const tick = 16;
+
+        ctx.save();
+        ctx.strokeStyle = color;
+        ctx.lineWidth = 1.4;
+        ctx.strokeRect(mx, my, W - mx * 2, H - my * 2);
+
+        // Delicate corner accent marks outside corners
+        ctx.lineWidth = 1.8;
+        const corners = [
+          [mx - 10, my - 10, 1, 1],
+          [W - mx + 10, my - 10, -1, 1],
+          [mx - 10, H - my + 10, 1, -1],
+          [W - mx + 10, H - my + 10, -1, -1]
+        ];
+        corners.forEach(([cx, cy, dx, dy]) => {
+          ctx.beginPath();
+          ctx.moveTo(cx, cy + dy * tick);
+          ctx.lineTo(cx, cy);
+          ctx.lineTo(cx + dx * tick, cy);
+          ctx.stroke();
+        });
+        ctx.restore();
+      }
+
+      // Draw realistic carved-stone vermilion seal (낙관 / 전각 도장)
+      function drawRedSeal(ctx, x, y, size, text, style, theme) {
+        const chars = Array.from((text || "인").trim());
+        const sealChars = chars.length > 0 ? chars.slice(0, 4) : ["인"];
+        const cornerRadius = 8; // 6–10px at 1080×1920 scale
+        const rand = mulberry32(hashString("seal-v2-" + sealChars.join("") + "-" + style));
+
+        // Render seal on its own transparent stamp layer so uneven ink press & micro-chips look truly hand-stamped
+        const stampCanvas = document.createElement("canvas");
+        const padOut = 14;
+        stampCanvas.width = size + padOut * 2;
+        stampCanvas.height = size + padOut * 2;
+        const sctx = stampCanvas.getContext("2d");
+
+        sctx.save();
+        sctx.translate(padOut, padOut);
+
+        traceOrganicSealPath(sctx, 0, 0, size, cornerRadius, rand);
+        sctx.clip();
+
+        if (style === "intaglio") {
+          // Baekmunin (음각): solid vermilion with carved white Hangul
+          sctx.fillStyle = theme.seal;
+          sctx.fillRect(-4, -4, size + 8, size + 8);
+
+          // Uneven cinnabar paste density across the stamp face
+          const pressGrad = sctx.createRadialGradient(
+            size * (0.38 + rand() * 0.24),
+            size * (0.38 + rand() * 0.24),
+            size * 0.1,
+            size * 0.5,
+            size * 0.5,
+            size * 0.78
+          );
+          pressGrad.addColorStop(0, "rgba(255, 225, 210, 0.04)");
+          pressGrad.addColorStop(1, "rgba(70, 12, 8, 0.12)");
+          sctx.fillStyle = pressGrad;
+          sctx.fillRect(0, 0, size, size);
+        } else {
+          // Jumunin (양각): crisp red border & red Hangul on open paper
+          const borderW = Math.max(6, Math.round(size * 0.072));
+          sctx.strokeStyle = theme.seal;
+          sctx.lineWidth = borderW;
+          traceOrganicSealPath(
+            sctx,
+            borderW * 0.5,
+            borderW * 0.5,
+            size - borderW,
+            Math.max(4, cornerRadius - 2),
+            rand
+          );
+          sctx.stroke();
+        }
+
+        // Exact traditional character layout
+        const sealFont = '"Yeon Sung", serif';
+        const pad = style === "intaglio" ? size * 0.105 : size * 0.15;
+        const inner = size - pad * 2;
+        const n = sealChars.length;
+
+        const drawGlyph = (ch, cx, cy, fontSize) => {
+          sctx.font = `400 ${Math.round(fontSize)}px ${sealFont}`;
+          sctx.textAlign = "center";
+          sctx.textBaseline = "middle";
+          sctx.fillText(ch, cx, cy + fontSize * 0.035);
+        };
+
+        if (style === "intaglio") {
+          // Punch carved glyphs cleanly out so true underlying paper fibers show through!
+          sctx.globalCompositeOperation = "destination-out";
+          sctx.fillStyle = "rgba(0, 0, 0, 0.96)";
+        } else {
+          sctx.fillStyle = theme.seal;
+        }
+
+        if (n === 1) {
+          // 1 char: centered, ~68% of seal width
+          drawGlyph(sealChars[0], size / 2, size / 2, size * 0.68);
+        } else if (n === 2) {
+          // 2 chars: vertical 1-column centered stack
+          const fs = inner * 0.56;
+          drawGlyph(sealChars[0], size / 2, pad + inner * 0.26, fs);
+          drawGlyph(sealChars[1], size / 2, pad + inner * 0.74, fs);
+        } else if (n === 3) {
+          // 3 chars: traditional 2-column asymmetric (right: 2 chars, left: 1 char vertically centered)
+          const fsRight = inner * 0.48;
+          const fsLeft = inner * 0.5;
+          const rightX = pad + inner * 0.74;
+          const leftX = pad + inner * 0.26;
+          drawGlyph(sealChars[0], rightX, pad + inner * 0.27, fsRight);
+          drawGlyph(sealChars[1], rightX, pad + inner * 0.73, fsRight);
+          drawGlyph(sealChars[2], leftX, size / 2, fsLeft);
+        } else {
+          // 4 chars: 2×2 grid in traditional order (top-right, bottom-right, top-left, bottom-left)
+          const fs = inner * 0.48;
+          const rightX = pad + inner * 0.74;
+          const leftX = pad + inner * 0.26;
+          const topY = pad + inner * 0.27;
+          const botY = pad + inner * 0.73;
+          drawGlyph(sealChars[0], rightX, topY, fs);
+          drawGlyph(sealChars[1], rightX, botY, fs);
+          drawGlyph(sealChars[2], leftX, topY, fs);
+          drawGlyph(sealChars[3], leftX, botY, fs);
+        }
+
+        // Apply authentic hand-stamped wear & micro-chipped stone flecks (destination-out lets paper breathe through!)
+        sctx.globalCompositeOperation = "destination-out";
+
+        // Fine worn-ink noise specks (3–6% alpha)
+        const speckCount = Math.floor(size * size * 0.024);
+        for (let i = 0; i < speckCount; i++) {
+          const sx = rand() * size;
+          const sy = rand() * size;
+          const sr = 0.7 + rand() * 2.1;
+          sctx.fillStyle = `rgba(0, 0, 0, ${0.03 + rand() * 0.03})`;
+          sctx.fillRect(sx, sy, sr, sr);
+        }
+
+        // Subtle dry cinnabar patches (uneven stamp pressure)
+        for (let i = 0; i < 14; i++) {
+          const px = rand() * size;
+          const py = rand() * size;
+          const pr = 8 + rand() * 22;
+          const g = sctx.createRadialGradient(px, py, 1, px, py, pr);
+          g.addColorStop(0, `rgba(0, 0, 0, ${0.05 + rand() * 0.06})`);
+          g.addColorStop(1, "rgba(0, 0, 0, 0)");
+          sctx.fillStyle = g;
+          sctx.fillRect(px - pr, py - pr, pr * 2, pr * 2);
+        }
+
+        // Micro-chipped carved border flecks
+        for (let i = 0; i < 16; i++) {
+          const side = Math.floor(rand() * 4);
+          let cx = 0;
+          let cy = 0;
+          if (side === 0) { cx = rand() * size; cy = rand() * 6; }
+          else if (side === 1) { cx = size - rand() * 6; cy = rand() * size; }
+          else if (side === 2) { cx = rand() * size; cy = size - rand() * 6; }
+          else { cx = rand() * 6; cy = rand() * size; }
+          sctx.fillStyle = `rgba(0, 0, 0, ${0.22 + rand() * 0.32})`;
+          sctx.beginPath();
+          sctx.arc(cx, cy, 0.8 + rand() * 1.9, 0, Math.PI * 2);
+          sctx.fill();
+        }
+
+        sctx.restore();
+
+        // Slight tactile ink halo behind stamped seal
+        ctx.save();
+        ctx.globalAlpha = 0.94;
+        ctx.shadowColor = theme.seal;
+        ctx.shadowBlur = 1.6;
+        ctx.drawImage(stampCanvas, Math.round(x - padOut), Math.round(y - padOut));
+        ctx.restore();
+      }
+
+      // Render complete 1080×1920 museum-grade wallpaper
+      function renderWallpaper(canvas, scale = 1) {
+        const W = 1080;
+        const H = 1920;
+        canvas.width = Math.round(W * scale);
+        canvas.height = Math.round(H * scale);
+        const ctx = canvas.getContext("2d");
+        ctx.save();
+        ctx.scale(scale, scale);
+
+        const theme = THEMES[state.theme];
+        const tex = getTextureCanvas(state.theme);
+        ctx.drawImage(tex, 0, 0, W, H);
+
+        // Optional ultra-thin exhibition hairline border
+        if (state.showFrame) {
+          drawGalleryFrame(ctx, W, H, theme.frame);
+        }
+
+        const text = (state.hangul || "").trim() || "엠마";
+        const chars = Array.from(text);
+        const fontName = state.font;
+        const fontFamily = fontName === "Nanum Brush Script"
+          ? '"Nanum Brush Script", cursive'
+          : `"${fontName}", serif`;
+
+        const fontScale = fontName === "East Sea Dokdo"
+          ? 1.18
+          : fontName === "Nanum Brush Script"
+            ? 1.03
+            : 0.88;
+
+        // Offscreen brush calligraphy layer for crisp supersampling & organic ink-bleed halo
+        const inkCanvas = document.createElement("canvas");
+        inkCanvas.width = W;
+        inkCanvas.height = H;
+        const ictx = inkCanvas.getContext("2d");
+        ictx.textAlign = "center";
+        ictx.textBaseline = "middle";
+        ictx.fillStyle = theme.ink;
+
+        const sealSize = 114;
+        let sealX = W / 2 - sealSize / 2;
+        let sealY = 1280;
+        let subtitleY = 1480;
+
+        if (state.direction === "vertical") {
+          const count = Math.max(1, chars.length);
+          const baseSize = count === 1 ? 350
+            : count === 2 ? 276
+            : count === 3 ? 222
+            : count === 4 ? 186
+            : count === 5 ? 158
+            : 138;
+          const fontSize = Math.round(baseSize * fontScale);
+          const step = count === 1 ? 0
+            : count === 2 ? 274
+            : count === 3 ? 222
+            : count === 4 ? 184
+            : count === 5 ? 154
+            : 134;
+
+          const totalHeight = (count - 1) * step;
+          // Generous gallery breathing room below phone lock-screen clock area
+          const centerY = count >= 5 ? 920 : 880;
+          const startY = centerY - totalHeight / 2;
+          const colX = W / 2;
+
+          ictx.font = `400 ${fontSize}px ${fontFamily}`;
+          chars.forEach((ch, idx) => {
+            ictx.fillText(ch, colX, startY + idx * step);
+          });
+
+          const lastCharBottom = startY + totalHeight + step * 0.48;
+          sealY = Math.min(1455, Math.max(lastCharBottom + 86, count <= 2 ? 1245 : 1300));
+          sealX = colX - sealSize / 2;
+          subtitleY = Math.min(1635, sealY + sealSize + 64);
+        } else {
+          const count = Math.max(1, chars.length);
+          const baseSize = count === 1 ? 350
+            : count === 2 ? 280
+            : count === 3 ? 232
+            : count === 4 ? 194
+            : count === 5 ? 164
+            : 142;
+          const fontSize = Math.round(baseSize * fontScale);
+          const centerY = 895;
+
+          ictx.font = `400 ${fontSize}px ${fontFamily}`;
+          ictx.fillText(text, W / 2, centerY);
+
+          sealY = centerY + fontSize * 0.56 + 86;
+          sealX = W / 2 - sealSize / 2;
+          subtitleY = sealY + sealSize + 66;
+        }
+
+        // Organic ink-bleed halo pass (simulates sumi ink absorbing softly into mulberry fibers)
+        ctx.save();
+        ctx.shadowColor = theme.inkBleed;
+        ctx.shadowBlur = 9;
+        ctx.shadowOffsetX = 0;
+        ctx.shadowOffsetY = 2;
+        ctx.globalAlpha = 0.42;
+        ctx.drawImage(inkCanvas, 0, 0);
+        ctx.restore();
+
+        // Crisp primary brush ink pass
+        ctx.save();
+        ctx.shadowColor = theme.inkBleed;
+        ctx.shadowBlur = 2.2;
+        ctx.globalAlpha = 0.96;
+        ctx.drawImage(inkCanvas, 0, 0);
+        ctx.restore();
+
+        // Stamp realistic carved-stone vermilion seal (Nakgwan)
+        drawRedSeal(ctx, Math.round(sealX), Math.round(sealY), sealSize, text, state.sealStyle, theme);
+
+        // Optional refined English subtitle in Cormorant Garamond
+        const eng = (state.englishName || "").trim();
+        if (state.showSubtitle && eng) {
+          ctx.save();
+          ctx.font = '500 36px "Cormorant Garamond", Georgia, serif';
+          ctx.fillStyle = theme.inkSoft;
+          ctx.textAlign = "center";
+          ctx.textBaseline = "middle";
+          const spaced = eng.toUpperCase().split("").join("\u2009\u2009");
+          ctx.fillText(spaced, W / 2, subtitleY);
+          ctx.restore();
+        }
+
+        // Optional understated KOD Studio colophon
+        if (state.showBrand) {
+          ctx.save();
+          ctx.font = '500 19px -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif';
+          ctx.fillStyle = theme.inkFaint;
+          ctx.textAlign = "center";
+          ctx.textBaseline = "middle";
+          ctx.fillText("K.O.D  STUDIO  ·  SEOUL", W / 2, H - 122);
+          ctx.restore();
+        }
+
+        ctx.restore();
+      }
+
+      // DOM Elements
+      const previewCanvas = document.getElementById("previewCanvas");
+      const englishInput = document.getElementById("englishInput");
+      const hangulInput = document.getElementById("hangulInput");
+      const matchBadge = document.getElementById("matchBadge");
+      const charCount = document.getElementById("charCount");
+      const warningBanner = document.getElementById("warningBanner");
+      const fontDot = document.getElementById("fontDot");
+      const fontStatus = document.getElementById("fontStatus");
+      const frameToggle = document.getElementById("frameToggle");
+      const subtitleToggle = document.getElementById("subtitleToggle");
+      const brandToggle = document.getElementById("brandToggle");
+      const downloadBtn = document.getElementById("downloadBtn");
+      const toastEl = document.getElementById("toast");
+
+      let toastTimer = null;
+      let animTimer = null;
+
+      function showToast(msg) {
+        toastEl.textContent = msg;
+        toastEl.classList.add("show");
+        clearTimeout(toastTimer);
+        toastTimer = setTimeout(() => toastEl.classList.remove("show"), 2600);
+      }
+
+      function updateStatusUI() {
+        const len = Array.from((state.hangul || "").trim()).length;
+        charCount.textContent = `${len} ${len === 1 ? "char" : "chars"}`;
+
+        if (state.source === "dict") {
+          matchBadge.textContent = "Dictionary";
+          matchBadge.className = "origin-tag dict";
+        } else if (state.source === "fallback") {
+          matchBadge.textContent = "Phonetic";
+          matchBadge.className = "origin-tag fallback";
+        } else {
+          matchBadge.textContent = "Custom";
+          matchBadge.className = "origin-tag custom";
+        }
+
+        const warnings = [];
+        if (state.source === "fallback") {
+          warnings.push("Name outside the 100-name dictionary — showing phonetic approximation. Fine-tune Hangul above before saving.");
+        }
+        if (len >= 5) {
+          warnings.push("5+ characters are dense inside a traditional seal. 1–4 characters give the most authentic gallery balance (seal uses the first 4).");
+        }
+
+        if (warnings.length > 0) {
+          warningBanner.textContent = warnings.join(" ");
+          warningBanner.classList.add("visible");
+        } else {
+          warningBanner.textContent = "";
+          warningBanner.classList.remove("visible");
+        }
+
+        const norm = state.englishName.trim().toLowerCase();
+        document.querySelectorAll(".preset-chip").forEach((btn) => {
+          btn.classList.toggle("active", btn.dataset.name.toLowerCase() === norm);
+        });
+      }
+
+      function refreshPreview(gentle = false) {
+        updateStatusUI();
+        if (gentle) {
+          previewCanvas.classList.add("updating");
+          clearTimeout(animTimer);
+          animTimer = setTimeout(() => {
+            renderWallpaper(previewCanvas, 0.5);
+            previewCanvas.classList.remove("updating");
+          }, 90);
+        } else {
+          renderWallpaper(previewCanvas, 0.5);
+        }
+      }
+
+      function applyEnglishName(raw, gentle = false) {
+        state.englishName = raw;
+        const cleaned = raw.trim().toLowerCase().replace(/[^a-z]/g, "");
+
+        if (!cleaned) {
+          state.source = "custom";
+          refreshPreview(gentle);
+          return;
+        }
+
+        if (Object.prototype.hasOwnProperty.call(NAME_DICTIONARY, cleaned)) {
+          state.hangul = NAME_DICTIONARY[cleaned];
+          state.source = "dict";
+        } else {
+          state.hangul = phoneticToHangul(cleaned);
+          state.source = "fallback";
+        }
+        hangulInput.value = state.hangul;
+        refreshPreview(gentle);
+      }
+
+      // Wire Controls
+      englishInput.addEventListener("input", (e) => applyEnglishName(e.target.value, false));
+
+      hangulInput.addEventListener("input", (e) => {
+        const val = e.target.value.slice(0, 6);
+        if (e.target.value !== val) e.target.value = val;
+        state.hangul = val;
+        const engKey = state.englishName.trim().toLowerCase().replace(/[^a-z]/g, "");
+        state.source = (engKey && NAME_DICTIONARY[engKey] === val.trim()) ? "dict" : "custom";
+        refreshPreview(false);
+      });
+
+      document.querySelectorAll(".preset-chip").forEach((btn) => {
+        btn.addEventListener("click", () => {
+          englishInput.value = btn.dataset.name;
+          applyEnglishName(btn.dataset.name, true);
+        });
+      });
+
+      document.getElementById("fontOptions").addEventListener("click", (e) => {
+        const btn = e.target.closest(".opt-card");
+        if (!btn) return;
+        document.querySelectorAll("#fontOptions .opt-card").forEach((b) => b.classList.remove("active"));
+        btn.classList.add("active");
+        state.font = btn.dataset.font;
+        ensureFontsLoaded(state.font).then(() => refreshPreview(true));
+      });
+
+      document.getElementById("themeOptions").addEventListener("click", (e) => {
+        const btn = e.target.closest(".opt-card");
+        if (!btn) return;
+        document.querySelectorAll("#themeOptions .opt-card").forEach((b) => b.classList.remove("active"));
+        btn.classList.add("active");
+        state.theme = btn.dataset.theme;
+        refreshPreview(true);
+      });
+
+      document.getElementById("directionOptions").addEventListener("click", (e) => {
+        const btn = e.target.closest(".opt-card");
+        if (!btn) return;
+        document.querySelectorAll("#directionOptions .opt-card").forEach((b) => b.classList.remove("active"));
+        btn.classList.add("active");
+        state.direction = btn.dataset.direction;
+        refreshPreview(true);
+      });
+
+      document.getElementById("sealOptions").addEventListener("click", (e) => {
+        const btn = e.target.closest(".opt-card");
+        if (!btn) return;
+        document.querySelectorAll("#sealOptions .opt-card").forEach((b) => b.classList.remove("active"));
+        btn.classList.add("active");
+        state.sealStyle = btn.dataset.seal;
+        refreshPreview(true);
+      });
+
+      frameToggle.addEventListener("change", (e) => {
+        state.showFrame = e.target.checked;
+        refreshPreview(true);
+      });
+
+      subtitleToggle.addEventListener("change", (e) => {
+        state.showSubtitle = e.target.checked;
+        refreshPreview(true);
+      });
+
+      brandToggle.addEventListener("change", (e) => {
+        state.showBrand = e.target.checked;
+        refreshPreview(true);
+      });
+
+      async function ensureFontsLoaded(fontName) {
+        if (!document.fonts || !document.fonts.load) return;
+        try {
+          await Promise.all([
+            document.fonts.load(`400 84px "${fontName}"`),
+            document.fonts.load('400 48px "Yeon Sung"'),
+            document.fonts.load('500 32px "Cormorant Garamond"'),
+            document.fonts.ready
+          ]);
+        } catch (err) {
+          // Gracefully continue if font loading is restricted
+        }
+      }
+
+      // One-Click 1080×1920 PNG Export
+      downloadBtn.addEventListener("click", async () => {
+        const originalHTML = downloadBtn.innerHTML;
+        downloadBtn.disabled = true;
+        downloadBtn.textContent = "Rendering 1080×1920 Edition…";
+
+        try {
+          await ensureFontsLoaded(state.font);
+          const offscreen = document.createElement("canvas");
+          renderWallpaper(offscreen, 1);
+
+          const safeName = (state.englishName || "korean-name")
+            .toLowerCase()
+            .replace(/[^a-z0-9]+/g, "-")
+            .replace(/^-|-$/g, "") || "korean-name";
+          const filename = `kod-${safeName}-${state.theme}-1080x1920.png`;
+
+          await new Promise((resolve) => {
+            if (offscreen.toBlob) {
+              offscreen.toBlob((blob) => {
+                if (!blob) {
+                  const link = document.createElement("a");
+                  link.download = filename;
+                  link.href = offscreen.toDataURL("image/png");
+                  document.body.appendChild(link);
+                  link.click();
+                  link.remove();
+                  resolve();
+                  return;
+                }
+                const url = URL.createObjectURL(blob);
+                const link = document.createElement("a");
+                link.download = filename;
+                link.href = url;
+                document.body.appendChild(link);
+                link.click();
+                link.remove();
+                setTimeout(() => URL.revokeObjectURL(url), 1500);
+                resolve();
+              }, "image/png");
+            } else {
+              const link = document.createElement("a");
+              link.download = filename;
+              link.href = offscreen.toDataURL("image/png");
+              document.body.appendChild(link);
+              link.click();
+              link.remove();
+              resolve();
+            }
+          });
+
+          showToast("Saved 1080×1920 PNG edition");
+        } catch (err) {
+          showToast("Export failed — please try again");
+        } finally {
+          downloadBtn.disabled = false;
+          downloadBtn.innerHTML = originalHTML;
+        }
+      });
+
+      // Boot
+      refreshPreview(false);
+      Promise.all([
+        ensureFontsLoaded("East Sea Dokdo"),
+        ensureFontsLoaded("Nanum Brush Script"),
+        ensureFontsLoaded("Yeon Sung")
+      ]).then(() => {
+        fontDot.classList.add("ready");
+        fontStatus.textContent = "Atelier fonts ready · Live preview";
+        refreshPreview(false);
+      });
+    })();
+  </script>
+</body>
+</html>
